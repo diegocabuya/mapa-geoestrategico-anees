@@ -4,7 +4,7 @@
 
 Visor interactivo del mapa mural de la Academia Naval de Estudios Estratégicos (ANEES), Armada Nacional de Colombia:
 rutas marítimas, choke points, cables submarinos, conflictos armados y zonas de tensión, y diez capas temáticas
-(minerales críticos, petróleo y gas, puertos de contenedores, PIB y riqueza, poder militar, armas nucleares, narcotráfico, pesca ilegal,
+(minerales críticos, petróleo y gas, puertos de contenedores, PIB y riqueza, poder militar, armas y programas nucleares, narcotráfico, pesca ilegal,
 crimen organizado y piratería, migración por mar), cada una con sus fuentes en la pestaña «Fuentes».
 
 El botón «Descargar esta vista» arma en el navegador un PDF a tamaño real (165 × 100 cm) con las capas encendidas:

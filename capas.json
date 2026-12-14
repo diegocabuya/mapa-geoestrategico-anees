@@ -3,10 +3,11 @@
   "id": "titulo-y-escudo",
   "nombre": "Título y escudo",
   "archivo": "capas/titulo-y-escudo.svg",
-  "bytes": 218380,
+  "bytes": 220168,
   "pdf": "pdf/titulo-y-escudo.pdf",
-  "pdf_bytes": 236074,
+  "pdf_bytes": 236178,
   "encendida": 1,
+  "resumen": "Escudo de la Academia y título del mapa.",
   "que": "Escudo y nombre de la Academia; título del mapa.",
   "fuentes": [
    {
@@ -18,10 +19,11 @@
   "id": "leyenda",
   "nombre": "Leyenda",
   "archivo": "capas/leyenda.svg",
-  "bytes": 172968,
+  "bytes": 174756,
   "pdf": "pdf/leyenda.pdf",
-  "pdf_bytes": 200001,
+  "pdf_bytes": 200101,
   "encendida": 1,
+  "resumen": "Qué significa cada símbolo del mapa base.",
   "que": "Convenciones del mapa base y de las capas agregadas en 2026.",
   "fuentes": [
    {
@@ -33,10 +35,11 @@
   "id": "creditos",
   "nombre": "Créditos",
   "archivo": "capas/creditos.svg",
-  "bytes": 290904,
+  "bytes": 292692,
   "pdf": "pdf/creditos.pdf",
-  "pdf_bytes": 201036,
+  "pdf_bytes": 201140,
   "encendida": 1,
+  "resumen": "Autoría, licencia y aviso de responsabilidad.",
   "que": "Autoría, licencia y aviso de responsabilidad.",
   "fuentes": [
    {
@@ -49,10 +52,11 @@
   "id": "minerales-criticos",
   "nombre": "Minerales críticos",
   "archivo": "capas/minerales-criticos.svg",
-  "bytes": 287684,
+  "bytes": 289472,
   "pdf": "pdf/minerales-criticos.pdf",
-  "pdf_bytes": 207205,
+  "pdf_bytes": 207305,
   "encendida": 0,
+  "resumen": "Quién produce los minerales clave para la energía y la tecnología (2025).",
   "que": "Principales países productores de 12 minerales críticos: porcentaje de la producción minera mundial de 2025 (estimada). El punto marca la zona minera principal del país, en ubicación aproximada.",
   "fuentes": [
    {
@@ -74,10 +78,11 @@
   "id": "petroleo-y-gas",
   "nombre": "Petróleo y gas",
   "archivo": "capas/petroleo-y-gas.svg",
-  "bytes": 243404,
+  "bytes": 245192,
   "pdf": "pdf/petroleo-y-gas.pdf",
-  "pdf_bytes": 203881,
+  "pdf_bytes": 203971,
   "encendida": 0,
+  "resumen": "Mayores productores de petróleo y gas, y crudo que pasa por los choke points (2025).",
   "que": "Producción de petróleo (8 mayores) y de gas natural (6 mayores), exportación de GNL (5 mayores), en porcentaje mundial de 2025; petróleo en tránsito por los choke points (primer semestre de 2025). Los círculos se ubican en la cuenca principal, en posición aproximada.",
   "fuentes": [
    {
@@ -95,10 +100,11 @@
   "id": "puertos-de-contenedores",
   "nombre": "Puertos de contenedores",
   "archivo": "capas/puertos-de-contenedores.svg",
-  "bytes": 260134,
+  "bytes": 261922,
   "pdf": "pdf/puertos-de-contenedores.pdf",
-  "pdf_bytes": 204101,
+  "pdf_bytes": 204196,
   "encendida": 0,
+  "resumen": "Los 20 puertos que más contenedores mueven (2025).",
   "que": "Los 20 mayores puertos de contenedores del mundo por movimiento de 2025, en millones de TEU.",
   "fuentes": [
    {
@@ -111,10 +117,11 @@
   "id": "pib-y-riqueza",
   "nombre": "PIB y riqueza",
   "archivo": "capas/pib-y-riqueza.svg",
-  "bytes": 238576,
+  "bytes": 240364,
   "pdf": "pdf/pib-y-riqueza.pdf",
-  "pdf_bytes": 201246,
+  "pdf_bytes": 201349,
   "encendida": 0,
+  "resumen": "Las 15 mayores economías del mundo y dónde se concentra la riqueza.",
   "que": "Las 15 mayores economías por PIB nominal de 2026 (estimación del FMI) y su porcentaje del PIB mundial; concentración de la riqueza personal en 2025.",
   "fuentes": [
    {
@@ -132,31 +139,51 @@
   "id": "poder-militar",
   "nombre": "Poder militar",
   "archivo": "capas/poder-militar.svg",
-  "bytes": 263364,
+  "bytes": 205517,
   "pdf": "pdf/poder-militar.pdf",
-  "pdf_bytes": 206764,
+  "pdf_bytes": 200754,
   "encendida": 0,
-  "que": "Los 10 mayores gastos militares de 2025 (miles de millones de USD y porcentaje del gasto mundial) y el inventario de ojivas nucleares en enero de 2026.",
+  "resumen": "Los 10 países que más gastan en defensa (2025).",
+  "que": "Los 10 mayores gastos militares de 2025, en miles de millones de USD y porcentaje del gasto mundial. Área del círculo según el porcentaje.",
   "fuentes": [
    {
     "cita": "SIPRI. Trends in World Military Expenditure, 2025. SIPRI Fact Sheet, abril de 2026, tabla 1.",
     "url": "https://www.sipri.org/sites/default/files/2026-04/2604_milex_2025.pdf"
-   },
+   }
+  ],
+  "nota": "Las cifras entre corchetes son estimaciones del SIPRI."
+ },
+ {
+  "id": "armas-nucleares",
+  "nombre": "Armas nucleares",
+  "archivo": "capas/armas-nucleares.svg",
+  "bytes": 263744,
+  "pdf": "pdf/armas-nucleares.pdf",
+  "pdf_bytes": 206880,
+  "encendida": 0,
+  "resumen": "Quién tiene armas nucleares y cuántas ojivas (2026), y el programa nuclear de Irán.",
+  "que": "Los nueve Estados con armas nucleares y su inventario total de ojivas en enero de 2026 (12 187 en el mundo), e Irán, cuyo programa nuclear el OIEA califica de «grave preocupación de proliferación»: 440,9 kg de uranio enriquecido hasta el 60 % (estimación al 13 de junio de 2025), sin verificación del OIEA desde los ataques de 2025 y 2026.",
+  "fuentes": [
    {
     "cita": "SIPRI. SIPRI Yearbook 2026: Armaments, Disarmament and International Security. Resumen, «World nuclear forces, January 2026».",
     "url": "https://www.sipri.org/sites/default/files/2026-06/yb26_summary_en_1.pdf"
+   },
+   {
+    "cita": "OIEA. Implementation of the NPT Safeguards Agreement and relevant provisions of the United Nations Security Council resolutions in the Islamic Republic of Iran. Informe del Director General, GOV/2026/63, 13 de noviembre de 2026 (público desde el 19 de noviembre), párrs. 45, 46 y 62.",
+    "url": "https://www.iranwatch.org/sites/default/files/iaea-gov-2026-63.pdf"
    }
   ],
-  "nota": "Las cifras entre corchetes y todas las de ojivas son estimaciones del SIPRI."
+  "nota": "Todas las cifras de ojivas son estimaciones del SIPRI. Sobre Irán, el OIEA no puede verificar el tamaño, la composición ni el paradero del uranio enriquecido ni concluir que no haya habido desvío; el informe no afirma que Irán tenga armas nucleares."
  },
  {
   "id": "narcotrafico",
   "nombre": "Narcotráfico",
   "archivo": "capas/narcotrafico.svg",
-  "bytes": 278832,
+  "bytes": 280620,
   "pdf": "pdf/narcotrafico.pdf",
-  "pdf_bytes": 206444,
+  "pdf_bytes": 206543,
   "encendida": 0,
+  "resumen": "Dónde se cultivan y producen las drogas y por dónde se trafican.",
   "que": "Zonas de cultivo de coca y adormidera y de producción de drogas sintéticas, y rutas principales de cocaína, opiáceos y drogas sintéticas. Grosor de las flechas según la escala de volumen de los mapas de flujos de UNODC. Trazados esquemáticos: la fuente respalda origen, destino y sentido, no el recorrido.",
   "fuentes": [
    {
@@ -194,10 +221,11 @@
   "id": "pesca-ilegal",
   "nombre": "Pesca ilegal",
   "archivo": "capas/pesca-ilegal.svg",
-  "bytes": 277391,
+  "bytes": 279179,
   "pdf": "pdf/pesca-ilegal.pdf",
-  "pdf_bytes": 202200,
+  "pdf_bytes": 202305,
   "encendida": 0,
+  "resumen": "Zonas críticas de pesca ilegal y países con mayor riesgo (2025).",
   "que": "Once zonas críticas de pesca ilegal, no declarada y no reglamentada (INDNR) o de pesca industrial sin rastreo público (que no equivale siempre a pesca ilegal), y los países con mayor riesgo según el índice de pesca INDNR 2025.",
   "fuentes": [
    {
@@ -231,10 +259,11 @@
   "id": "crimen-organizado-y-pirateria",
   "nombre": "Crimen organizado y piratería",
   "archivo": "capas/crimen-organizado-y-pirateria.svg",
-  "bytes": 280865,
+  "bytes": 282653,
   "pdf": "pdf/crimen-organizado-y-pirateria.pdf",
-  "pdf_bytes": 205647,
+  "pdf_bytes": 205755,
   "encendida": 0,
+  "resumen": "Países con más crimen organizado y zonas de piratería contra buques.",
   "que": "Mapa de calor de los 20 países con mayor criminalidad según el Índice Global de Crimen Organizado 2025 (escala de 1 a 10), e incidentes de piratería y robo a mano armada contra buques en 2025 en las zonas más activas.",
   "fuentes": [
    {
@@ -260,10 +289,11 @@
   "id": "migracion-por-mar",
   "nombre": "Migración por mar",
   "archivo": "capas/migracion-por-mar.svg",
-  "bytes": 231482,
+  "bytes": 233270,
   "pdf": "pdf/migracion-por-mar.pdf",
-  "pdf_bytes": 201685,
+  "pdf_bytes": 201787,
   "encendida": 0,
+  "resumen": "Rutas de migración irregular por mar y sus muertos y desaparecidos (2025).",
   "que": "Rutas marítimas de migración irregular con su número de muertos y desaparecidos en 2025.",
   "fuentes": [
    {
@@ -281,10 +311,11 @@
   "id": "conflictos-armados",
   "nombre": "Conflictos armados",
   "archivo": "capas/conflictos-armados.svg",
-  "bytes": 328239,
+  "bytes": 330027,
   "pdf": "pdf/conflictos-armados.pdf",
-  "pdf_bytes": 201224,
+  "pdf_bytes": 201324,
   "encendida": 1,
+  "resumen": "Guerras en curso a diciembre de 2026.",
   "que": "Guerras con más de 1.000 muertes en combate en 2026 y fecha de inicio de su fase actual. Situación a diciembre de 2026.",
   "fuentes": [
    {
@@ -304,10 +335,11 @@
   "id": "zonas-de-tension-maritima",
   "nombre": "Zonas de tensión marítima",
   "archivo": "capas/zonas-de-tension-maritima.svg",
-  "bytes": 108432,
+  "bytes": 110220,
   "pdf": "pdf/zonas-de-tension-maritima.pdf",
-  "pdf_bytes": 199647,
+  "pdf_bytes": 199749,
   "encendida": 1,
+  "resumen": "Mares con ataques, interdicción o acoso a la navegación en 2026.",
   "que": "Áreas con ataques, interdicción o acoso a la navegación en 2026.",
   "fuentes": [
    {
@@ -340,10 +372,11 @@
   "id": "nombres-de-choke-points",
   "nombre": "Nombres de choke points",
   "archivo": "capas/nombres-de-choke-points.svg",
-  "bytes": 281437,
+  "bytes": 283225,
   "pdf": "pdf/nombres-de-choke-points.pdf",
-  "pdf_bytes": 239411,
+  "pdf_bytes": 239515,
   "encendida": 1,
+  "resumen": "Nombres de los estrechos y canales de paso obligado.",
   "que": "Nombre de los 14 choke points secundarios del mapa base y de los tres agregados (Drake, Bering, Mozambique).",
   "fuentes": [
    {
@@ -355,10 +388,11 @@
   "id": "rutas-articas",
   "nombre": "Rutas árticas",
   "archivo": "capas/rutas-articas.svg",
-  "bytes": 117638,
+  "bytes": 119426,
   "pdf": "pdf/rutas-articas.pdf",
-  "pdf_bytes": 199543,
+  "pdf_bytes": 199644,
   "encendida": 1,
+  "resumen": "Rutas del Ártico, navegables solo en verano.",
   "que": "Trazado esquemático de la Ruta Marítima del Norte y del Paso del Noroeste, de uso estacional.",
   "fuentes": [
    {
@@ -374,10 +408,11 @@
   "id": "rutas-maritimas-y-choke-points",
   "nombre": "Rutas marítimas y choke points",
   "archivo": "capas/rutas-maritimas-y-choke-points.svg",
-  "bytes": 128058,
+  "bytes": 129846,
   "pdf": "pdf/rutas-maritimas-y-choke-points.pdf",
-  "pdf_bytes": 202845,
+  "pdf_bytes": 202947,
   "encendida": 1,
+  "resumen": "Principales rutas del comercio marítimo y sus pasos obligados.",
   "que": "Líneas estratégicas de comunicación marítima, rutas secundarias y choke points primarios y secundarios.",
   "fuentes": [
    {
@@ -389,10 +424,11 @@
   "id": "cables-submarinos",
   "nombre": "Cables submarinos",
   "archivo": "capas/cables-submarinos.svg",
-  "bytes": 732111,
+  "bytes": 733899,
   "pdf": "pdf/cables-submarinos.pdf",
-  "pdf_bytes": 219002,
+  "pdf_bytes": 219106,
   "encendida": 1,
+  "resumen": "Cables de comunicaciones bajo el mar y sus estaciones en tierra.",
   "que": "Cables submarinos de comunicaciones y estaciones de amarre.",
   "fuentes": [
    {
@@ -404,10 +440,11 @@
   "id": "buques",
   "nombre": "Buques",
   "archivo": "capas/buques.svg",
-  "bytes": 264715,
+  "bytes": 266503,
   "pdf": "pdf/buques.pdf",
-  "pdf_bytes": 234197,
+  "pdf_bytes": 234303,
   "encendida": 1,
+  "resumen": "Siluetas de buques, solo ilustrativas.",
   "que": "Siluetas ilustrativas de buques.",
   "fuentes": [
    {
@@ -419,10 +456,11 @@
   "id": "nombres-de-paises-y-capitales",
   "nombre": "Nombres de países y capitales",
   "archivo": "capas/nombres-de-paises-y-capitales.svg",
-  "bytes": 1301764,
+  "bytes": 1303552,
   "pdf": "pdf/nombres-de-paises-y-capitales.pdf",
-  "pdf_bytes": 450724,
+  "pdf_bytes": 450826,
   "encendida": 1,
+  "resumen": "Nombres de países, ciudades y capitales.",
   "que": "Nombres de países, ciudades y capitales.",
   "fuentes": [
    {
@@ -434,10 +472,11 @@
   "id": "oceanos-y-mares",
   "nombre": "Océanos y mares",
   "archivo": "capas/oceanos-y-mares.svg",
-  "bytes": 502963,
+  "bytes": 504751,
   "pdf": "pdf/oceanos-y-mares.pdf",
-  "pdf_bytes": 308837,
+  "pdf_bytes": 308938,
   "encendida": 1,
+  "resumen": "Nombres de océanos y mares.",
   "que": "Nombres de océanos y mares, incluidos los 19 agregados en 2026 y los mares antárticos.",
   "fuentes": [
    {
@@ -449,10 +488,11 @@
   "id": "tratado-antartico-60-s",
   "nombre": "Tratado Antártico (60° S)",
   "archivo": "capas/tratado-antartico-60-s.svg",
-  "bytes": 122192,
+  "bytes": 123980,
   "pdf": "pdf/tratado-antartico-60-s.pdf",
-  "pdf_bytes": 199090,
+  "pdf_bytes": 199194,
   "encendida": 1,
+  "resumen": "Paralelo 60° S, límite del Tratado Antártico.",
   "que": "Paralelo 60° S, límite del área de aplicación del Tratado Antártico (artículo VI).",
   "fuentes": [
    {
@@ -465,10 +505,11 @@
   "id": "antartida",
   "nombre": "Antártida",
   "archivo": "capas/antartida.svg",
-  "bytes": 658556,
+  "bytes": 660344,
   "pdf": "pdf/antartida.pdf",
-  "pdf_bytes": 347026,
+  "pdf_bytes": 347130,
   "encendida": 1,
+  "resumen": "Costa, islas y barreras de hielo de la Antártida.",
   "que": "Costa, islas y barreras de hielo de la Antártida.",
   "fuentes": [
    {
@@ -481,10 +522,11 @@
   "id": "paises",
   "nombre": "Países",
   "archivo": "capas/paises.svg",
-  "bytes": 9720817,
+  "bytes": 9722605,
   "pdf": "pdf/paises.pdf",
-  "pdf_bytes": 29436288,
+  "pdf_bytes": 29436388,
   "encendida": 1,
+  "resumen": "Países, fronteras y relieve de tierra firme.",
   "que": "Países y fronteras, con el relieve de tierra firme.",
   "fuentes": [
    {
@@ -500,10 +542,11 @@
   "id": "relieve-y-oceano",
   "nombre": "Relieve y océano",
   "archivo": "capas/relieve-y-oceano.svg",
-  "bytes": 625464,
+  "bytes": 627252,
   "pdf": "pdf/relieve-y-oceano.pdf",
-  "pdf_bytes": 426824,
+  "pdf_bytes": 426929,
   "encendida": 1,
+  "resumen": "Fondo oceánico y relieve de base.",
   "que": "Relieve continental y fondo oceánico.",
   "fuentes": [
    {

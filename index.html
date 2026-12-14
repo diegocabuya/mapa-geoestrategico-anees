@@ -330,11 +330,21 @@ $("descargar").onclick = async () => {
   b.disabled = true; est.textContent = "Preparando el PDF…";
   try {
     const { bytes, n } = await armarPDF(imprenta);
-    const a = document.createElement("a"); a.href = URL.createObjectURL(new Blob([bytes], { type: "application/pdf" }));
-    a.download = "Mapa geoestrategico ANEES" + (imprenta ? " - imprenta" : "") + ".pdf"; a.click();
-    setTimeout(() => URL.revokeObjectURL(a.href), 60000);
+    const nombre = "Mapa geoestrategico ANEES" + (imprenta ? " - imprenta" : "") + ".pdf", blob = new Blob([bytes], { type: "application/pdf" });
+    if (window.claude?.use) {   // en claude.ai la página no descarga sola: pasa por la capacidad «downloads»
+      const dl = await window.claude.use("downloads");
+      if (!dl) throw { code: "unavailable" };
+      await dl.save({ filename: nombre, data: blob });
+    } else {
+      const a = document.createElement("a"); a.href = URL.createObjectURL(blob); a.download = nombre; a.click();
+      setTimeout(() => URL.revokeObjectURL(a.href), 60000);
+    }
     est.textContent = `Listo: ${n} capas, ${mb(bytes.length)} MB.`;
-  } catch (e) { est.textContent = "No se pudo preparar el PDF. Recargue la página e intente de nuevo."; }
+  } catch (e) {
+    est.textContent = e?.code === "declined" ? "Descarga cancelada."
+      : e?.code ? "La descarga no está disponible en esta vista. Use el sitio https://diegocabuya.github.io/mapa-geoestrategico-anees/"
+      : "No se pudo preparar el PDF. Recargue la página e intente de nuevo.";
+  }
   b.disabled = false;
 };
 window.armarPDF = armarPDF;   // para probarlo sin descargar

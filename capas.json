@@ -33,9 +33,9 @@
   "id": "creditos",
   "nombre": "Créditos",
   "archivo": "capas/creditos.svg",
-  "bytes": 288469,
+  "bytes": 290904,
   "pdf": "pdf/creditos.pdf",
-  "pdf_bytes": 201018,
+  "pdf_bytes": 201036,
   "encendida": 1,
   "que": "Autoría, licencia y aviso de responsabilidad.",
   "fuentes": [
@@ -97,7 +97,7 @@
   "archivo": "capas/puertos-de-contenedores.svg",
   "bytes": 260134,
   "pdf": "pdf/puertos-de-contenedores.pdf",
-  "pdf_bytes": 204099,
+  "pdf_bytes": 204101,
   "encendida": 0,
   "que": "Los 20 mayores puertos de contenedores del mundo por movimiento de 2025, en millones de TEU.",
   "fuentes": [
@@ -406,7 +406,7 @@
   "archivo": "capas/buques.svg",
   "bytes": 264715,
   "pdf": "pdf/buques.pdf",
-  "pdf_bytes": 234194,
+  "pdf_bytes": 234197,
   "encendida": 1,
   "que": "Siluetas ilustrativas de buques.",
   "fuentes": [
@@ -481,14 +481,18 @@
   "id": "paises",
   "nombre": "Países",
   "archivo": "capas/paises.svg",
-  "bytes": 4822147,
+  "bytes": 9720817,
   "pdf": "pdf/paises.pdf",
-  "pdf_bytes": 3175787,
+  "pdf_bytes": 29436288,
   "encendida": 1,
-  "que": "Países y fronteras.",
+  "que": "Países y fronteras, con el relieve de tierra firme.",
   "fuentes": [
    {
     "cita": "ANEES. Mapa mural ANEES (2025). Nombres, límites y ubicaciones son de referencia y no constituyen posición oficial sobre soberanía ni delimitación."
+   },
+   {
+    "cita": "Natural Earth. Cross Blended Hypso with Shaded Relief, Water, and Drainages, escala 1:10 m, versión 2.0.0 (dominio público). Da el detalle del relieve sombreado, a 300 ppp en el PDF, sobre los colores del relieve original.",
+    "url": "https://www.naturalearthdata.com/downloads/10m-cross-blend-hypso/cross-blended-hypso-with-shaded-relief-water-and-drainages/"
    }
   ]
  },

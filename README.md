@@ -7,8 +7,9 @@ rutas marítimas, choke points, cables submarinos, conflictos armados y zonas de
 (minerales críticos, petróleo y gas, puertos de contenedores, PIB y riqueza, poder militar, narcotráfico, pesca ilegal,
 crimen organizado y piratería, migración por mar), cada una con sus fuentes en la pestaña «Fuentes».
 
-El botón «Descargar esta vista» arma en el navegador un PDF vectorial a tamaño real (165 × 100 cm) con las capas
-encendidas, y, si se pide, con sangrado de 5 mm y marcas de corte para imprenta. Cada capa está en `pdf/`.
+El botón «Descargar esta vista» arma en el navegador un PDF a tamaño real (165 × 100 cm) con las capas encendidas:
+vectorial, con el relieve a 300 ppp (150 ppp si se imprime al doble), apto para litografía; pesa de 30 a 45 MB. Si se
+pide, lleva sangrado de 5 mm y marcas de corte para imprenta. Cada capa está en `pdf/`.
 
 Consulta en línea: https://diegocabuya.github.io/mapa-geoestrategico-anees/
 
@@ -29,4 +30,5 @@ Quien lo use lo hace bajo su propia responsabilidad.
 
 Uso académico bajo licencia
 [Creative Commons Atribución-NoComercial 4.0 Internacional (CC BY-NC 4.0)](https://creativecommons.org/licenses/by-nc/4.0/deed.es):
-puede copiarse y adaptarse citando la fuente, sin fines comerciales.
+puede copiarse y adaptarse citando la fuente, sin fines comerciales. Antártida y detalle del relieve:
+[Natural Earth](https://www.naturalearthdata.com/) (dominio público).

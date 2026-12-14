@@ -1,0 +1,460 @@
+[
+ {
+  "id": "titulo-y-escudo",
+  "nombre": "Título y escudo",
+  "archivo": "capas/titulo-y-escudo.svg",
+  "bytes": 218120,
+  "encendida": 1,
+  "que": "Escudo y nombre de la Academia; título del mapa.",
+  "fuentes": [
+   {
+    "cita": "Academia Naval de Estudios Estratégicos (ANEES). Mapa mural ANEES: rutas marítimas y choke points [archivo de Adobe Illustrator], 25 de noviembre de 2025. Escudo redibujado en vector."
+   }
+  ]
+ },
+ {
+  "id": "leyenda",
+  "nombre": "Leyenda",
+  "archivo": "capas/leyenda.svg",
+  "bytes": 172708,
+  "encendida": 1,
+  "que": "Convenciones del mapa base y de las capas agregadas en 2026.",
+  "fuentes": [
+   {
+    "cita": "ANEES, 2026. Elaboración propia."
+   }
+  ]
+ },
+ {
+  "id": "creditos",
+  "nombre": "Créditos",
+  "archivo": "capas/creditos.svg",
+  "bytes": 197203,
+  "encendida": 1,
+  "que": "Autoría, licencia y aviso de responsabilidad.",
+  "fuentes": [
+   {
+    "cita": "Creative Commons. Atribución-NoComercial 4.0 Internacional (CC BY-NC 4.0).",
+    "url": "https://creativecommons.org/licenses/by-nc/4.0/deed.es"
+   }
+  ]
+ },
+ {
+  "id": "minerales-criticos",
+  "nombre": "Minerales críticos",
+  "archivo": "capas/minerales-criticos.svg",
+  "bytes": 287424,
+  "encendida": 0,
+  "que": "Principales países productores de 12 minerales críticos: porcentaje de la producción minera mundial de 2025 (estimada). El punto marca la zona minera principal del país, en ubicación aproximada.",
+  "fuentes": [
+   {
+    "cita": "U.S. Geological Survey (USGS). Mineral Commodity Summaries 2026, febrero de 2026. Capítulos de cobalto, cobre, galio, grafito, litio, manganeso, níquel, grupo del platino, tantalio, tierras raras y tungsteno (tabla «World Mine Production and Reserves»).",
+    "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf"
+   },
+   {
+    "cita": "USGS. Mineral Commodity Summaries 2026: tantalio (coltán).",
+    "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-tantalum.pdf"
+   },
+   {
+    "cita": "USGS. Mineral Commodity Summaries 2026: germanio (sin datos de producción por país).",
+    "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-germanium.pdf"
+   }
+  ],
+  "nota": "Porcentajes calculados por la ANEES sobre el «World total (rounded)» del USGS; el galio de China (99 %) es la cifra del propio USGS."
+ },
+ {
+  "id": "petroleo-y-gas",
+  "nombre": "Petróleo y gas",
+  "archivo": "capas/petroleo-y-gas.svg",
+  "bytes": 243144,
+  "encendida": 0,
+  "que": "Producción de petróleo (8 mayores) y de gas natural (6 mayores), exportación de GNL (5 mayores), en porcentaje mundial de 2025; petróleo en tránsito por los choke points (primer semestre de 2025). Los círculos se ubican en la cuenca principal, en posición aproximada.",
+  "fuentes": [
+   {
+    "cita": "Energy Institute. Statistical Review of World Energy 2026, 75.ª edición (datos de 2025): «Oil: Production», p. 31; «Natural gas: Production», p. 47; «Natural gas: LNG exports», p. 53.",
+    "url": "https://www.energyinst.org/statistical-review/resources-and-data-downloads"
+   },
+   {
+    "cita": "U.S. Energy Information Administration (EIA). World Oil Transit Chokepoints, actualizado el 3 de marzo de 2026, tabla 1.",
+    "url": "https://www.eia.gov/international/content/analysis/special_topics/World_Oil_Transit_Chokepoints"
+   }
+  ],
+  "nota": "El informe del Energy Institute se leyó en una copia íntegra alojada por KPMG; cotejar con el archivo de energyinst.org."
+ },
+ {
+  "id": "puertos-de-contenedores",
+  "nombre": "Puertos de contenedores",
+  "archivo": "capas/puertos-de-contenedores.svg",
+  "bytes": 259874,
+  "encendida": 0,
+  "que": "Los 20 mayores puertos de contenedores del mundo por movimiento de 2025, en millones de TEU.",
+  "fuentes": [
+   {
+    "cita": "Lloyd's List. One Hundred Container Ports 2026 (agosto de 2026).",
+    "url": "https://www.lloydslist.com/one-hundred-container-ports-2026"
+   }
+  ]
+ },
+ {
+  "id": "pib-y-riqueza",
+  "nombre": "PIB y riqueza",
+  "archivo": "capas/pib-y-riqueza.svg",
+  "bytes": 238316,
+  "encendida": 0,
+  "que": "Las 15 mayores economías por PIB nominal de 2026 (estimación del FMI) y su porcentaje del PIB mundial; concentración de la riqueza personal en 2025.",
+  "fuentes": [
+   {
+    "cita": "Fondo Monetario Internacional (FMI). World Economic Outlook, octubre de 2026, serie NGDPD (PIB a precios corrientes, miles de millones de USD).",
+    "url": "https://www.imf.org/external/datamapper/NGDPD@WEO"
+   },
+   {
+    "cita": "UBS. Global Wealth Report 2026 (30 de junio de 2026), pp. 11 y 23.",
+    "url": "https://www.ubs.com/content/dam/assets/wm/static/gwr/global-wealth-report-en-2026.pdf"
+   }
+  ],
+  "nota": "Porcentajes del PIB calculados por la ANEES sobre el total mundial del FMI (128 003,776 miles de millones de USD). Cifras del FMI cotejadas en su API el 2026-12-12."
+ },
+ {
+  "id": "poder-militar",
+  "nombre": "Poder militar",
+  "archivo": "capas/poder-militar.svg",
+  "bytes": 263104,
+  "encendida": 0,
+  "que": "Los 10 mayores gastos militares de 2025 (miles de millones de USD y porcentaje del gasto mundial) y el inventario de ojivas nucleares en enero de 2026.",
+  "fuentes": [
+   {
+    "cita": "SIPRI. Trends in World Military Expenditure, 2025. SIPRI Fact Sheet, abril de 2026, tabla 1.",
+    "url": "https://www.sipri.org/sites/default/files/2026-04/2604_milex_2025.pdf"
+   },
+   {
+    "cita": "SIPRI. SIPRI Yearbook 2026: Armaments, Disarmament and International Security. Resumen, «World nuclear forces, January 2026».",
+    "url": "https://www.sipri.org/sites/default/files/2026-06/yb26_summary_en_1.pdf"
+   }
+  ],
+  "nota": "Las cifras entre corchetes y todas las de ojivas son estimaciones del SIPRI."
+ },
+ {
+  "id": "narcotrafico",
+  "nombre": "Narcotráfico",
+  "archivo": "capas/narcotrafico.svg",
+  "bytes": 278572,
+  "encendida": 0,
+  "que": "Zonas de cultivo de coca y adormidera y de producción de drogas sintéticas, y rutas principales de cocaína, opiáceos y drogas sintéticas. Grosor de las flechas según la escala de volumen de los mapas de flujos de UNODC. Trazados esquemáticos: la fuente respalda origen, destino y sentido, no el recorrido.",
+  "fuentes": [
+   {
+    "cita": "UNODC. World Drug Report 2026 (26 de junio de 2026), versión en línea: cultivo de coca (p. 49), flujos de cocaína 2021-2024 (p. 51), opio (pp. 65-66), metanfetamina (p. 17).",
+    "url": "https://data.unodc.org/wdr2026"
+   },
+   {
+    "cita": "UNODC. World Drug Report 2026, Highlights (pp. 22-31: cocaína, opiáceos, drogas sintéticas y rutas del captagón).",
+    "url": "https://www.unodc.org/documents/data-and-analysis/WDR_2026/WDR26_Highlights.pdf"
+   },
+   {
+    "cita": "UNODC. Afghanistan Opium Survey 2026 (noviembre de 2026), p. 3.",
+    "url": "https://www.drugsandalcohol.ie/47129/1/Afghanistan_Opium_Survey_2026.pdf"
+   },
+   {
+    "cita": "UNODC. Synthetic Drugs in East and Southeast Asia 2026, mapa 2 y pp. vii-viii.",
+    "url": "https://www.unodc.org/roseap/uploads/documents/Publications/2026/Synthetic_Drugs_in_East_and_Southeast_Asia_2026.pdf"
+   },
+   {
+    "cita": "UNODC. World Drug Report 2020: Main heroin trafficking routes, 2014-2018 (rutas de opiáceos sur, norte y del Triángulo Dorado).",
+    "url": "https://www.unodc.org/wdr2020/field/WDR2020_Heroin_trafficking_routes.pdf"
+   },
+   {
+    "cita": "UNODC. Opiates and methamphetamine trafficking on the Balkan route (presentación, 18 de noviembre de 2025).",
+    "url": "https://www.cepal.org/sites/default/files/events/files/3_opiates_methamphetamine_unodc.pdf"
+   },
+   {
+    "cita": "Congressional Research Service. In Focus IF10890 (7 de octubre de 2026), que cita el INCSR del Departamento de Estado (marzo de 2025): México como origen del fentanilo que llega a EE. UU.",
+    "url": "https://www.everycrsreport.com/files/2026-10-07_IF10890_a90986132d374b6ff4ae21e90db1000cb3cfc131.html"
+   }
+  ],
+  "nota": "Las rutas de opiáceos van punteadas: UNODC registra una caída del 95 % de la producción afgana desde 2023 y no publica mapa de flujos de heroína en 2026. Ubicaciones y trazados son esquemáticos."
+ },
+ {
+  "id": "pesca-ilegal",
+  "nombre": "Pesca ilegal",
+  "archivo": "capas/pesca-ilegal.svg",
+  "bytes": 277131,
+  "encendida": 0,
+  "que": "Once zonas críticas de pesca ilegal, no declarada y no reglamentada (INDNR) o de pesca industrial sin rastreo público (que no equivale siempre a pesca ilegal), y los países con mayor riesgo según el índice de pesca INDNR 2025.",
+  "fuentes": [
+   {
+    "cita": "Welch, H., et al. (2022). Science Advances, 8, eabq2109 (focos de apagado del AIS, 2017-2019: milla 201, noroeste del Pacífico, África occidental).",
+    "url": "https://www.science.org/doi/10.1126/sciadv.abq2109"
+   },
+   {
+    "cita": "Paolo, F. S., et al. (2024). Satellite mapping reveals extensive industrial activity at sea. Nature, 625, 85-91 (72-76 % de los pesqueros industriales sin rastreo público, 2017-2021).",
+    "url": "https://www.nature.com/articles/s41586-023-06825-8"
+   },
+   {
+    "cita": "Park, J., et al. (2020). Science Advances, 6, eabb1197 (flota china en aguas de Corea del Norte, 2017-2018), según la nota de Global Fishing Watch.",
+    "url": "https://globalfishingwatch.org/press-release/illegal-fishing-north-korea/"
+   },
+   {
+    "cita": "Seto, K., et al. (2023). Science Advances, 9(10), eadd8125 (pesca de calamar no reglamentada, 2017-2020).",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10005170"
+   },
+   {
+    "cita": "Global Initiative against Transnational Organized Crime (GI-TOC) y Poseidon. IUU Fishing Risk Index 2025 (24 de noviembre de 2025), fichas por país.",
+    "url": "https://iuufishingindex.net"
+   },
+   {
+    "cita": "FAO. Pesca ilegal, no declarada y no reglamentada (INDNR).",
+    "url": "https://www.fao.org/iuu-fishing/en/"
+   }
+  ],
+  "nota": "Ubicación de las zonas aproximada. Las cifras de Park et al. vienen de la nota de prensa de Global Fishing Watch."
+ },
+ {
+  "id": "crimen-organizado-y-pirateria",
+  "nombre": "Crimen organizado y piratería",
+  "archivo": "capas/crimen-organizado-y-pirateria.svg",
+  "bytes": 280605,
+  "encendida": 0,
+  "que": "Mapa de calor de los 20 países con mayor criminalidad según el Índice Global de Crimen Organizado 2025 (escala de 1 a 10), e incidentes de piratería y robo a mano armada contra buques en 2025 en las zonas más activas.",
+  "fuentes": [
+   {
+    "cita": "GI-TOC. Global Organized Crime Index 2025 (10 de noviembre de 2025; datos de 2024): clasificación y conjunto de datos.",
+    "url": "https://ocindex.net/rankings"
+   },
+   {
+    "cita": "GI-TOC. Global Organized Crime Index 2025, nota de prensa (umbral de influencia «severa»: 7,5).",
+    "url": "https://globalinitiative.net/wp-content/uploads/2025/10/EN-GOCI25-PR.pdf"
+   },
+   {
+    "cita": "ICC International Maritime Bureau (IMB). Informe anual de piratería y robo a mano armada contra buques, 2025 (15 de enero de 2026): 137 incidentes; estrecho de Singapur 80, golfo de Guinea 21, Indonesia 12.",
+    "url": "https://iccwbo.org/news-publications/report/global-maritime-piracy-and-armed-robbery-increased-in-2025/"
+   },
+   {
+    "cita": "Safety4Sea (15 de octubre de 2026), sobre el balance del IMB de enero a septiembre de 2026: 8 buques secuestrados, todos por piratas somalíes.",
+    "url": "https://safety4sea.com/imb-lowest-january-to-september-piracy-levels-in-over-three-decades/"
+   }
+  ],
+  "nota": "El círculo va en el centro aproximado del país. Las cifras de piratería son del IMB, que cuenta solo lo que reportan los buques; la OMI y ReCAAP dan otras cifras y no se mezclan."
+ },
+ {
+  "id": "migracion-por-mar",
+  "nombre": "Migración por mar",
+  "archivo": "capas/migracion-por-mar.svg",
+  "bytes": 231222,
+  "encendida": 0,
+  "que": "Rutas marítimas de migración irregular con su número de muertos y desaparecidos en 2025.",
+  "fuentes": [
+   {
+    "cita": "Organización Internacional para las Migraciones (OIM). Missing Migrants Project, base de datos (descarga del 12 de diciembre de 2026).",
+    "url": "https://missingmigrants.iom.int/downloads"
+   },
+   {
+    "cita": "Euronews (21 de abril de 2026), sobre el informe anual de la OIM: 7 904 muertos y desaparecidos en 2025 en todas las rutas.",
+    "url": "https://www.euronews.com/2026/04/21/almost-8000-people-died-or-disappeared-on-migration-routes-in-2025-iom-says"
+   }
+  ],
+  "nota": "Cifras por ruta: suma de la ANEES sobre los registros de la base de datos, que la OIM revisa (7 927 a la fecha de consulta). Trazados esquemáticos."
+ },
+ {
+  "id": "conflictos-armados",
+  "nombre": "Conflictos armados",
+  "archivo": "capas/conflictos-armados.svg",
+  "bytes": 327979,
+  "encendida": 1,
+  "que": "Guerras con más de 1.000 muertes en combate en 2026 y fecha de inicio de su fase actual. Situación a diciembre de 2026.",
+  "fuentes": [
+   {
+    "cita": "Wikipedia. List of ongoing armed conflicts (consultada en diciembre de 2026), con los umbrales del UCDP.",
+    "url": "https://en.wikipedia.org/wiki/List_of_ongoing_armed_conflicts"
+   },
+   {
+    "cita": "Uppsala Conflict Data Program (UCDP). Definiciones de conflicto armado y de muertes en combate.",
+    "url": "https://ucdp.uu.se/"
+   },
+   {
+    "cita": "Artículo de Wikipedia de cada conflicto, para la fecha de inicio: ver el cuadro de conflictos del visor."
+   }
+  ]
+ },
+ {
+  "id": "zonas-de-tension-maritima",
+  "nombre": "Zonas de tensión marítima",
+  "archivo": "capas/zonas-de-tension-maritima.svg",
+  "bytes": 108172,
+  "encendida": 1,
+  "que": "Áreas con ataques, interdicción o acoso a la navegación en 2026.",
+  "fuentes": [
+   {
+    "cita": "Wikipedia. 2026 Strait of Hormuz crisis.",
+    "url": "https://en.wikipedia.org/wiki/2026_Strait_of_Hormuz_crisis"
+   },
+   {
+    "cita": "Wikipedia. Red Sea crisis.",
+    "url": "https://en.wikipedia.org/wiki/Red_Sea_crisis"
+   },
+   {
+    "cita": "ICC International Maritime Bureau (IMB). Maritime piracy incidents fall to lowest since 1992 but risk remains.",
+    "url": "https://iccwbo.org/news-publications/news/maritime-piracy-incidents-fall-to-lowest-since-1992-but-risk-remains/"
+   },
+   {
+    "cita": "CNN, 3 de noviembre de 2026. Ataques con drones en el mar Negro.",
+    "url": "https://www.cnn.com/2026/11/03/europe/ukraine-black-sea-drone-attacks-intl"
+   },
+   {
+    "cita": "USNI News, 9 de octubre de 2026. Incidentes entre Filipinas y China en el mar de la China Meridional y el estrecho de Luzón.",
+    "url": "https://news.usni.org/2026/10/09/philippine-and-chinese-incidents-spike-in-south-china-sea-luzon-strait"
+   },
+   {
+    "cita": "Al Jazeera, 18 de octubre de 2026. Taiwán expulsa 16 buques chinos acusados de acoso marítimo.",
+    "url": "https://www.aljazeera.com/news/2026/10/18/taiwan-drives-away-16-chinese-ships-accused-of-maritime-harassment"
+   }
+  ]
+ },
+ {
+  "id": "nombres-de-choke-points",
+  "nombre": "Nombres de choke points",
+  "archivo": "capas/nombres-de-choke-points.svg",
+  "bytes": 281177,
+  "encendida": 1,
+  "que": "Nombre de los 14 choke points secundarios del mapa base y de los tres agregados (Drake, Bering, Mozambique).",
+  "fuentes": [
+   {
+    "cita": "ANEES. Mapa mural ANEES (2025): ubicación de los choke points. Nombres asignados por la ANEES en 2026."
+   }
+  ]
+ },
+ {
+  "id": "rutas-articas",
+  "nombre": "Rutas árticas",
+  "archivo": "capas/rutas-articas.svg",
+  "bytes": 117378,
+  "encendida": 1,
+  "que": "Trazado esquemático de la Ruta Marítima del Norte y del Paso del Noroeste, de uso estacional.",
+  "fuentes": [
+   {
+    "cita": "Consejo Ártico, grupo PAME. Arctic Shipping Status Reports.",
+    "url": "https://pame.is/ourwork/arctic-shipping/arctic-shipping-status-reports/"
+   },
+   {
+    "cita": "ANEES. Boletín de Estudios Estratégicos n.º 2: el Ártico."
+   }
+  ]
+ },
+ {
+  "id": "rutas-maritimas-y-choke-points",
+  "nombre": "Rutas marítimas y choke points",
+  "archivo": "capas/rutas-maritimas-y-choke-points.svg",
+  "bytes": 127798,
+  "encendida": 1,
+  "que": "Líneas estratégicas de comunicación marítima, rutas secundarias y choke points primarios y secundarios.",
+  "fuentes": [
+   {
+    "cita": "ANEES. Mapa mural ANEES: rutas marítimas y choke points [Adobe Illustrator], 25 de noviembre de 2025. El archivo no declara la fuente de las rutas."
+   }
+  ]
+ },
+ {
+  "id": "cables-submarinos",
+  "nombre": "Cables submarinos",
+  "archivo": "capas/cables-submarinos.svg",
+  "bytes": 731851,
+  "encendida": 1,
+  "que": "Cables submarinos de comunicaciones y estaciones de amarre.",
+  "fuentes": [
+   {
+    "cita": "ANEES. Mapa mural ANEES (2025). El archivo no declara la fuente de los cables."
+   }
+  ]
+ },
+ {
+  "id": "buques",
+  "nombre": "Buques",
+  "archivo": "capas/buques.svg",
+  "bytes": 264455,
+  "encendida": 1,
+  "que": "Siluetas ilustrativas de buques.",
+  "fuentes": [
+   {
+    "cita": "ANEES. Mapa mural ANEES (2025)."
+   }
+  ]
+ },
+ {
+  "id": "nombres-de-paises-y-capitales",
+  "nombre": "Nombres de países y capitales",
+  "archivo": "capas/nombres-de-paises-y-capitales.svg",
+  "bytes": 1301504,
+  "encendida": 1,
+  "que": "Nombres de países, ciudades y capitales.",
+  "fuentes": [
+   {
+    "cita": "ANEES. Mapa mural ANEES (2025), corregido por la ANEES en diciembre de 2026: 41 rótulos, 8 ubicaciones y las capitales de Birmania (Naipyidó), Tanzania (Dodoma) y Burundi (Gitega)."
+   }
+  ]
+ },
+ {
+  "id": "oceanos-y-mares",
+  "nombre": "Océanos y mares",
+  "archivo": "capas/oceanos-y-mares.svg",
+  "bytes": 502703,
+  "encendida": 1,
+  "que": "Nombres de océanos y mares, incluidos los 19 agregados en 2026 y los mares antárticos.",
+  "fuentes": [
+   {
+    "cita": "ANEES. Mapa mural ANEES (2025), completado por la ANEES en 2026."
+   }
+  ]
+ },
+ {
+  "id": "tratado-antartico-60-s",
+  "nombre": "Tratado Antártico (60° S)",
+  "archivo": "capas/tratado-antartico-60-s.svg",
+  "bytes": 121932,
+  "encendida": 1,
+  "que": "Paralelo 60° S, límite del área de aplicación del Tratado Antártico (artículo VI).",
+  "fuentes": [
+   {
+    "cita": "Tratado Antártico, Washington, 1959, artículo VI. Secretaría del Tratado Antártico.",
+    "url": "https://www.ats.aq/e/antarctictreaty.html"
+   }
+  ]
+ },
+ {
+  "id": "antartida",
+  "nombre": "Antártida",
+  "archivo": "capas/antartida.svg",
+  "bytes": 658296,
+  "encendida": 1,
+  "que": "Costa, islas y barreras de hielo de la Antártida.",
+  "fuentes": [
+   {
+    "cita": "Natural Earth. Land y Antarctic ice shelves, escala 1:50 m (dominio público).",
+    "url": "https://www.naturalearthdata.com/downloads/50m-physical-vectors/"
+   }
+  ]
+ },
+ {
+  "id": "paises",
+  "nombre": "Países",
+  "archivo": "capas/paises.svg",
+  "bytes": 4821887,
+  "encendida": 1,
+  "que": "Países y fronteras.",
+  "fuentes": [
+   {
+    "cita": "ANEES. Mapa mural ANEES (2025). Nombres, límites y ubicaciones son de referencia y no constituyen posición oficial sobre soberanía ni delimitación."
+   }
+  ]
+ },
+ {
+  "id": "relieve-y-oceano",
+  "nombre": "Relieve y océano",
+  "archivo": "capas/relieve-y-oceano.svg",
+  "bytes": 625204,
+  "encendida": 1,
+  "que": "Relieve continental y fondo oceánico.",
+  "fuentes": [
+   {
+    "cita": "ANEES. Mapa mural ANEES (2025). La imagen de relieve es de la ANEES."
+   }
+  ]
+ }
+]

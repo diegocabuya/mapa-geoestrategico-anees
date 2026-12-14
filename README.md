@@ -7,10 +7,26 @@ rutas marítimas, choke points, cables submarinos, conflictos armados y zonas de
 (minerales críticos, petróleo y gas, puertos de contenedores, PIB y riqueza, poder militar, narcotráfico, pesca ilegal,
 crimen organizado y piratería, migración por mar), cada una con sus fuentes en la pestaña «Fuentes».
 
+El botón «Descargar esta vista» arma en el navegador un PDF vectorial a tamaño real (165 × 100 cm) con las capas
+encendidas, y, si se pide, con sangrado de 5 mm y marcas de corte para imprenta. Cada capa está en `pdf/`.
+
 Consulta en línea: https://diegocabuya.github.io/mapa-geoestrategico-anees/
 
-## Licencia
+## Aviso y descargo de responsabilidad
 
-Elaborado por la ANEES, 2026. Obra bajo licencia
-[Creative Commons Atribución-NoComercial 4.0 Internacional (CC BY-NC 4.0)](https://creativecommons.org/licenses/by-nc/4.0/deed.es).
-Nombres, límites y ubicaciones son de referencia y no constituyen posición oficial sobre soberanía ni delimitación.
+Elaborado por la Academia Naval de Estudios Estratégicos (ANEES), Armada Nacional de Colombia, 2026.
+
+Material académico y didáctico, de apoyo a la docencia y al análisis estratégico. No es un documento oficial ni una carta
+náutica: no sirve para la navegación, no expresa la posición oficial de la Armada Nacional ni del Gobierno de Colombia y no
+ha sido sometido a revisión por pares.
+
+Nombres, límites, rutas y ubicaciones son de referencia y no constituyen posición sobre soberanía ni delimitación. Los datos
+temáticos son de fuentes de terceros, citadas en el visor, con corte a diciembre de 2026: las cifras son las de la fuente y
+la ubicación de los símbolos es aproximada.
+
+La ANEES no se hace responsable del uso que terceros den a este material ni de las decisiones que se tomen con base en él.
+Quien lo use lo hace bajo su propia responsabilidad.
+
+Uso académico bajo licencia
+[Creative Commons Atribución-NoComercial 4.0 Internacional (CC BY-NC 4.0)](https://creativecommons.org/licenses/by-nc/4.0/deed.es):
+puede copiarse y adaptarse citando la fuente, sin fines comerciales.

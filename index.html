@@ -77,6 +77,13 @@ h3{font-size:18px;margin:22px 0 8px}
 .item .f a{margin-right:12px}
 section{margin-bottom:44px}
 .credito p{max-width:80ch;margin:0 0 10px}
+.descarga{margin:4px 0 6px;padding:10px 12px;border:1px solid var(--line);border-radius:8px;background:var(--bg)}
+.descarga p{margin:0 0 6px}
+.descarga .op{display:flex;gap:10px;align-items:center;min-height:44px;font-size:14px;cursor:pointer}
+.descarga .op input{width:20px;height:20px;accent-color:var(--acento);flex:none}
+.descarga button{width:100%;min-height:44px;border:0;border-radius:8px;background:var(--acento);color:#fff;font-weight:600}
+.descarga button:disabled{opacity:.6;cursor:progress}
+#estado-pdf{margin:6px 0 0;font-size:14px}
 @media(max-width:900px){.app{grid-template-columns:1fr;height:auto}#vp{height:64vh}aside{max-height:none}#lista{columns:2 220px;column-gap:20px}#lista .fila, #listab .fila{break-inside:avoid}}
 </style>
 </head>
@@ -104,6 +111,13 @@ section{margin-bottom:44px}
 <div id="p-capas" role="tabpanel" aria-labelledby="t-capas">
 <p>El mapa abre como se imprime (mapa general). Las capas temáticas se encienden aparte.</p>
 <div class="botones"><button id="general">Mapa general</button><button id="limpiar">Solo el relieve</button></div>
+<div class="descarga">
+<h3>Descargar en PDF</h3>
+<p>PDF vectorial a tamaño real (165 × 100 cm) con las capas encendidas. Incluye siempre el aviso y descargo de responsabilidad.</p>
+<label class="op"><input type="checkbox" id="imprenta"> Para imprenta: sangrado de 5 mm y marcas de corte</label>
+<button id="descargar">Descargar esta vista</button>
+<p id="estado-pdf" role="status"></p>
+</div>
 <h3>Capas temáticas</h3>
 <div id="lista"></div>
 <h3>Mapa base</h3>
@@ -134,11 +148,13 @@ section{margin-bottom:44px}
 <p class="intro">Cada capa del mapa con lo que muestra y de dónde sale. Las capas temáticas usan las ediciones más recientes de cada fuente disponibles en diciembre de 2026.</p>
 <div class="tabla"><table><thead><tr><th>Capa</th><th>Qué muestra</th><th>Fuentes</th></tr></thead><tbody id="tabla"></tbody></table></div>
 </section>
-<section class="credito">
-<h2>Licencia</h2>
+<section class="credito" id="aviso">
+<h2>Aviso y descargo de responsabilidad</h2>
 <p>Elaborado por la Academia Naval de Estudios Estratégicos (ANEES), Armada Nacional de Colombia, 2026.</p>
-<p>Uso académico. Obra bajo licencia <a href="https://creativecommons.org/licenses/by-nc/4.0/deed.es">Creative Commons Atribución-NoComercial 4.0 Internacional (CC BY-NC 4.0)</a>: puede copiarse y adaptarse citando la fuente, sin fines comerciales.</p>
-<p>Nombres, límites y ubicaciones son de referencia y no constituyen posición oficial sobre soberanía ni delimitación. Quien use esta imagen lo hace bajo su responsabilidad.</p>
+<p>Material académico y didáctico, de apoyo a la docencia y al análisis estratégico. No es un documento oficial ni una carta náutica: no sirve para la navegación, no expresa la posición oficial de la Armada Nacional ni del Gobierno de Colombia y no ha sido sometido a revisión por pares.</p>
+<p>Nombres, límites, rutas y ubicaciones son de referencia y no constituyen posición sobre soberanía ni delimitación. Los datos temáticos son de fuentes de terceros, citadas en el cuadro de cada capa y en la tabla de fuentes, con corte a diciembre de 2026: las cifras son las de la fuente y la ubicación de los símbolos es aproximada.</p>
+<p>La ANEES no se hace responsable del uso que terceros den a este material ni de las decisiones que se tomen con base en él. Quien lo use lo hace bajo su propia responsabilidad.</p>
+<p>Uso académico bajo licencia <a href="https://creativecommons.org/licenses/by-nc/4.0/deed.es">Creative Commons Atribución-NoComercial 4.0 Internacional (CC BY-NC 4.0)</a>: puede copiarse y adaptarse citando la fuente, sin fines comerciales.</p>
 </section>
 </main>
 <script>
@@ -269,6 +285,59 @@ vp.addEventListener("keydown", e => {
 const vigia = new ResizeObserver(() => { const ajustado = v.s <= min * 1.001; const [w, h] = tam(); min = Math.min(w / W, h / H); if (ajustado || v.s < min) v.s = min; pintar(); });
 vigia.observe(vp);
 ajustar(); fijar();
+
+// descargar la vista: un PDF vectorial de una página con las capas encendidas, apiladas como en el visor, más «Créditos»
+// (el aviso) aunque esté apagada. Cada capa viene de pdf/<id>.pdf (capas_pdf.py) y pdf-lib las pone una sobre otra.
+const PDFLIB = ["https://cdn.jsdelivr.net/npm/pdf-lib@1.17.1/dist/pdf-lib.min.js", "sha384-weMABwrltA6jWR8DDe9Jp5blk+tZQh7ugpCsF3JwSA53WZM9/14PjS5LAJNHNjAI"];
+const cargarLib = () => window.PDFLib ? Promise.resolve() : new Promise((ok, mal) => {
+  const s = document.createElement("script"); s.src = PDFLIB[0]; s.integrity = PDFLIB[1]; s.crossOrigin = "anonymous";
+  s.onload = ok; s.onerror = mal; document.head.appendChild(s); });
+async function armarPDF(imprenta) {
+  await cargarLib();
+  const L = PDFLib, mm = 72 / 25.4;
+  const capas = CAPAS.filter(c => c.id === "creditos" || $("c-" + c.id).checked).reverse();         // de abajo arriba
+  const datos = await Promise.all(capas.map(c => fetch(c.pdf).then(r => { if (!r.ok) throw new Error(c.id); return r.arrayBuffer(); })));
+  const doc = await L.PDFDocument.create();
+  const S = imprenta ? 5 * mm : 0, M = imprenta ? S + 10 * mm : 0;                                // sangrado y margen de marcas
+  const pag = doc.addPage([W + 2 * M, H + 2 * M]);
+  if (imprenta) { pag.setTrimBox(M, M, W, H); pag.setBleedBox(M - S, M - S, W + 2 * S, H + 2 * S); }
+  const franja = (x0, y0, w, h, dibujar) => {
+    pag.pushOperators(L.pushGraphicsState(), L.rectangle(x0, y0, w, h), L.clip(), L.endPath()); dibujar(); pag.pushOperators(L.popGraphicsState()); };
+  for (const d of datos) {
+    const [p] = await doc.embedPdf(d);
+    pag.drawPage(p, { x: M, y: M });
+    if (imprenta) for (const dx of [-W, 0, W]) {   // sangrado: a los lados el planisferio continúa; arriba y abajo, el borde en espejo
+      if (dx) franja(dx < 0 ? M - S : M + W, M, S, H, () => pag.drawPage(p, { x: M + dx, y: M }));
+      franja(M - S, M - S, W + 2 * S, S, () => pag.drawPage(p, { x: M + dx, y: M, yScale: -1 }));
+      franja(M - S, M + H, W + 2 * S, S, () => pag.drawPage(p, { x: M + dx, y: M + 2 * H, yScale: -1 }));
+    }
+  }
+  if (imprenta) {                                                         // marcas de corte en color de registro
+    const reg = L.cmyk(1, 1, 1, 1), largo = 8 * mm;
+    for (const [cx, sx] of [[M, -1], [M + W, 1]]) for (const [cy, sy] of [[M, -1], [M + H, 1]]) {
+      pag.drawLine({ start: { x: cx + sx * S, y: cy }, end: { x: cx + sx * (S + largo), y: cy }, thickness: .3, color: reg });
+      pag.drawLine({ start: { x: cx, y: cy + sy * S }, end: { x: cx, y: cy + sy * (S + largo) }, thickness: .3, color: reg });
+    }
+  }
+  doc.setTitle("Mapa geoestratégico ANEES"); doc.setLanguage("es-CO");
+  doc.setAuthor("Academia Naval de Estudios Estratégicos (ANEES), Armada Nacional de Colombia");
+  doc.setSubject("Material académico y didáctico; no es documento oficial ni carta náutica ni ha sido revisado por pares. Licencia CC BY-NC 4.0. Capas: " + capas.map(c => c.nombre).reverse().join(", ") + ".");
+  doc.setKeywords(["ANEES", "mapa geoestratégico", "geopolítica", "rutas marítimas"]); doc.setCreator("Visor del mapa geoestratégico ANEES");
+  return { bytes: await doc.save(), n: capas.length };
+}
+$("descargar").onclick = async () => {
+  const b = $("descargar"), est = $("estado-pdf"), imprenta = $("imprenta").checked;
+  b.disabled = true; est.textContent = "Preparando el PDF…";
+  try {
+    const { bytes, n } = await armarPDF(imprenta);
+    const a = document.createElement("a"); a.href = URL.createObjectURL(new Blob([bytes], { type: "application/pdf" }));
+    a.download = "Mapa geoestrategico ANEES" + (imprenta ? " - imprenta" : "") + ".pdf"; a.click();
+    setTimeout(() => URL.revokeObjectURL(a.href), 60000);
+    est.textContent = `Listo: ${n} capas, ${mb(bytes.length)} MB.`;
+  } catch (e) { est.textContent = "No se pudo preparar el PDF. Recargue la página e intente de nuevo."; }
+  b.disabled = false;
+};
+window.armarPDF = armarPDF;   // para probarlo sin descargar
 
 // ubicar un conflicto o una zona en el mapa
 function ubicar(x, y, capa) {

@@ -68,12 +68,12 @@
   "id": "minerales-criticos",
   "nombre": "Minerales críticos",
   "archivo": "capas/minerales-criticos.svg",
-  "bytes": 320846,
+  "bytes": 483849,
   "pdf": "pdf/minerales-criticos.pdf",
-  "pdf_bytes": 220390,
+  "pdf_bytes": 222724,
   "encendida": 0,
-  "resumen": "Quién produce los minerales clave para la energía y la tecnología (2025).",
-  "que": "Principales países productores de 12 minerales críticos: porcentaje de la producción minera mundial de 2025 (estimada). El punto marca la zona minera principal del país, en ubicación aproximada.",
+  "resumen": "Quién produce los minerales clave para la energía y la tecnología (2025), y los 28 minerales estratégicos de Colombia.",
+  "que": "Principales países productores de 12 minerales críticos: porcentaje de la producción minera mundial de 2025 (estimada). El punto marca la zona minera principal del país, en ubicación aproximada. En Colombia, una viñeta con los 28 minerales estratégicos de la lista oficial de la Agencia Nacional de Minería (ANM): los 22 que produce, con el volumen que pagó regalías en 2025, y los seis sin volumen registrado entre 2021 y 2025 pero con potencial (tierras raras, litio, uranio, molibdeno, wolframio y potasio), con la zona donde están los indicios, prospectos o recursos.",
   "fuentes": [
    {
     "cita": "U.S. Geological Survey. (2026, febrero). Mineral commodity summaries 2026. Capítulos de cobalto, cobre, galio, grafito, litio, manganeso, níquel, grupo del platino, tantalio, tierras raras y tungsteno, tabla «World Mine Production and Reserves».",
@@ -86,9 +86,29 @@
    {
     "cita": "U.S. Geological Survey. (2026). Germanium. En Mineral commodity summaries 2026 (sin datos de producción por país).",
     "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-germanium.pdf"
+   },
+   {
+    "cita": "Agencia Nacional de Minería. (2026, 7 de diciembre). Resolución 4679 de 2026 [Minerales estratégicos para el país; deroga la Resolución 1006 de 2023].",
+    "url": "https://saportalanm.blob.core.windows.net/public-files/2026-12/2026-12-11-Res-4679-07-DIC-2026-MineralesEstrategicos.pdf"
+   },
+   {
+    "cita": "Agencia Nacional de Minería. (2026, noviembre). Determinación de minerales estratégicos para Colombia [Documento técnico, anexo 1 de la Resolución 4679], pp. 52-53, 75-76, 79 y 82.",
+    "url": "https://saportalanm.blob.core.windows.net/public-files/2026-12/2026-12-11-Documento-determinacion-minerales-estrategicos-VF.pdf"
+   },
+   {
+    "cita": "Agencia Nacional de Minería. (2026). Anexo 2: Volúmenes de explotación minera asociados al pago de regalías, 2021-2025 [Libro de Excel; corte del 30 de abril de 2026, preliminar].",
+    "url": "https://saportalanm.blob.core.windows.net/public-files/2026-10/2026-10-28-Anexo-2-Volumenes-explotacion-minera-pago-regalias-mineras-2021-2025.xlsx"
+   },
+   {
+    "cita": "Agencia Nacional de Minería. (2026). Anexo 5: Metodología aplicada y calificaciones por criterio, hoja 4 [Libro de Excel, versión de octubre].",
+    "url": "https://saportalanm.blob.core.windows.net/public-files/2026-10/2026-10-28-Anexo-5-%20Metodologia-aplicada-calificaciones-criterio-%20variables-subvariables.xlsx"
+   },
+   {
+    "cita": "Unidad de Planeación Minero Energética. (2026, abril). Minería en cifras (Boletín 28), p. 8 [cotejo de los volúmenes].",
+    "url": "https://docs.upme.gov.co/SIMEC/SIMCO/Cifras-Sectoriales/BoletinMinerales/Boletin_28_mineria_en_cifras_abril_2026.pdf"
    }
   ],
-  "nota": "Porcentajes calculados por la ANEES sobre el «World total (rounded)» del USGS; el galio de China (99 %) es la cifra del propio USGS."
+  "nota": "Porcentajes calculados por la ANEES sobre el «World total (rounded)» del USGS; el galio de China (99 %) es la cifra del propio USGS. Colombia: la ANM habla de minerales «estratégicos», no «críticos». Los volúmenes son los que pagaron regalías, no toda la extracción, y son preliminares. El níquel se pasó de libras a toneladas (80 296 793 lb); magnesio suma las filas «mineral de magnesio» y «magnesita»; esmeraldas suma brutas, talladas, engastadas y semipreciosas (en quilates). La baritina no registra volumen en 2025 y se da el de 2024. El cobalto no está en la lista: el documento lo trata como subproducto del níquel, el cobre y el hierro. El punto del mapa marca el país, no una mina."
  },
  {
   "id": "petroleo-y-gas",
@@ -290,6 +310,58 @@
    }
   ],
   "nota": "Rusia: la lista de base es la figura 4 del CRS (abril de 2021), puesta al día así: no se marcan los territorios ocupados de Ucrania, que están en la capa de conflictos, ni Nagorno Karabaj, de donde Rusia retiró su fuerza de paz el 12 de junio de 2024; Siria queda marcada, pero en transición: según el memorando de agosto de 2026, las instalaciones militares de Hmeimim y Tartus pasan a ser centros conjuntos ruso-sirios de entrenamiento, y en diciembre de 2026 la negociación seguía abierta. En Armenia, el primer ministro dijo el 3 de diciembre de 2026 que el país ya no necesita la base de Gyumri; sigue en funcionamiento. En África, el CRS no nombra bases: cada cuadrado va en un punto del país, no en un lugar concreto; dice además que el plan de base naval en Sudán estaba en pausa a fines de 2025. Transnistria va en Tiraspol. China: el informe del Pentágono se leyó en la copia de andrewerickson.com, porque el sitio oficial rechaza la lectura automática. Los 21 países son 20 donde China «probablemente consideró» bases y Gabón, cuyo presidente confirmó el interés chino en 2025. En Tayikistán, el CRS informa personal de la Policía Armada Popular china en el Pamir, cerca de Afganistán, y que los dos Gobiernos niegan que China construya una base; el triángulo va corrido junto al cuadrado de la base rusa de Dusambé. A la escala del mapa, Gyumri y Erebuni, y Hmeimim y Tartus, se superponen."
+ },
+ {
+  "id": "ciberpoder",
+  "nombre": "Ciberpoder",
+  "archivo": "capas/ciberpoder.svg",
+  "bytes": 285345,
+  "pdf": "pdf/ciberpoder.pdf",
+  "pdf_bytes": 214991,
+  "encendida": 0,
+  "resumen": "Los diez Estados con mayor ciberpoder según el índice de Harvard (2022).",
+  "que": "Los diez primeros puestos del National Cyber Power Index 2022, del Belfer Center (Universidad de Harvard): Estados Unidos, China, Rusia, Reino Unido, Australia, Países Bajos, Corea del Sur, Vietnam, Francia e Irán. El hexágono lleva el puesto. El índice evalúa 30 Estados y combina intención y capacidad en ocho objetivos: vigilar grupos internos, fortalecer la ciberdefensa, controlar la información, obtener inteligencia exterior, desarrollar la industria tecnológica, destruir o inutilizar capacidades del adversario, definir normas internacionales y obtener recursos económicos.",
+  "fuentes": [
+   {
+    "cita": "Voo, J., Hemani, I., y Cassidy, D. (2022). National Cyber Power Index 2022, pp. 5-6, 9 (tabla 1) y 10 (figura 2). Belfer Center for Science and International Affairs, Harvard Kennedy School.",
+    "url": "https://www.belfercenter.org/publication/national-cyber-power-index-2022"
+   },
+   {
+    "cita": "International Institute for Strategic Studies. (2021). Cyber capabilities and national power: A net assessment, pp. 173-174.",
+    "url": "https://www.iiss.org/research-paper/2021/06/cyber-capabilities-national-power/"
+   },
+   {
+    "cita": "International Telecommunication Union. (2024). Global Cybersecurity Index 2024 (5.ª ed.), pp. 25 y 27.",
+    "url": "https://www.itu.int/en/ITU-D/Cybersecurity/Pages/global-cybersecurity-index.aspx"
+   }
+  ],
+  "nota": "No se halló una edición posterior a 2022. El índice usa solo información pública y sus autores advierten que es una foto del momento, no una serie. El mapa da puestos y no puntajes porque el informe no imprime los valores. Corea del Sur y Vietnam están casi empatados: la tabla 1 los pone en 7 y 8, y la figura 2, al revés; se sigue la tabla. Como contraste, el IISS (2021) no ordena puestos sino tres niveles: en el primero, solo Estados Unidos. Colombia no figura en ninguno de los dos; el nivel 3 de 5 es del índice de la UIT, que mide el compromiso con la ciberseguridad, no el ciberpoder."
+ },
+ {
+  "id": "amenazas-persistentes-avanzadas-apt",
+  "nombre": "Amenazas persistentes avanzadas (APT)",
+  "archivo": "capas/amenazas-persistentes-avanzadas-apt.svg",
+  "bytes": 412542,
+  "pdf": "pdf/amenazas-persistentes-avanzadas-apt.pdf",
+  "pdf_bytes": 215579,
+  "encendida": 0,
+  "resumen": "Los grupos APT numerados y el país al que los atribuye MITRE ATT&CK (2026).",
+  "que": "Los 34 grupos del catálogo MITRE ATT&CK que llevan número APT en su nombre o en un alias, según el país al que MITRE los atribuye. China (15): APT1, APT2 (Putter Panda), APT3, APT5, APT10 (menuPass), APT12, APT15 (Ke3chang), APT16, APT17, APT19, APT27 (Threat Group-3390), APT30, APT31 (ZIRCONIUM), APT40 (Leviathan) y APT41. Irán (5): APT33, APT34 (OilRig), APT35 (Magic Hound o Charming Kitten), APT39 y APT42. Rusia (3): APT28 (Fancy Bear), APT29 (Cozy Bear) y APT44 (Sandworm). Corea del Norte (3): APT37, APT38 y APT43 (Kimsuky). Vietnam: APT32. Pakistán: APT36 (Transparent Tribe). India: T-APT-04 (Sidewinder). Suramérica, sin país preciso: APT-C-36 (Blind Eagle), que ataca a entidades de Colombia. Sin país: APT18, APT-C-23, APT-C-43 (Machete) y T-APT-17 (BITTER). El punto va en la capital: señala el país, no el lugar desde donde operan.",
+  "fuentes": [
+   {
+    "cita": "The MITRE Corporation. (2026, 13 de octubre). Groups. MITRE ATT&CK (versión 20.1). Recuperado el 15 de diciembre de 2026.",
+    "url": "https://attack.mitre.org/groups/"
+   },
+   {
+    "cita": "The MITRE Corporation. (2026). APT-C-36 (G0099). MITRE ATT&CK (versión 20.1).",
+    "url": "https://attack.mitre.org/groups/G0099/"
+   },
+   {
+    "cita": "The MITRE Corporation. (2026). Version history. MITRE ATT&CK.",
+    "url": "https://attack.mitre.org/resources/versions/"
+   }
+  ],
+  "nota": "La atribución es de MITRE a partir de informes públicos; no es una posición de la ANEES ni una prueba judicial. MITRE da como sospecha la de APT30, APT32, APT33, APT34, APT36, APT-C-36 y Sidewinder. Los grupos sin número APT (Lazarus, Turla, Volt Typhoon y otros; el catálogo tiene 182) no se dibujan. Los números que faltan, como APT4 o APT6, no figuran en el catálogo. Que un país no aparezca no significa que no tenga grupos. T-APT y APT-C son numeraciones de otras empresas de ciberseguridad y no siguen la serie APT1, APT2, etc."
  },
  {
   "id": "narcotrafico",
@@ -629,9 +701,9 @@
   "id": "oceanos-y-mares",
   "nombre": "Océanos y mares",
   "archivo": "capas/oceanos-y-mares.svg",
-  "bytes": 544328,
+  "bytes": 557373,
   "pdf": "pdf/oceanos-y-mares.pdf",
-  "pdf_bytes": 325715,
+  "pdf_bytes": 326814,
   "encendida": 1,
   "resumen": "Nombres de océanos y mares.",
   "que": "Nombres de océanos y mares, incluidos los 19 agregados en 2026 y los mares antárticos.",

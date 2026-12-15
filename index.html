@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Mapa geoestratégico ANEES</title>
-<meta name="description" content="Visor interactivo del mapa mural geoestratégico de la ANEES: rutas marítimas, choke points, cables submarinos, conflictos armados y zonas de tensión, y capas temáticas que se encienden una a una (minerales críticos, petróleo y gas, puertos de contenedores, PIB y riqueza, poder militar, armas y programas nucleares, enriquecimiento de uranio, narcotráfico, pesca ilegal, crimen organizado y piratería, migración por mar), cada una con sus fuentes oficiales citadas en una pestaña de fuentes por capa.">
+<meta name="description" content="Visor interactivo del mapa mural geoestratégico de la ANEES: rutas marítimas, choke points, cables submarinos, conflictos armados y zonas de tensión, y capas temáticas que se encienden una a una (minerales críticos, petróleo y gas, puertos de contenedores, PIB y riqueza, poder militar, armas y programas nucleares, enriquecimiento de uranio, bases militares de Estados Unidos en el exterior, narcotráfico, pesca ilegal, crimen organizado y piratería, migración por mar), cada una con sus fuentes oficiales citadas en una pestaña de fuentes por capa.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
@@ -150,7 +150,7 @@ section{margin-bottom:44px}
 <p>Material académico y didáctico, de apoyo a la docencia y al análisis estratégico. No es un documento oficial ni una carta náutica: no sirve para la navegación, no expresa la posición oficial de la Armada Nacional ni del Gobierno de Colombia y no ha sido sometido a revisión por pares.</p>
 <p>Nombres, límites, rutas y ubicaciones son de referencia y no constituyen posición sobre soberanía ni delimitación. Los datos temáticos son de fuentes de terceros, citadas en el cuadro de cada capa y en la tabla de fuentes, con corte a diciembre de 2026: las cifras son las de la fuente y la ubicación de los símbolos es aproximada.</p>
 <p>La ANEES no se hace responsable del uso que terceros den a este material ni de las decisiones que se tomen con base en él. Quien lo use lo hace bajo su propia responsabilidad.</p>
-<p>Uso académico bajo licencia <a href="https://creativecommons.org/licenses/by-nc/4.0/deed.es">Creative Commons Atribución-NoComercial 4.0 Internacional (CC BY-NC 4.0)</a>: puede copiarse y adaptarse citando la fuente, sin fines comerciales. Antártida y detalle del relieve: Natural Earth (dominio público).</p>
+<p>Uso académico bajo licencia <a href="https://creativecommons.org/licenses/by-nc/4.0/deed.es">Creative Commons Atribución-NoComercial 4.0 Internacional (CC BY-NC 4.0)</a>: puede copiarse y adaptarse citando la fuente, sin fines comerciales. Antártida y detalle del relieve: Natural Earth (dominio público). Ubicación de las bases de EE. UU.: © colaboradores de <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> (ODbL).</p>
 </section>
 </main>
 <script>
@@ -161,7 +161,7 @@ const MUESTRA = { // color de la muestra de cada capa
  "nombres-de-choke-points":"#304556","rutas-articas":"#dff4fa","rutas-maritimas-y-choke-points":"#ed2024","cables-submarinos":"#faf8cf",
  "buques":"#8a959c","nombres-de-paises-y-capitales":"#3f6f8a","oceanos-y-mares":"#abc1cc","tratado-antartico-60-s":"#e4eef2",
  "antartida":"#eaf0f3","paises":"#e9b872","relieve-y-oceano":"#6e99a9","minerales-criticos":"#7a4a1d","petroleo-y-gas":"#1b1b1b",
- "puertos-de-contenedores":"#00676b","pib-y-riqueza":"#9a6b00","poder-militar":"#46561a","armas-y-programas-nucleares":"#ffd21f","narcotrafico":"#c2185b","pesca-ilegal":"#0277bd",
+ "puertos-de-contenedores":"#00676b","pib-y-riqueza":"#9a6b00","poder-militar":"#46561a","armas-y-programas-nucleares":"#ffd21f","bases-de-ee-uu-en-el-exterior":"#12355b","narcotrafico":"#c2185b","pesca-ilegal":"#0277bd",
  "crimen-organizado-y-pirateria":"#d84315","migracion-por-mar":"#6d4c41"};
 const WP = "https://en.wikipedia.org/wiki/";
 const CONF = [ // n.º, x, y (puntos del mapa), mayor, nombre, desde, fuentes

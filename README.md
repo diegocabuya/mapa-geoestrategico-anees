@@ -25,6 +25,8 @@ Nombres, límites, rutas y ubicaciones son de referencia y no constituyen posici
 temáticos son de fuentes de terceros, citadas en el visor, y consultadas en diciembre de 2026; el año del dato va en el
 título del cuadro. La ubicación de los símbolos es aproximada; las rutas y los cables son trazados esquemáticos.
 
+Territorios con estatus en discusión: el mapa no toma partido; se anotan la denominación de las Naciones Unidas y la posición de Colombia. Palestina: Estado observador de la ONU (2012), reconocido por Colombia en 2018. Sáhara Occidental: territorio no autónomo para la ONU; Colombia reconoce allí la soberanía de Marruecos desde agosto de 2026. Kosovo: resolución 1244 (1999) del Consejo de Seguridad; Colombia tiene relaciones diplomáticas con Kosovo desde 2019. Taiwán: para la ONU, provincia de China. Islas Malvinas (Falkland Islands): soberanía en disputa entre la Argentina y el Reino Unido.
+
 La ANEES no se hace responsable del uso que terceros den a este material ni de las decisiones que se tomen con base en él.
 Quien lo use lo hace bajo su propia responsabilidad.
 

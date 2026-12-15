@@ -215,9 +215,9 @@
   "id": "bases-de-ee-uu-en-el-exterior",
   "nombre": "Bases de EE. UU. en el exterior",
   "archivo": "capas/bases-de-ee-uu-en-el-exterior.svg",
-  "bytes": 350854,
+  "bytes": 352141,
   "pdf": "pdf/bases-de-ee-uu-en-el-exterior.pdf",
-  "pdf_bytes": 224448,
+  "pdf_bytes": 224379,
   "encendida": 0,
   "resumen": "Dónde tiene EE. UU. bases militares fuera de su territorio (128, según el CRS, 2024).",
   "que": "Las 128 bases y sitios militares de Estados Unidos fuera de su territorio que lista el Servicio de Investigación del Congreso (CRS) en la tabla B-1 de su informe de julio de 2024: 68 con presencia militar permanente (uso continuo durante 15 años o más) y 60 bases o sitios que el Departamento de Defensa usa sin esa continuidad. Por región: Europa 50, Indo-Pacífico 44, Oriente Medio y Asia Central 19, África 9, América Latina y el Caribe 6.",
@@ -243,7 +243,7 @@
     "url": "https://www.stripes.com/theaters/africa/2026-11-10/africom-somalia-baledogle-23422460.html"
    }
   ],
-  "nota": "No se dibujan dos de las 128: Al Asad (Irak) y Al Tanf (Siria), entregadas en enero y febrero de 2026. No se pudo confirmar el estado de Rumalyn (Siria). Baledogle (Somalia) sigue dibujada porque está en la lista del CRS, pero el AFRICOM confirmó el 10 de noviembre de 2026 que sus tropas se retiraron por el deterioro de la pista y que la mayoría pasó a Mogadiscio. El CRS cuenta «al menos 128 bases en al menos 51 países»; su tabla B-1 las reparte en 49 países y territorios. No incluye los territorios de EE. UU. (Guam, Puerto Rico y otros). La lista es de julio de 2024 y la presencia pudo cambiar después. Cada estrella va en la localidad de la base, no en su perímetro; a la escala del mapa, las bases cercanas (Okinawa, Kuwait, Corea) se superponen."
+  "nota": "No se dibujan tres de las 128, que EE. UU. dejó en 2026: Al Asad (Irak, enero), Al Tanf (Siria, febrero) y Baledogle (Somalia), cuya salida confirmó el AFRICOM el 10 de noviembre por el deterioro de la pista; la mayoría del personal pasó a Mogadiscio. No se pudo confirmar el estado de Rumalyn (Siria). El CRS cuenta «al menos 128 bases en al menos 51 países»; su tabla B-1 las reparte en 49 países y territorios. No incluye los territorios de EE. UU. (Guam, Puerto Rico y otros). La lista es de julio de 2024 y la presencia pudo cambiar después. Cada estrella va en la localidad de la base, no en su perímetro; a la escala del mapa, las bases cercanas (Okinawa, Kuwait, Corea) se superponen."
  },
  {
   "id": "bases-de-rusia-y-china-en-el-exterior",
@@ -295,9 +295,9 @@
   "id": "narcotrafico",
   "nombre": "Narcotráfico",
   "archivo": "capas/narcotrafico.svg",
-  "bytes": 315418,
+  "bytes": 315345,
   "pdf": "pdf/narcotrafico.pdf",
-  "pdf_bytes": 219807,
+  "pdf_bytes": 219816,
   "encendida": 0,
   "resumen": "Dónde se cultivan y producen las drogas y por dónde se trafican.",
   "que": "Zonas de cultivo de coca y adormidera y de producción de drogas sintéticas, y rutas principales de cocaína, opiáceos y drogas sintéticas. Grosor de las flechas según la escala de volumen de los mapas de flujos de UNODC. Trazados esquemáticos: la fuente respalda origen, destino y sentido, no el recorrido.",

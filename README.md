@@ -3,8 +3,8 @@
 > **Sitio en construcción.** Versión preliminar: los contenidos y las capas se siguen revisando y pueden cambiar.
 
 Visor interactivo del mapa mural de la Academia Naval de Estudios Estratégicos (ANEES), Armada Nacional de Colombia:
-rutas marítimas, choke points, cables submarinos, conflictos armados y zonas de tensión, y once capas temáticas
-(minerales críticos, petróleo y gas, puertos de contenedores, PIB y riqueza, poder militar, armas y programas nucleares, bases militares de EE. UU. en el exterior, narcotráfico, pesca ilegal,
+rutas marítimas, choke points, cables submarinos, conflictos armados y zonas de tensión, y doce capas temáticas
+(minerales críticos, petróleo y gas, puertos de contenedores, PIB y riqueza, poder militar, armas y programas nucleares, bases militares de EE. UU. en el exterior, bases de Rusia y China en el exterior, narcotráfico, pesca ilegal,
 crimen organizado y piratería, migración por mar), cada una con sus fuentes en la pestaña «Fuentes».
 
 El botón «Descargar esta vista» arma en el navegador un PDF a tamaño real (165 × 100 cm) con las capas encendidas:
@@ -31,4 +31,4 @@ Quien lo use lo hace bajo su propia responsabilidad.
 Uso académico bajo licencia
 [Creative Commons Atribución-NoComercial 4.0 Internacional (CC BY-NC 4.0)](https://creativecommons.org/licenses/by-nc/4.0/deed.es):
 puede copiarse y adaptarse citando la fuente, sin fines comerciales. Antártida y detalle del relieve:
-[Natural Earth](https://www.naturalearthdata.com/) (dominio público). Ubicación de las bases de EE. UU.: © colaboradores de [OpenStreetMap](https://www.openstreetmap.org/copyright) (ODbL).
+[Natural Earth](https://www.naturalearthdata.com/) (dominio público). Ubicación de las bases de EE. UU., Rusia y China: © colaboradores de [OpenStreetMap](https://www.openstreetmap.org/copyright) (ODbL).

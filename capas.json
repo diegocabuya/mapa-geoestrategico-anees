@@ -3,15 +3,15 @@
   "id": "titulo-y-escudo",
   "nombre": "Título y escudo",
   "archivo": "capas/titulo-y-escudo.svg",
-  "bytes": 245146,
+  "bytes": 248144,
   "pdf": "pdf/titulo-y-escudo.pdf",
-  "pdf_bytes": 236859,
+  "pdf_bytes": 237058,
   "encendida": 1,
   "resumen": "Escudo de la Academia y título del mapa.",
   "que": "Escudo y nombre de la Academia; título del mapa.",
   "fuentes": [
    {
-    "cita": "Academia Naval de Estudios Estratégicos (ANEES). Mapa mural ANEES: rutas marítimas y choke points [archivo de Adobe Illustrator], 25 de noviembre de 2025. Escudo redibujado en vector."
+    "cita": "Academia Naval de Estudios Estratégicos. (2025, 25 de noviembre). Mapa mural ANEES: rutas marítimas y choke points [Archivo de Adobe Illustrator]. Armada Nacional de Colombia. Escudo redibujado en vector."
    }
   ]
  },
@@ -19,15 +19,15 @@
   "id": "leyenda",
   "nombre": "Leyenda",
   "archivo": "capas/leyenda.svg",
-  "bytes": 199734,
+  "bytes": 215553,
   "pdf": "pdf/leyenda.pdf",
-  "pdf_bytes": 200750,
+  "pdf_bytes": 201040,
   "encendida": 1,
   "resumen": "Qué significa cada símbolo del mapa base.",
   "que": "Convenciones del mapa base y de las capas agregadas en 2026.",
   "fuentes": [
    {
-    "cita": "ANEES, 2026. Elaboración propia."
+    "cita": "Academia Naval de Estudios Estratégicos. (2026). Convenciones del mapa geoestratégico [Elaboración propia]."
    }
   ]
  },
@@ -35,15 +35,15 @@
   "id": "creditos",
   "nombre": "Créditos",
   "archivo": "capas/creditos.svg",
-  "bytes": 317670,
+  "bytes": 326690,
   "pdf": "pdf/creditos.pdf",
-  "pdf_bytes": 201840,
+  "pdf_bytes": 202109,
   "encendida": 1,
   "resumen": "Autoría, licencia y aviso de responsabilidad.",
   "que": "Autoría, licencia y aviso de responsabilidad.",
   "fuentes": [
    {
-    "cita": "Creative Commons. Atribución-NoComercial 4.0 Internacional (CC BY-NC 4.0).",
+    "cita": "Creative Commons. (s. f.). Atribución-NoComercial 4.0 Internacional (CC BY-NC 4.0).",
     "url": "https://creativecommons.org/licenses/by-nc/4.0/deed.es"
    }
   ]
@@ -52,23 +52,23 @@
   "id": "minerales-criticos",
   "nombre": "Minerales críticos",
   "archivo": "capas/minerales-criticos.svg",
-  "bytes": 314450,
+  "bytes": 319626,
   "pdf": "pdf/minerales-criticos.pdf",
-  "pdf_bytes": 207969,
+  "pdf_bytes": 208178,
   "encendida": 0,
   "resumen": "Quién produce los minerales clave para la energía y la tecnología (2025).",
   "que": "Principales países productores de 12 minerales críticos: porcentaje de la producción minera mundial de 2025 (estimada). El punto marca la zona minera principal del país, en ubicación aproximada.",
   "fuentes": [
    {
-    "cita": "U.S. Geological Survey (USGS). Mineral Commodity Summaries 2026, febrero de 2026. Capítulos de cobalto, cobre, galio, grafito, litio, manganeso, níquel, grupo del platino, tantalio, tierras raras y tungsteno (tabla «World Mine Production and Reserves»).",
+    "cita": "U.S. Geological Survey. (2026, febrero). Mineral commodity summaries 2026. Capítulos de cobalto, cobre, galio, grafito, litio, manganeso, níquel, grupo del platino, tantalio, tierras raras y tungsteno, tabla «World Mine Production and Reserves».",
     "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf"
    },
    {
-    "cita": "USGS. Mineral Commodity Summaries 2026: tantalio (coltán).",
+    "cita": "U.S. Geological Survey. (2026). Tantalum. En Mineral commodity summaries 2026.",
     "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-tantalum.pdf"
    },
    {
-    "cita": "USGS. Mineral Commodity Summaries 2026: germanio (sin datos de producción por país).",
+    "cita": "U.S. Geological Survey. (2026). Germanium. En Mineral commodity summaries 2026 (sin datos de producción por país).",
     "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-germanium.pdf"
    }
   ],
@@ -78,37 +78,41 @@
   "id": "petroleo-y-gas",
   "nombre": "Petróleo y gas",
   "archivo": "capas/petroleo-y-gas.svg",
-  "bytes": 270170,
+  "bytes": 287449,
   "pdf": "pdf/petroleo-y-gas.pdf",
-  "pdf_bytes": 204604,
+  "pdf_bytes": 204879,
   "encendida": 0,
   "resumen": "Mayores productores de petróleo y gas, y crudo que pasa por los choke points (2025).",
-  "que": "Producción de petróleo (8 mayores) y de gas natural (6 mayores), exportación de GNL (5 mayores), en porcentaje mundial de 2025; petróleo en tránsito por los choke points (primer semestre de 2025). Los círculos se ubican en la cuenca principal, en posición aproximada.",
+  "que": "Producción de petróleo (8 mayores) y de gas natural (6 mayores), exportación de GNL (5 mayores), en porcentaje mundial de 2025; petróleo en tránsito por los choke points (primer semestre de 2025; Panamá, año fiscal 2025). Los círculos se ubican en la cuenca principal, en posición aproximada.",
   "fuentes": [
    {
-    "cita": "Energy Institute. Statistical Review of World Energy 2026, 75.ª edición (datos de 2025): «Oil: Production», p. 31; «Natural gas: Production», p. 47; «Natural gas: LNG exports», p. 53.",
+    "cita": "Energy Institute. (2026). Statistical review of world energy 2026 (75.ª ed.), pp. 31 («Oil: Production»), 47 («Natural gas: Production») y 53 («Natural gas: LNG exports»).",
     "url": "https://www.energyinst.org/statistical-review/resources-and-data-downloads"
    },
    {
-    "cita": "U.S. Energy Information Administration (EIA). World Oil Transit Chokepoints, actualizado el 3 de marzo de 2026, tabla 1.",
+    "cita": "U.S. Energy Information Administration. (2026, 3 de marzo). World oil transit chokepoints, tabla 1.",
     "url": "https://www.eia.gov/international/content/analysis/special_topics/World_Oil_Transit_Chokepoints"
+   },
+   {
+    "cita": "U.S. Energy Information Administration. (2026, 19 de noviembre). Oil flows through Middle East chokepoints increased in the third quarter. Today in Energy.",
+    "url": "https://www.eia.gov/todayinenergy/detail.php?id=68485"
    }
   ],
-  "nota": "El informe del Energy Institute se leyó en una copia íntegra alojada por KPMG; cotejar con el archivo de energyinst.org."
+  "nota": "Las cifras de tránsito son anteriores a la crisis de Ormuz de 2026, que redujo el paso de crudo; la EIA registró una recuperación en el tercer trimestre de 2026. El informe del Energy Institute se leyó en una copia íntegra alojada por KPMG; cotejar con el archivo de energyinst.org."
  },
  {
   "id": "puertos-de-contenedores",
   "nombre": "Puertos de contenedores",
   "archivo": "capas/puertos-de-contenedores.svg",
-  "bytes": 286900,
+  "bytes": 292092,
   "pdf": "pdf/puertos-de-contenedores.pdf",
-  "pdf_bytes": 204813,
+  "pdf_bytes": 205004,
   "encendida": 0,
   "resumen": "Los 20 puertos que más contenedores mueven (2025).",
   "que": "Los 20 mayores puertos de contenedores del mundo por movimiento de 2025, en millones de TEU.",
   "fuentes": [
    {
-    "cita": "Lloyd's List. One Hundred Container Ports 2026 (agosto de 2026).",
+    "cita": "Lloyd’s List. (2026, agosto). One hundred container ports 2026.",
     "url": "https://www.lloydslist.com/one-hundred-container-ports-2026"
    }
   ]
@@ -117,37 +121,37 @@
   "id": "pib-y-riqueza",
   "nombre": "PIB y riqueza",
   "archivo": "capas/pib-y-riqueza.svg",
-  "bytes": 265342,
+  "bytes": 272702,
   "pdf": "pdf/pib-y-riqueza.pdf",
-  "pdf_bytes": 202004,
+  "pdf_bytes": 202217,
   "encendida": 0,
   "resumen": "Las 15 mayores economías del mundo y dónde se concentra la riqueza.",
   "que": "Las 15 mayores economías por PIB nominal de 2026 (estimación del FMI) y su porcentaje del PIB mundial; concentración de la riqueza personal en 2025.",
   "fuentes": [
    {
-    "cita": "Fondo Monetario Internacional (FMI). World Economic Outlook, octubre de 2026, serie NGDPD (PIB a precios corrientes, miles de millones de USD).",
+    "cita": "Fondo Monetario Internacional. (2026, octubre). World economic outlook: PIB a precios corrientes (serie NGDPD) [Conjunto de datos]. Recuperado el 15 de diciembre de 2026.",
     "url": "https://www.imf.org/external/datamapper/NGDPD@WEO"
    },
    {
-    "cita": "UBS. Global Wealth Report 2026 (30 de junio de 2026), pp. 11 y 23.",
+    "cita": "UBS. (2026, 30 de junio). Global wealth report 2026, pp. 11 y 23.",
     "url": "https://www.ubs.com/content/dam/assets/wm/static/gwr/global-wealth-report-en-2026.pdf"
    }
   ],
-  "nota": "Porcentajes del PIB calculados por la ANEES sobre el total mundial del FMI (128 003,776 miles de millones de USD). Cifras del FMI cotejadas en su API el 2026-12-12."
+  "nota": "Porcentajes del PIB calculados por la ANEES sobre el total mundial del FMI (128 003,776 miles de millones de USD). Cifras del FMI cotejadas en su API el 15 de diciembre de 2026. «Gran China» es la región que define UBS."
  },
  {
-  "id": "poder-militar",
-  "nombre": "Poder militar",
-  "archivo": "capas/poder-militar.svg",
-  "bytes": 231655,
-  "pdf": "pdf/poder-militar.pdf",
-  "pdf_bytes": 201402,
+  "id": "gasto-militar",
+  "nombre": "Gasto militar",
+  "archivo": "capas/gasto-militar.svg",
+  "bytes": 236722,
+  "pdf": "pdf/gasto-militar.pdf",
+  "pdf_bytes": 201617,
   "encendida": 0,
   "resumen": "Los 10 países que más gastan en defensa (2025).",
   "que": "Los 10 mayores gastos militares de 2025, en miles de millones de USD y porcentaje del gasto mundial. Área del círculo según el porcentaje.",
   "fuentes": [
    {
-    "cita": "SIPRI. Trends in World Military Expenditure, 2025. SIPRI Fact Sheet, abril de 2026, tabla 1.",
+    "cita": "Stockholm International Peace Research Institute. (2026, abril). Trends in world military expenditure, 2025 [SIPRI fact sheet], tabla 1. Información del SIPRI, https://www.sipri.org.",
     "url": "https://www.sipri.org/sites/default/files/2026-04/2604_milex_2025.pdf"
    }
   ],
@@ -157,99 +161,111 @@
   "id": "armas-y-programas-nucleares",
   "nombre": "Armas y programas nucleares",
   "archivo": "capas/armas-y-programas-nucleares.svg",
-  "bytes": 444438,
+  "bytes": 447385,
   "pdf": "pdf/armas-y-programas-nucleares.pdf",
-  "pdf_bytes": 212551,
+  "pdf_bytes": 212754,
   "encendida": 0,
   "resumen": "Quién tiene armas nucleares, quién alberga las de otro país y quién enriquece uranio.",
-  "que": "Cuatro categorías. (1) Los nueve Estados con armas nucleares y su inventario total de ojivas en enero de 2026 (12 187 en el mundo). (2) Estados que tienen en su territorio armas nucleares de otro país: Bélgica, Alemania, Italia, Países Bajos y Turquía, con unas 100 a 120 bombas B61 de Estados Unidos (y posiblemente el Reino Unido), y Bielorrusia, donde Rusia y Bielorrusia afirman haber desplegado armas rusas no estratégicas. (3) Irán, cuyo programa nuclear el OIEA califica de «grave preocupación de proliferación»: 440,9 kg de uranio enriquecido hasta el 60 % (estimación al 13 de junio de 2025), sin verificación del OIEA desde los ataques de 2025 y 2026. (4) Estados sin armas nucleares que enriquecen uranio para uso civil con salvaguardias: Alemania (Gronau), Países Bajos (Almelo), Brasil (Resende), Japón (Rokkasho, en reinicio) y Argentina (Pilcaniyeu, sin operar).",
+  "que": "Cuatro categorías. (1) Los nueve Estados con armas nucleares y su inventario total de ojivas en enero de 2026 (12 187 en el mundo). (2) Estados que tienen en su territorio armas nucleares de otro país: Bélgica, Alemania, Italia, Países Bajos y Turquía, con unas 100 a 120 bombas B61 de Estados Unidos (y posiblemente el Reino Unido), y Bielorrusia, donde Rusia y Bielorrusia afirman haber desplegado armas rusas no estratégicas. (3) Irán: el OIEA considera motivo de «grave preocupación de proliferación» no tener información ni acceso para verificar su uranio enriquecido: 440,9 kg de uranio enriquecido hasta el 60 % (estimación al 13 de junio de 2025), sin verificación del OIEA desde los ataques de 2025 y 2026. (4) Estados sin armas nucleares que enriquecen uranio para uso civil con salvaguardias: Alemania (Gronau), Países Bajos (Almelo), Brasil (Resende), Japón (Rokkasho, en reinicio) y Argentina (Pilcaniyeu, sin operar).",
   "fuentes": [
    {
-    "cita": "SIPRI. SIPRI Yearbook 2026: Armaments, Disarmament and International Security. Resumen, «World nuclear forces, January 2026».",
+    "cita": "Stockholm International Peace Research Institute. (2026). World nuclear forces, January 2026. En SIPRI yearbook 2026: Armaments, disarmament and international security. Summary, pp. 10-11.",
     "url": "https://www.sipri.org/sites/default/files/2026-06/yb26_summary_en_1.pdf"
    },
    {
-    "cita": "OIEA. Implementation of the NPT Safeguards Agreement and relevant provisions of the United Nations Security Council resolutions in the Islamic Republic of Iran. Informe del Director General, GOV/2026/63, 13 de noviembre de 2026 (público desde el 19 de noviembre), párrs. 45, 46 y 62.",
+    "cita": "Organismo Internacional de Energía Atómica. (2026, 13 de noviembre). Implementation of the NPT safeguards agreement and relevant provisions of the United Nations Security Council resolutions in the Islamic Republic of Iran (GOV/2026/63), párrs. 45, 46 y 62.",
     "url": "https://www.iranwatch.org/sites/default/files/iaea-gov-2026-63.pdf"
    },
    {
-    "cita": "Federation of American Scientists (FAS). Status of World Nuclear Forces 2026, nota h: «Some 100-120 B61 bombs are deployed in Europe at six-seven bases in five-six countries (Belgium, Germany, Italy, Netherlands, Turkey, and possibly the United Kingdom)».",
+    "cita": "Federation of American Scientists. (2026). Status of world nuclear forces 2026, nota h. Recuperado el 15 de diciembre de 2026.",
     "url": "https://fas.org/initiative/status-world-nuclear-forces/"
    },
    {
-    "cita": "Fink, A. L. Russia’s Nuclear Weapons. Congressional Research Service, In Focus IF12672, actualizado el 22 de abril de 2026, pp. 1 y 3.",
+    "cita": "Fink, A. L. (2026, 22 de abril). Russia’s nuclear weapons (In Focus IF12672), pp. 1 y 3. Congressional Research Service.",
     "url": "https://www.congress.gov/crs_external_products/IF/PDF/IF12672/IF12672.12.pdf"
    },
    {
-    "cita": "International Panel on Fissile Materials (IPFM). Enrichment facilities (tabla de plantas por país: tipo, estado, salvaguardias y capacidad), 25 de junio de 2026.",
+    "cita": "International Panel on Fissile Materials. (2026, 25 de junio). Enrichment facilities. Recuperado el 15 de diciembre de 2026.",
     "url": "https://fissilematerials.org/facilities/enrichment_plants.html"
+   },
+   {
+    "cita": "Al Jazeera. (2026, 11 de noviembre). Iran backs nuclear treaty even as hardliners raise prospect of bomb.",
+    "url": "https://www.aljazeera.com/news/2026/11/11/iran-backs-nuclear-treaty-even-as-hardliners-raise-prospect-of-bomb"
    }
   ],
-  "nota": "Todas las cifras de ojivas son estimaciones del SIPRI y de la FAS. El símbolo de armas de otro país marca el país (en su capital), no la base. Sobre Bielorrusia, el Congreso de EE. UU. (CRS) registra la afirmación de Rusia y Bielorrusia y la renovación de un depósito de armas nucleares; no hay verificación pública independiente. Sobre Irán, el OIEA no puede verificar el tamaño, la composición ni el paradero del uranio enriquecido; el informe no afirma que Irán tenga armas nucleares. Enriquecer uranio no es tener un programa de armas: la cuarta categoría solo muestra la capacidad, según el IPFM."
+  "nota": "Todas las cifras de ojivas son estimaciones del SIPRI y de la FAS. El símbolo de armas de otro país marca el país (en su capital), no la base. Sobre Bielorrusia, el Congreso de EE. UU. (CRS) registra la afirmación de Rusia y Bielorrusia y la renovación de un depósito de armas nucleares; no hay verificación pública independiente. Sobre Irán, el OIEA no puede verificar el tamaño, la composición ni el paradero del uranio enriquecido; el informe no afirma que Irán tenga armas nucleares. Enriquecer uranio no es tener un programa de armas: la cuarta categoría solo muestra la capacidad, según el IPFM. Irán seguía siendo parte del Tratado sobre la No Proliferación en noviembre de 2026; en su Parlamento hay un proyecto de ley para retirarse."
  },
  {
   "id": "bases-de-ee-uu-en-el-exterior",
   "nombre": "Bases de EE. UU. en el exterior",
   "archivo": "capas/bases-de-ee-uu-en-el-exterior.svg",
-  "bytes": 338322,
+  "bytes": 349634,
   "pdf": "pdf/bases-de-ee-uu-en-el-exterior.pdf",
-  "pdf_bytes": 211870,
+  "pdf_bytes": 211999,
   "encendida": 0,
   "resumen": "Dónde tiene EE. UU. bases militares fuera de su territorio (128, según el CRS, 2024).",
   "que": "Las 128 bases y sitios militares de Estados Unidos fuera de su territorio que lista el Servicio de Investigación del Congreso (CRS) en la tabla B-1 de su informe de julio de 2024: 68 con presencia militar permanente (uso continuo durante 15 años o más) y 60 bases o sitios que el Departamento de Defensa usa sin esa continuidad. Por región: Europa 50, Indo-Pacífico 44, Oriente Medio y Asia Central 19, África 9, América Latina y el Caribe 6.",
   "fuentes": [
    {
-    "cita": "Congressional Research Service (CRS). U.S. Overseas Basing: Background and Issues for Congress. Informe R48123, 10 de julio de 2024, tabla B-1 «Selected U.S. Overseas Bases» (pp. 61-65 del informe) y apéndice A.",
+    "cita": "Nicastro, L. (2024, 10 de julio). U.S. overseas basing: Background and issues for Congress (Informe R48123), tabla B-1, pp. 61-65, y apéndice A. Congressional Research Service.",
     "url": "https://www.congress.gov/crs_external_products/R/PDF/R48123/R48123.4.pdf"
    },
    {
-    "cita": "OpenStreetMap, servicio Nominatim: coordenadas de la localidad de cada base (consulta del 14 de diciembre de 2026). Datos © colaboradores de OpenStreetMap, licencia ODbL.",
+    "cita": "Colaboradores de OpenStreetMap. (2026). Nominatim [Servicio de geocodificación; consulta del 14 de diciembre de 2026]. Licencia ODbL.",
     "url": "https://nominatim.openstreetmap.org/"
+   },
+   {
+    "cita": "U.S. Central Command. (2026, 12 de febrero). U.S. forces depart base in Syria during orderly transition.",
+    "url": "https://www.centcom.mil/MEDIA/PUBLIC-RELEASES/Article/4404940/us-forces-depart-base-in-syria-during-orderly-transition/"
+   },
+   {
+    "cita": "Military Times. (2026, 20 de enero). US completes withdrawal from Al-Asad airbase, Iraq says.",
+    "url": "https://www.militarytimes.com/news/pentagon-congress/2026/01/20/us-completes-withdrawal-from-al-asad-airbase-iraq-says/"
    }
   ],
-  "nota": "El CRS cuenta «al menos 128 bases en al menos 51 países»; su tabla B-1 las reparte en 49 países y territorios. No incluye los territorios de EE. UU. (Guam, Puerto Rico y otros). La lista es de julio de 2024 y la presencia pudo cambiar después. Cada estrella va en la localidad de la base, no en su perímetro; a la escala del mapa, las bases cercanas (Okinawa, Kuwait, Corea) se superponen."
+  "nota": "No se dibujan dos de las 128: Al Asad (Irak) y Al Tanf (Siria), entregadas en enero y febrero de 2026. No se pudo confirmar el estado de Rumalyn (Siria). El CRS cuenta «al menos 128 bases en al menos 51 países»; su tabla B-1 las reparte en 49 países y territorios. No incluye los territorios de EE. UU. (Guam, Puerto Rico y otros). La lista es de julio de 2024 y la presencia pudo cambiar después. Cada estrella va en la localidad de la base, no en su perímetro; a la escala del mapa, las bases cercanas (Okinawa, Kuwait, Corea) se superponen."
  },
  {
   "id": "bases-de-rusia-y-china-en-el-exterior",
   "nombre": "Bases de Rusia y China en el exterior",
   "archivo": "capas/bases-de-rusia-y-china-en-el-exterior.svg",
-  "bytes": 332838,
+  "bytes": 334428,
   "pdf": "pdf/bases-de-rusia-y-china-en-el-exterior.pdf",
-  "pdf_bytes": 201893,
+  "pdf_bytes": 202085,
   "encendida": 0,
   "resumen": "Bases y despliegues militares de Rusia y China fuera de su territorio (2021-2026).",
   "que": "Rusia (cuadrados rojos): seis bases con acuerdo del país anfitrión —Armenia (102.ª base en Gyumri y base aérea de Erebuni), Tayikistán (201.ª base en Dusambé), Kirguistán (base aérea de Kant) y Siria (base aérea de Hmeimim y base naval de Tartus)—; tres presencias sin consentimiento del país —Georgia (7.ª base en Gudauta, Abjasia, y 4.ª base en Tsjinvali, Osetia del Sur) y Moldavia (Transnistria)—, y despliegues en seis países de África, un punto por país: República Centroafricana, Libia y Malí, con miles de efectivos, y Burkina Faso, Níger y Guinea Ecuatorial, con contingentes menores. China (triángulos naranja): la base de apoyo del Ejército Popular de Liberación en Yibuti y el Centro Conjunto de Logística y Entrenamiento de la base naval de Ream (Camboya), inaugurado en abril de 2025; y, en blanco, los 21 países donde, según el Departamento de Defensa de EE. UU., China habría considerado instalar bases (un triángulo en la capital): Angola, Bangladés, Birmania, Cuba, Gabón, Guinea Ecuatorial, Indonesia, Kenia, Mozambique, Namibia, Nigeria, Pakistán, Papúa Nueva Guinea, Seychelles, Islas Salomón, Sri Lanka, Tayikistán, Tailandia, Tanzania, Emiratos Árabes Unidos y Vanuatu.",
   "fuentes": [
    {
-    "cita": "Congressional Research Service (CRS). Russia: Foreign Policy and U.S. Relations. Informe R46761, A. S. Bowen y C. Welt, 15 de abril de 2021: Georgia (p. 20, nota 98), Transnistria (p. 22), Siria (p. 24), figura 4 «Russia’s Military Presence Abroad» (p. 27) y Armenia, Tayikistán y Kirguistán (p. 28).",
+    "cita": "Bowen, A. S., y Welt, C. (2021, 15 de abril). Russia: Foreign policy and U.S. relations (Informe R46761), pp. 20, 22, 24, 27 (figura 4) y 28. Congressional Research Service.",
     "url": "https://www.congress.gov/crs_external_products/R/PDF/R46761/R46761.1.pdf"
    },
    {
-    "cita": "Congressional Research Service (CRS). Russia’s Security Operations in Africa. In Focus IF12389, actualizado el 8 de abril de 2026, sección «Key Areas of Activity».",
+    "cita": "Congressional Research Service. (2026, 8 de abril). Russia’s security operations in Africa (In Focus IF12389).",
     "url": "https://www.everycrsreport.com/files/2026-04-08_IF12389_eafb70071b5b5ecad891e918583c30947bf78996.html"
    },
    {
-    "cita": "Al Jazeera. «‘They need each other’: What’s behind the new Syria-Russia accord?», 10 de agosto de 2026 (memorando de Siria y Rusia sobre Hmeimim y Tartus).",
+    "cita": "Al Jazeera. (2026, 10 de agosto). “They need each other”: What’s behind the new Syria-Russia accord?",
     "url": "https://www.aljazeera.com/news/2026/8/10/they-need-each-other-whats-behind-the-new-syria-russia-accord"
    },
    {
-    "cita": "The Moscow Times (AFP). «Russian Peacekeepers Complete Withdrawal from Nagorno-Karabakh», 12 de junio de 2024.",
+    "cita": "The Moscow Times. (2024, 12 de junio). Russian peacekeepers complete withdrawal from Nagorno-Karabakh.",
     "url": "https://www.themoscowtimes.com/2024/06/12/russian-peacekeepers-complete-withdrawal-from-nagorno-karabakh-a85385"
    },
    {
-    "cita": "Meduza. «Pashinyan says Armenia no longer needs Russia’s military base in Gyumri…», 3 de diciembre de 2026.",
+    "cita": "Meduza. (2026, 3 de diciembre). Pashinyan says Armenia no longer needs Russia’s military base in Gyumri.",
     "url": "https://meduza.io/en/feature/2026/12/03/pashinyan-says-armenia-no-longer-needs-russia-s-military-base-in-gyumri-why-is-it-there-at-all-and-why-is-it-now-more-trouble-than-it-s-worth"
    },
    {
-    "cita": "U.S. Department of Defense. Annual Report to Congress: Military and Security Developments Involving the People’s Republic of China 2025, 23 de diciembre de 2025, pp. 54-55 («Developments in Overseas Basing and Logistics Infrastructure»).",
+    "cita": "U.S. Department of Defense. (2025, 23 de diciembre). Annual report to Congress: Military and security developments involving the People’s Republic of China 2025, pp. 54-55.",
     "url": "https://media.defense.gov/2025/Dec/23/2003849070/-1/-1/1/ANNUAL-REPORT-TO-CONGRESS-MILITARY-AND-SECURITY-DEVELOPMENTS-INVOLVING-THE-PEOPLES-REPUBLIC-OF-CHINA-2025.PDF"
    },
    {
-    "cita": "Congressional Research Service (CRS). Tajikistan. In Focus IF10290, actualizado el 28 de marzo de 2025 (personal chino en el Pamir).",
+    "cita": "Congressional Research Service. (2025, 28 de marzo). Tajikistan (In Focus IF10290).",
     "url": "https://www.congress.gov/crs_external_products/IF/PDF/IF10290/IF10290.16.pdf"
    },
    {
-    "cita": "OpenStreetMap, servicio Nominatim: coordenadas de cada localidad, capital o país (consulta del 14 de diciembre de 2026). Datos © colaboradores de OpenStreetMap, licencia ODbL.",
+    "cita": "Colaboradores de OpenStreetMap. (2026). Nominatim [Servicio de geocodificación; consulta del 14 de diciembre de 2026]. Licencia ODbL.",
     "url": "https://nominatim.openstreetmap.org/"
    }
   ],
@@ -259,77 +275,81 @@
   "id": "narcotrafico",
   "nombre": "Narcotráfico",
   "archivo": "capas/narcotrafico.svg",
-  "bytes": 305598,
+  "bytes": 314198,
   "pdf": "pdf/narcotrafico.pdf",
-  "pdf_bytes": 207190,
+  "pdf_bytes": 207408,
   "encendida": 0,
   "resumen": "Dónde se cultivan y producen las drogas y por dónde se trafican.",
   "que": "Zonas de cultivo de coca y adormidera y de producción de drogas sintéticas, y rutas principales de cocaína, opiáceos y drogas sintéticas. Grosor de las flechas según la escala de volumen de los mapas de flujos de UNODC. Trazados esquemáticos: la fuente respalda origen, destino y sentido, no el recorrido.",
   "fuentes": [
    {
-    "cita": "UNODC. World Drug Report 2026 (26 de junio de 2026), versión en línea: cultivo de coca (p. 49), flujos de cocaína 2021-2024 (p. 51), opio (pp. 65-66), metanfetamina (p. 17).",
+    "cita": "Oficina de las Naciones Unidas contra la Droga y el Delito. (2026, 26 de junio). World drug report 2026 [Versión en línea], pp. 17, 49, 51, 65 y 66.",
     "url": "https://data.unodc.org/wdr2026"
    },
    {
-    "cita": "UNODC. World Drug Report 2026, Highlights (pp. 22-31: cocaína, opiáceos, drogas sintéticas y rutas del captagón).",
+    "cita": "Oficina de las Naciones Unidas contra la Droga y el Delito. (2026). World drug report 2026: Highlights, pp. 22-31.",
     "url": "https://www.unodc.org/documents/data-and-analysis/WDR_2026/WDR26_Highlights.pdf"
    },
    {
-    "cita": "UNODC. Afghanistan Opium Survey 2026 (noviembre de 2026), p. 3.",
+    "cita": "Oficina de las Naciones Unidas contra la Droga y el Delito. (2026, noviembre). Afghanistan opium survey 2026, p. 3.",
     "url": "https://www.drugsandalcohol.ie/47129/1/Afghanistan_Opium_Survey_2026.pdf"
    },
    {
-    "cita": "UNODC. Synthetic Drugs in East and Southeast Asia 2026, mapa 2 y pp. vii-viii.",
+    "cita": "Oficina de las Naciones Unidas contra la Droga y el Delito. (2026). Synthetic drugs in East and Southeast Asia 2026, mapa 2 y pp. vii-viii.",
     "url": "https://www.unodc.org/roseap/uploads/documents/Publications/2026/Synthetic_Drugs_in_East_and_Southeast_Asia_2026.pdf"
    },
    {
-    "cita": "UNODC. World Drug Report 2020: Main heroin trafficking routes, 2014-2018 (rutas de opiáceos sur, norte y del Triángulo Dorado).",
+    "cita": "Oficina de las Naciones Unidas contra la Droga y el Delito. (2020). Main heroin trafficking routes, 2014-2018. En World drug report 2020.",
     "url": "https://www.unodc.org/wdr2020/field/WDR2020_Heroin_trafficking_routes.pdf"
    },
    {
-    "cita": "UNODC. Opiates and methamphetamine trafficking on the Balkan route (presentación, 18 de noviembre de 2025).",
+    "cita": "Oficina de las Naciones Unidas contra la Droga y el Delito. (2025, 18 de noviembre). Opiates and methamphetamine trafficking on the Balkan route [Presentación].",
     "url": "https://www.cepal.org/sites/default/files/events/files/3_opiates_methamphetamine_unodc.pdf"
    },
    {
-    "cita": "Congressional Research Service. In Focus IF10890 (7 de octubre de 2026), que cita el INCSR del Departamento de Estado (marzo de 2025): México como origen del fentanilo que llega a EE. UU.",
+    "cita": "Congressional Research Service. (2026, 7 de octubre). In Focus IF10890, con datos del INCSR del Departamento de Estado (marzo de 2025).",
     "url": "https://www.everycrsreport.com/files/2026-10-07_IF10890_a90986132d374b6ff4ae21e90db1000cb3cfc131.html"
+   },
+   {
+    "cita": "Oficina de las Naciones Unidas contra la Droga y el Delito. (2026, 10 de diciembre). Myanmar opium poppy cultivation reaches new high as production holds steady [Comunicado del Myanmar opium survey 2026].",
+    "url": "https://myanmar.un.org/en/327291-myanmar-opium-poppy-cultivation-reaches-new-high-production-holds-steady"
    }
   ],
-  "nota": "Las rutas de opiáceos van punteadas: UNODC registra una caída del 95 % de la producción afgana desde 2023 y no publica mapa de flujos de heroína en 2026. Ubicaciones y trazados son esquemáticos."
+  "nota": "Las rutas de opiáceos van punteadas: UNODC registra una caída del 95 % de la producción afgana desde 2023 y no publica mapa de flujos de heroína en 2026. Ubicaciones y trazados son esquemáticos. La cifra de coca de Colombia es de UNODC-SIMCI; el Gobierno de Colombia ha cuestionado el método. Birmania, 2026: 58 100 ha y 980 t de opio."
  },
  {
   "id": "pesca-ilegal",
   "nombre": "Pesca ilegal",
   "archivo": "capas/pesca-ilegal.svg",
-  "bytes": 304157,
+  "bytes": 310913,
   "pdf": "pdf/pesca-ilegal.pdf",
-  "pdf_bytes": 202953,
+  "pdf_bytes": 203177,
   "encendida": 0,
-  "resumen": "Zonas críticas de pesca ilegal y países con mayor riesgo (2025).",
+  "resumen": "Zonas críticas de pesca ilegal (datos de 2017 a 2021) y países con mayor riesgo (2025).",
   "que": "Once zonas críticas de pesca ilegal, no declarada y no reglamentada (INDNR) o de pesca industrial sin rastreo público (que no equivale siempre a pesca ilegal), y los países con mayor riesgo según el índice de pesca INDNR 2025.",
   "fuentes": [
    {
-    "cita": "Welch, H., et al. (2022). Science Advances, 8, eabq2109 (focos de apagado del AIS, 2017-2019: milla 201, noroeste del Pacífico, África occidental).",
+    "cita": "Welch, H., et al. (2022). Hot spots of unseen fishing vessels. Science Advances, 8, eabq2109.",
     "url": "https://www.science.org/doi/10.1126/sciadv.abq2109"
    },
    {
-    "cita": "Paolo, F. S., et al. (2024). Satellite mapping reveals extensive industrial activity at sea. Nature, 625, 85-91 (72-76 % de los pesqueros industriales sin rastreo público, 2017-2021).",
+    "cita": "Paolo, F. S., et al. (2024). Satellite mapping reveals extensive industrial activity at sea. Nature, 625, 85-91.",
     "url": "https://www.nature.com/articles/s41586-023-06825-8"
    },
    {
-    "cita": "Park, J., et al. (2020). Science Advances, 6, eabb1197 (flota china en aguas de Corea del Norte, 2017-2018), según la nota de Global Fishing Watch.",
+    "cita": "Global Fishing Watch. (2020). Nota de prensa sobre Park, J., et al. (2020), Science Advances, 6, eabb1197: flota china en aguas de Corea del Norte, 2017-2018.",
     "url": "https://globalfishingwatch.org/press-release/illegal-fishing-north-korea/"
    },
    {
-    "cita": "Seto, K., et al. (2023). Science Advances, 9(10), eadd8125 (pesca de calamar no reglamentada, 2017-2020).",
+    "cita": "Seto, K., et al. (2023). Science Advances, 9(10), eadd8125: pesca de calamar no reglamentada, 2017-2020.",
     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10005170"
    },
    {
-    "cita": "Global Initiative against Transnational Organized Crime (GI-TOC) y Poseidon. IUU Fishing Risk Index 2025 (24 de noviembre de 2025), fichas por país.",
+    "cita": "Global Initiative Against Transnational Organized Crime y Poseidon. (2025, 24 de noviembre). IUU fishing risk index 2025, fichas por país.",
     "url": "https://iuufishingindex.net"
    },
    {
-    "cita": "FAO. Pesca ilegal, no declarada y no reglamentada (INDNR).",
+    "cita": "Organización de las Naciones Unidas para la Alimentación y la Agricultura. (s. f.). Illegal, unreported and unregulated (IUU) fishing. Recuperado el 15 de diciembre de 2026.",
     "url": "https://www.fao.org/iuu-fishing/en/"
    }
   ],
@@ -339,28 +359,28 @@
   "id": "crimen-organizado-y-pirateria",
   "nombre": "Crimen organizado y piratería",
   "archivo": "capas/crimen-organizado-y-pirateria.svg",
-  "bytes": 307631,
+  "bytes": 315095,
   "pdf": "pdf/crimen-organizado-y-pirateria.pdf",
-  "pdf_bytes": 206437,
+  "pdf_bytes": 206639,
   "encendida": 0,
   "resumen": "Países con más crimen organizado y zonas de piratería contra buques.",
   "que": "Mapa de calor de los 20 países con mayor criminalidad según el Índice Global de Crimen Organizado 2025 (escala de 1 a 10), e incidentes de piratería y robo a mano armada contra buques en 2025 en las zonas más activas.",
   "fuentes": [
    {
-    "cita": "GI-TOC. Global Organized Crime Index 2025 (10 de noviembre de 2025; datos de 2024): clasificación y conjunto de datos.",
+    "cita": "Global Initiative Against Transnational Organized Crime. (2025, 10 de noviembre). Global organized crime index 2025: Rankings (datos de 2024). Recuperado el 15 de diciembre de 2026.",
     "url": "https://ocindex.net/rankings"
    },
    {
-    "cita": "GI-TOC. Global Organized Crime Index 2025, nota de prensa (umbral de influencia «severa»: 7,5).",
+    "cita": "Global Initiative Against Transnational Organized Crime. (2025). Global organized crime index 2025 [Comunicado de prensa].",
     "url": "https://globalinitiative.net/wp-content/uploads/2025/10/EN-GOCI25-PR.pdf"
    },
    {
-    "cita": "ICC International Maritime Bureau (IMB). Informe anual de piratería y robo a mano armada contra buques, 2025 (15 de enero de 2026): 137 incidentes; estrecho de Singapur 80, golfo de Guinea 21, Indonesia 12.",
+    "cita": "International Maritime Bureau. (2026, 15 de enero). Global maritime piracy and armed robbery increased in 2025. Cámara de Comercio Internacional.",
     "url": "https://iccwbo.org/news-publications/report/global-maritime-piracy-and-armed-robbery-increased-in-2025/"
    },
    {
-    "cita": "Safety4Sea (15 de octubre de 2026), sobre el balance del IMB de enero a septiembre de 2026: 8 buques secuestrados, todos por piratas somalíes.",
-    "url": "https://safety4sea.com/imb-lowest-january-to-september-piracy-levels-in-over-three-decades/"
+    "cita": "International Maritime Bureau. (2026, 15 de octubre). Maritime piracy incidents remain at historic lows despite Somali piracy concerns. Cámara de Comercio Internacional.",
+    "url": "https://iccwbo.org/news-publications/news/maritime-piracy-incidents-remain-at-historic-lows-despite-somali-piracy-concerns/"
    }
   ],
   "nota": "El círculo va en el centro aproximado del país. Las cifras de piratería son del IMB, que cuenta solo lo que reportan los buques; la OMI y ReCAAP dan otras cifras y no se mezclan."
@@ -369,98 +389,121 @@
   "id": "migracion-por-mar",
   "nombre": "Migración por mar",
   "archivo": "capas/migracion-por-mar.svg",
-  "bytes": 258248,
+  "bytes": 262481,
   "pdf": "pdf/migracion-por-mar.pdf",
-  "pdf_bytes": 202451,
+  "pdf_bytes": 202663,
   "encendida": 0,
   "resumen": "Rutas de migración irregular por mar y sus muertos y desaparecidos (2025).",
   "que": "Rutas marítimas de migración irregular con su número de muertos y desaparecidos en 2025.",
   "fuentes": [
    {
-    "cita": "Organización Internacional para las Migraciones (OIM). Missing Migrants Project, base de datos (descarga del 12 de diciembre de 2026).",
+    "cita": "Organización Internacional para las Migraciones. (2026). Missing Migrants Project [Conjunto de datos; descarga del 12 de diciembre de 2026]. Licencia CC BY 4.0.",
     "url": "https://missingmigrants.iom.int/downloads"
    },
    {
-    "cita": "Euronews (21 de abril de 2026), sobre el informe anual de la OIM: 7 904 muertos y desaparecidos en 2025 en todas las rutas.",
-    "url": "https://www.euronews.com/2026/04/21/almost-8000-people-died-or-disappeared-on-migration-routes-in-2025-iom-says"
+    "cita": "Organización Internacional para las Migraciones. (2026, 21 de abril). Nearly 8,000 migrant deaths recorded in 2025: New IOM data.",
+    "url": "https://www.iom.int/news/nearly-8000-migrant-deaths-recorded-2025-new-iom-data"
    }
   ],
-  "nota": "Cifras por ruta: suma de la ANEES sobre los registros de la base de datos, que la OIM revisa (7 927 a la fecha de consulta). Trazados esquemáticos."
+  "nota": "Cifras por ruta: suma de la ANEES sobre los registros de la base de datos, que la OIM revisa (7927 a la fecha de consulta). Trazados esquemáticos."
  },
  {
   "id": "conflictos-armados",
   "nombre": "Conflictos armados",
   "archivo": "capas/conflictos-armados.svg",
-  "bytes": 355005,
+  "bytes": 373996,
   "pdf": "pdf/conflictos-armados.pdf",
-  "pdf_bytes": 201963,
+  "pdf_bytes": 202563,
   "encendida": 1,
-  "resumen": "Guerras en curso a diciembre de 2026.",
-  "que": "Guerras con más de 1.000 muertes en combate en 2026 y fecha de inicio de su fase actual. Situación a diciembre de 2026.",
+  "resumen": "Las 13 guerras de 2025 y otros conflictos activos en 2025 y 2026.",
+  "que": "Dos grupos. (1) Las 13 guerras de 2025 según el Uppsala Conflict Data Program (UCDP): conflictos con 1000 o más muertes en combate en el año, mejor estimación. (2) Otros nueve conflictos con violencia armada en 2025 y 2026 que no llegan a ese umbral o que el UCDP clasifica como violencia entre grupos no estatales (México y Ecuador). «Desde» es el primer año del período activo en la tabla del UCDP, no el origen histórico del conflicto.",
   "fuentes": [
    {
-    "cita": "Wikipedia. List of ongoing armed conflicts (consultada en diciembre de 2026), con los umbrales del UCDP.",
-    "url": "https://en.wikipedia.org/wiki/List_of_ongoing_armed_conflicts"
+    "cita": "Davies, S., Pettersson, T., y Öberg, M. (2026). Organized violence 1989–2025, and violent political protests. Journal of Peace Research, 63(4), 705-723, apéndice A.",
+    "url": "https://doi.org/10.1093/jopres/xjag046"
    },
    {
-    "cita": "Uppsala Conflict Data Program (UCDP). Definiciones de conflicto armado y de muertes en combate.",
-    "url": "https://ucdp.uu.se/"
+    "cita": "Armed Conflict Location & Event Data. (2026). ACLED conflict index 2026. Recuperado el 15 de diciembre de 2026.",
+    "url": "https://acleddata.com/series/acled-conflict-index"
    },
    {
-    "cita": "Artículo de Wikipedia de cada conflicto, para la fecha de inicio: ver el cuadro de conflictos del visor."
+    "cita": "Armed Conflict Location & Event Data. (2025, 11 de diciembre). Pressure rises on Ecuador’s government to rein in escalating gang violence.",
+    "url": "https://acleddata.com/report/pressure-rises-ecuadors-government-rein-escalating-gang-violence"
+   },
+   {
+    "cita": "Congressional Research Service. (2026, 1 de marzo). U.S. and Israeli military operations against Iran: Issues for Congress (Insight IN12662).",
+    "url": "https://www.everycrsreport.com/reports/IN12662.html"
+   },
+   {
+    "cita": "Congressional Research Service. (2026, 9 de noviembre). Informe R44759, sobre el Líbano.",
+    "url": "https://www.everycrsreport.com/files/2026-11-09_R44759_8989be72e1b378ead69a778a3038343efb462590.html"
+   },
+   {
+    "cita": "Hussain, A. (2026, 27 de febrero). Air attacks on Kabul push Pakistan-Taliban crisis into uncharted territory. Al Jazeera.",
+    "url": "https://www.aljazeera.com/news/2026/02/27/air-attacks-on-kabul-push-pakistan-taliban-crisis-into-uncharted-territory"
    }
-  ]
+  ],
+  "nota": "El UCDP cierra sus cifras por año: las de 2026 se publicarán en 2027. Las de ACLED siguen otro método y no se suman ni se comparan con las del UCDP. La guerra de 2026 en Irán va con el número 11 (Irán–Israel); la del Líbano se menciona en el cuadro y no lleva rombo."
  },
  {
   "id": "zonas-de-tension-maritima",
   "nombre": "Zonas de tensión marítima",
   "archivo": "capas/zonas-de-tension-maritima.svg",
-  "bytes": 135198,
+  "bytes": 139770,
   "pdf": "pdf/zonas-de-tension-maritima.pdf",
-  "pdf_bytes": 200404,
+  "pdf_bytes": 200771,
   "encendida": 1,
-  "resumen": "Mares con ataques, interdicción o acoso a la navegación en 2026.",
-  "que": "Áreas con ataques, interdicción o acoso a la navegación en 2026.",
+  "resumen": "Mares con ataques, amenazas o acoso a la navegación en 2026.",
+  "que": "Áreas con ataques, amenazas o acoso a la navegación en 2026, documentados en las fuentes citadas. El círculo señala el área; no es un límite.",
   "fuentes": [
    {
-    "cita": "Wikipedia. 2026 Strait of Hormuz crisis.",
-    "url": "https://en.wikipedia.org/wiki/2026_Strait_of_Hormuz_crisis"
+    "cita": "Congressional Research Service. (2026, 7 de agosto). The Strait of Hormuz: Security developments and impacts on oil, gas, and other commodities (Informe R45281).",
+    "url": "https://www.everycrsreport.com/files/2026-08-07_R45281_f0a6d43cfd16b2461049a1c77774974a288dadbf.html"
    },
    {
-    "cita": "Wikipedia. Red Sea crisis.",
-    "url": "https://en.wikipedia.org/wiki/Red_Sea_crisis"
+    "cita": "Congressional Research Service. (2026, 21 de julio). Yemen: Conflict, Red Sea security, and U.S. policy (In Focus IF12581).",
+    "url": "https://www.congress.gov/crs_external_products/IF/HTML/IF12581.html"
    },
    {
-    "cita": "ICC International Maritime Bureau (IMB). Maritime piracy incidents fall to lowest since 1992 but risk remains.",
-    "url": "https://iccwbo.org/news-publications/news/maritime-piracy-incidents-fall-to-lowest-since-1992-but-risk-remains/"
+    "cita": "International Maritime Bureau. (2026, 15 de octubre). Maritime piracy incidents remain at historic lows despite Somali piracy concerns. Cámara de Comercio Internacional.",
+    "url": "https://iccwbo.org/news-publications/news/maritime-piracy-incidents-remain-at-historic-lows-despite-somali-piracy-concerns/"
    },
    {
-    "cita": "CNN, 3 de noviembre de 2026. Ataques con drones en el mar Negro.",
+    "cita": "CNN. (2026, 3 de noviembre). Ataques con drones en el mar Negro [Noticia].",
     "url": "https://www.cnn.com/2026/11/03/europe/ukraine-black-sea-drone-attacks-intl"
    },
    {
-    "cita": "USNI News, 9 de octubre de 2026. Incidentes entre Filipinas y China en el mar de la China Meridional y el estrecho de Luzón.",
+    "cita": "USNI News. (2026, 9 de octubre). Incidentes entre Filipinas y China en el mar de la China Meridional y el estrecho de Luzón [Noticia].",
     "url": "https://news.usni.org/2026/10/09/philippine-and-chinese-incidents-spike-in-south-china-sea-luzon-strait"
    },
    {
-    "cita": "Al Jazeera, 18 de octubre de 2026. Taiwán expulsa 16 buques chinos acusados de acoso marítimo.",
+    "cita": "Al Jazeera. (2026, 18 de octubre). Taiwan drives away 16 Chinese ships accused of maritime harassment.",
     "url": "https://www.aljazeera.com/news/2026/10/18/taiwan-drives-away-16-chinese-ships-accused-of-maritime-harassment"
+   },
+   {
+    "cita": "Toropin, K., y Barrow, B. (2026, 24 de agosto). U.S. strikes a vessel in the eastern Pacific, killing 2 people in first attack in months. Associated Press y PBS NewsHour.",
+    "url": "https://www.pbs.org/newshour/nation/u-s-forces-strike-vessel-in-pacific-killing-2-accused-of-trafficking-drugs"
+   },
+   {
+    "cita": "Al Jazeera y Reuters. (2026, 17 de marzo). US confirms 157 killed in maritime strikes experts call “extrajudicial”.",
+    "url": "https://www.aljazeera.com/news/2026/3/17/us-confirms-157-killed-in-maritime-strikes-experts-call-extrajudicial"
    }
-  ]
+  ],
+  "nota": "Mar Rojo: en 2026 el CRS documenta amenazas de los hutíes a buques. Caribe y Pacífico oriental: ataques de Estados Unidos a embarcaciones que acusa de narcotráfico, con 223 muertos en 67 ataques hasta agosto de 2026 (AP); su legalidad está en discusión. La ANEES registra el hecho y no toma posición."
  },
  {
   "id": "nombres-de-choke-points",
   "nombre": "Nombres de choke points",
   "archivo": "capas/nombres-de-choke-points.svg",
-  "bytes": 308203,
+  "bytes": 311201,
   "pdf": "pdf/nombres-de-choke-points.pdf",
-  "pdf_bytes": 240208,
+  "pdf_bytes": 240406,
   "encendida": 1,
   "resumen": "Nombres de los estrechos y canales de paso obligado.",
   "que": "Nombre de los 14 choke points secundarios del mapa base y de los tres agregados (Drake, Bering, Mozambique).",
   "fuentes": [
    {
-    "cita": "ANEES. Mapa mural ANEES (2025): ubicación de los choke points. Nombres asignados por la ANEES en 2026."
+    "cita": "Academia Naval de Estudios Estratégicos. (2026). Nombres de choke points del mapa geoestratégico [Elaboración propia sobre el mapa mural de 2025]."
    }
   ]
  },
@@ -468,19 +511,19 @@
   "id": "rutas-articas",
   "nombre": "Rutas árticas",
   "archivo": "capas/rutas-articas.svg",
-  "bytes": 144404,
+  "bytes": 147402,
   "pdf": "pdf/rutas-articas.pdf",
-  "pdf_bytes": 200301,
+  "pdf_bytes": 200501,
   "encendida": 1,
   "resumen": "Rutas del Ártico, navegables solo en verano.",
   "que": "Trazado esquemático de la Ruta Marítima del Norte y del Paso del Noroeste, de uso estacional.",
   "fuentes": [
    {
-    "cita": "Consejo Ártico, grupo PAME. Arctic Shipping Status Reports.",
+    "cita": "Protection of the Arctic Marine Environment. (s. f.). Arctic shipping status reports. Consejo Ártico. Recuperado el 15 de diciembre de 2026.",
     "url": "https://pame.is/ourwork/arctic-shipping/arctic-shipping-status-reports/"
    },
    {
-    "cita": "ANEES. Boletín de Estudios Estratégicos n.º 2: el Ártico."
+    "cita": "Córdoba García, M. (2026, abril). El Ártico entre la contención y el dominio. Boletín de Estudios Estratégicos, (2). Academia Naval de Estudios Estratégicos."
    }
   ]
  },
@@ -488,47 +531,61 @@
   "id": "rutas-maritimas-y-choke-points",
   "nombre": "Rutas marítimas y choke points",
   "archivo": "capas/rutas-maritimas-y-choke-points.svg",
-  "bytes": 154824,
+  "bytes": 157822,
   "pdf": "pdf/rutas-maritimas-y-choke-points.pdf",
-  "pdf_bytes": 203591,
+  "pdf_bytes": 203790,
   "encendida": 1,
   "resumen": "Principales rutas del comercio marítimo y sus pasos obligados.",
   "que": "Líneas estratégicas de comunicación marítima, rutas secundarias y choke points primarios y secundarios.",
   "fuentes": [
    {
-    "cita": "ANEES. Mapa mural ANEES: rutas marítimas y choke points [Adobe Illustrator], 25 de noviembre de 2025. El archivo no declara la fuente de las rutas."
+    "cita": "Academia Naval de Estudios Estratégicos. (2025, 25 de noviembre). Mapa mural ANEES: rutas marítimas y choke points [Archivo de Adobe Illustrator]. Armada Nacional de Colombia. El archivo no declara la fuente de las rutas."
+   },
+   {
+    "cita": "Notteboom, T., Pallis, A., y Rodrigue, J.-P. (2026). Main maritime shipping routes. En Port economics, management and policy (2.ª ed.). Routledge. [Referencia de consulta].",
+    "url": "https://porteconomicsmanagement.org/pemp/contents/part1/interoceanic-passages/main-maritime-shipping-routes/"
+   },
+   {
+    "cita": "U.S. Energy Information Administration. (2026, 3 de marzo). World oil transit chokepoints.",
+    "url": "https://www.eia.gov/international/content/analysis/special_topics/World_Oil_Transit_Chokepoints"
    }
-  ]
+  ],
+  "nota": "Elaboración propia, con trazado esquemático, no apto para la navegación. La división en choke points primarios y secundarios es de la ANEES y puede diferir de la de otros autores."
  },
  {
   "id": "cables-submarinos",
   "nombre": "Cables submarinos",
   "archivo": "capas/cables-submarinos.svg",
-  "bytes": 758877,
+  "bytes": 761875,
   "pdf": "pdf/cables-submarinos.pdf",
-  "pdf_bytes": 219778,
+  "pdf_bytes": 219981,
   "encendida": 1,
   "resumen": "Cables de comunicaciones bajo el mar y sus estaciones en tierra.",
-  "que": "Cables submarinos de comunicaciones y estaciones de amarre.",
+  "que": "Cables submarinos de comunicaciones y estaciones de amarre, en trazado esquemático.",
   "fuentes": [
    {
-    "cita": "ANEES. Mapa mural ANEES (2025). El archivo no declara la fuente de los cables."
+    "cita": "Academia Naval de Estudios Estratégicos. (2025, 25 de noviembre). Mapa mural ANEES: rutas marítimas y choke points [Archivo de Adobe Illustrator]. Armada Nacional de Colombia. El archivo no declara de dónde se tomó el trazado."
+   },
+   {
+    "cita": "TeleGeography. (2026). 2026 submarine cable map [Referencia de consulta].",
+    "url": "https://resources.telegeography.com/2026-submarine-cable-map"
    }
-  ]
+  ],
+  "nota": "Fuente del trazado por confirmar. Para la red vigente, consultar el Submarine Cable Map de TeleGeography: su edición de 2026 registra 694 sistemas de cables y 1893 estaciones de amarre."
  },
  {
   "id": "buques",
   "nombre": "Buques",
   "archivo": "capas/buques.svg",
-  "bytes": 291481,
+  "bytes": 294479,
   "pdf": "pdf/buques.pdf",
-  "pdf_bytes": 234999,
+  "pdf_bytes": 235202,
   "encendida": 1,
   "resumen": "Siluetas de buques, solo ilustrativas.",
   "que": "Siluetas ilustrativas de buques.",
   "fuentes": [
    {
-    "cita": "ANEES. Mapa mural ANEES (2025)."
+    "cita": "Academia Naval de Estudios Estratégicos. (2025, 25 de noviembre). Mapa mural ANEES: rutas marítimas y choke points [Archivo de Adobe Illustrator]. Armada Nacional de Colombia."
    }
   ]
  },
@@ -536,15 +593,15 @@
   "id": "nombres-de-paises-y-capitales",
   "nombre": "Nombres de países y capitales",
   "archivo": "capas/nombres-de-paises-y-capitales.svg",
-  "bytes": 1328530,
+  "bytes": 1335258,
   "pdf": "pdf/nombres-de-paises-y-capitales.pdf",
-  "pdf_bytes": 451485,
+  "pdf_bytes": 453665,
   "encendida": 1,
   "resumen": "Nombres de países, ciudades y capitales.",
   "que": "Nombres de países, ciudades y capitales.",
   "fuentes": [
    {
-    "cita": "ANEES. Mapa mural ANEES (2025), corregido por la ANEES en diciembre de 2026: 41 rótulos, 8 ubicaciones y las capitales de Birmania (Naipyidó), Tanzania (Dodoma) y Burundi (Gitega)."
+    "cita": "Academia Naval de Estudios Estratégicos. (2025, 25 de noviembre). Mapa mural ANEES: rutas marítimas y choke points [Archivo de Adobe Illustrator]. Armada Nacional de Colombia. Corregido por la ANEES en diciembre de 2026: 41 rótulos, 8 ubicaciones y las capitales de Birmania (Naipyidó), Tanzania (Dodoma) y Burundi (Gitega)."
    }
   ]
  },
@@ -552,15 +609,15 @@
   "id": "oceanos-y-mares",
   "nombre": "Océanos y mares",
   "archivo": "capas/oceanos-y-mares.svg",
-  "bytes": 529729,
+  "bytes": 532727,
   "pdf": "pdf/oceanos-y-mares.pdf",
-  "pdf_bytes": 309608,
+  "pdf_bytes": 309806,
   "encendida": 1,
   "resumen": "Nombres de océanos y mares.",
   "que": "Nombres de océanos y mares, incluidos los 19 agregados en 2026 y los mares antárticos.",
   "fuentes": [
    {
-    "cita": "ANEES. Mapa mural ANEES (2025), completado por la ANEES en 2026."
+    "cita": "Academia Naval de Estudios Estratégicos. (2025, 25 de noviembre). Mapa mural ANEES: rutas marítimas y choke points [Archivo de Adobe Illustrator]. Armada Nacional de Colombia. Completado por la ANEES en 2026."
    }
   ]
  },
@@ -568,32 +625,37 @@
   "id": "tratado-antartico-60-s",
   "nombre": "Tratado Antártico (60° S)",
   "archivo": "capas/tratado-antartico-60-s.svg",
-  "bytes": 148958,
+  "bytes": 151956,
   "pdf": "pdf/tratado-antartico-60-s.pdf",
-  "pdf_bytes": 199888,
+  "pdf_bytes": 200095,
   "encendida": 1,
   "resumen": "Paralelo 60° S, límite del Tratado Antártico.",
   "que": "Paralelo 60° S, límite del área de aplicación del Tratado Antártico (artículo VI).",
   "fuentes": [
    {
-    "cita": "Tratado Antártico, Washington, 1959, artículo VI. Secretaría del Tratado Antártico.",
+    "cita": "Tratado Antártico. (1959, 1 de diciembre). Artículo VI. Secretaría del Tratado Antártico.",
     "url": "https://www.ats.aq/e/antarctictreaty.html"
+   },
+   {
+    "cita": "Secretaría del Tratado Antártico. (s. f.). Parties. Recuperado el 15 de diciembre de 2026.",
+    "url": "https://www.ats.aq/devAS/Parties?lang=e"
    }
-  ]
+  ],
+  "nota": "Colombia es parte no consultiva del Tratado Antártico desde el 31 de enero de 1989."
  },
  {
   "id": "antartida",
   "nombre": "Antártida",
   "archivo": "capas/antartida.svg",
-  "bytes": 685322,
+  "bytes": 688320,
   "pdf": "pdf/antartida.pdf",
-  "pdf_bytes": 347821,
+  "pdf_bytes": 348016,
   "encendida": 1,
   "resumen": "Costa, islas y barreras de hielo de la Antártida.",
   "que": "Costa, islas y barreras de hielo de la Antártida.",
   "fuentes": [
    {
-    "cita": "Natural Earth. Land y Antarctic ice shelves, escala 1:50 m (dominio público).",
+    "cita": "Natural Earth. (s. f.). Land y Antarctic ice shelves, escala 1:50 m [Conjunto de datos]. Dominio público.",
     "url": "https://www.naturalearthdata.com/downloads/50m-physical-vectors/"
    }
   ]
@@ -602,18 +664,18 @@
   "id": "paises",
   "nombre": "Países",
   "archivo": "capas/paises.svg",
-  "bytes": 9747583,
+  "bytes": 9750581,
   "pdf": "pdf/paises.pdf",
-  "pdf_bytes": 29437030,
+  "pdf_bytes": 29437216,
   "encendida": 1,
   "resumen": "Países, fronteras y relieve de tierra firme.",
-  "que": "Países y fronteras, con el relieve de tierra firme.",
+  "que": "Países y fronteras, con el relieve de tierra firme. Nombres, límites y ubicaciones son de referencia y no constituyen posición oficial sobre soberanía ni delimitación.",
   "fuentes": [
    {
-    "cita": "ANEES. Mapa mural ANEES (2025). Nombres, límites y ubicaciones son de referencia y no constituyen posición oficial sobre soberanía ni delimitación."
+    "cita": "Academia Naval de Estudios Estratégicos. (2025, 25 de noviembre). Mapa mural ANEES: rutas marítimas y choke points [Archivo de Adobe Illustrator]. Armada Nacional de Colombia."
    },
    {
-    "cita": "Natural Earth. Cross Blended Hypso with Shaded Relief, Water, and Drainages, escala 1:10 m, versión 2.0.0 (dominio público). Da el detalle del relieve sombreado, a 300 ppp en el PDF, sobre los colores del relieve original.",
+    "cita": "Natural Earth. (s. f.). Cross blended hypso with shaded relief, water, and drainages, escala 1:10 m, versión 2.0.0 [Conjunto de datos]. Dominio público.",
     "url": "https://www.naturalearthdata.com/downloads/10m-cross-blend-hypso/cross-blended-hypso-with-shaded-relief-water-and-drainages/"
    }
   ]
@@ -622,15 +684,15 @@
   "id": "relieve-y-oceano",
   "nombre": "Relieve y océano",
   "archivo": "capas/relieve-y-oceano.svg",
-  "bytes": 652230,
+  "bytes": 655228,
   "pdf": "pdf/relieve-y-oceano.pdf",
-  "pdf_bytes": 427603,
+  "pdf_bytes": 427810,
   "encendida": 1,
   "resumen": "Fondo oceánico y relieve de base.",
   "que": "Relieve continental y fondo oceánico.",
   "fuentes": [
    {
-    "cita": "ANEES. Mapa mural ANEES (2025). La imagen de relieve es de la ANEES."
+    "cita": "Academia Naval de Estudios Estratégicos. (2025, 25 de noviembre). Mapa mural ANEES: rutas marítimas y choke points [Archivo de Adobe Illustrator]. Armada Nacional de Colombia."
    }
   ]
  }

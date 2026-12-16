@@ -128,10 +128,11 @@ section{margin-bottom:44px}
 <main>
 <section>
 <h2>Conflictos armados (2025-2026)</h2>
+<p class="intro"><strong>El número es el orden por muertes en combate en 2025, de mayor a menor en cada grupo. No indica importancia geoestratégica.</strong> Yemen y Níger reúnen dos conflictos cada uno y van por su suma.</p>
 <p class="intro">Las 13 guerras de 2025 según el Uppsala Conflict Data Program (1000 o más muertes en combate en el año, mejor estimación; <a href="https://doi.org/10.1093/jopres/xjag046">Davies, Pettersson y Öberg, 2026</a>, apéndice A) y otros conflictos activos. «Desde» es el primer año del período activo en esa tabla. En 2026 se sumaron la guerra en Irán, desde el 28 de febrero (más de 7000 muertos, <a href="https://acleddata.com/series/acled-conflict-index">ACLED</a>), y la del Líbano, desde marzo. Toque el rombo para ubicarlo en el mapa.</p>
 <div class="cols">
-<div><h3>Guerras en 2025</h3><div id="mayores"></div></div>
-<div><h3>Otros conflictos activos (muertes en combate en 2025)</h3><div id="otras"></div></div>
+<div><h3>1 a 13. Guerras: 1000 o más muertes en combate</h3><div id="mayores"></div></div>
+<div><h3>14 a 20. Conflictos con menos de 1000 muertes</h3><div id="otras"></div><h3>21 y 22. Violencia entre grupos no estatales</h3><div id="noest"></div></div>
 </div>
 </section>
 <section>
@@ -178,15 +179,15 @@ const CONF = [ // n.º, x, y (puntos del mapa), guerra en 2025, nombre, dato (UC
  [11, 4067.4, 1290.0, 1, "Irán–Israel", "desde 2018 · 1222 muertes en combate en 2025"],
  [12, 2316.8, 1426.5, 1, "Haití (bandas, Viv Ansanm)", "desde 2024 · 1211 muertes en combate en 2025"],
  [13, 3337.4, 1423.8, 1, "Malí (JNIM)", "desde 2012 · 1086 muertes en combate en 2025"],
- [14, 4008.6, 1472.4, 0, "Yemen y mar Rojo", "444 en la guerra interna; 781 frente a EE. UU. y Reino Unido"],
- [15, 4176.7, 1213.1, 0, "Afganistán–Pakistán", "178; guerra abierta desde febrero de 2026"],
+ [14, 4008.6, 1472.4, 0, "Yemen y mar Rojo", "781 frente a EE. UU. y Reino Unido; 444 en la guerra interna"],
+ [15, 3471.4, 1469.4, 0, "Níger (Estado Islámico y JNIM)", "535 y 167"],
  [16, 4158.1, 1333.9, 0, "Pakistán (Baluchistán)", "526"],
- [17, 3471.4, 1469.4, 0, "Níger (Estado Islámico y JNIM)", "535 y 167"],
- [18, 3881.0, 1197.5, 0, "Siria", "500, frente a fuerzas contrarias al nuevo Gobierno"],
- [19, 2296.3, 1613.0, 0, "Colombia (ELN y disidencias de las FARC)", "298"],
+ [17, 3881.0, 1197.5, 0, "Siria", "500, frente a fuerzas contrarias al nuevo Gobierno"],
+ [18, 2296.3, 1613.0, 0, "Colombia (ELN y disidencias de las FARC)", "298"],
+ [19, 4176.7, 1213.1, 0, "Afganistán–Pakistán", "178; guerra abierta desde febrero de 2026"],
  [20, 3486.6, 1575.7, 0, "Camerún (Ambazonia)", "133"],
- [21, 1919.1, 1335.3, 0, "México (entre grupos no estatales)", "casi 7800"],
- [22, 2247.5, 1698.7, 0, "Ecuador (entre grupos no estatales)", "más de 3600 por violencia de bandas (ACLED)"]];
+ [21, 1919.1, 1335.3, 0, "México", "casi 7800"],
+ [22, 2247.5, 1698.7, 0, "Ecuador", "más de 3600 por violencia de bandas (ACLED)"]];
 const TENS = [ // x, y, nombre, fuente
  [4035.2, 1328.4, "Estrecho de Ormuz y golfo Pérsico", ["CRS, informe R45281, 7 ago. 2026", "https://www.everycrsreport.com/files/2026-08-07_R45281_f0a6d43cfd16b2461049a1c77774974a288dadbf.html"]],
  [3855.0, 1426.5, "Mar Rojo y Bab el-Mandeb", ["CRS, IF12581, 21 jul. 2026", "https://www.congress.gov/crs_external_products/IF/HTML/IF12581.html"]],
@@ -360,7 +361,8 @@ function ubicar(x, y, capa) {
 }
 const item = ([n, x, y, , nom, dato]) => `<div class="item"><button class="ver" data-x="${x}" data-y="${y}" data-c="conflictos-armados" aria-label="Ubicar en el mapa: ${nom}"><span class="rombo"><b>${n}</b></span></button><div><div class="n">${nom}</div><div class="d">${dato}</div></div></div>`;
 $("mayores").innerHTML = CONF.filter(c => c[3]).map(item).join("");
-$("otras").innerHTML = CONF.filter(c => !c[3]).map(item).join("");
+$("otras").innerHTML = CONF.filter(c => !c[3] && c[0] < 21).map(item).join("");
+$("noest").innerHTML = CONF.filter(c => c[0] > 20).map(item).join("");
 $("zonas").innerHTML = TENS.map(([x, y, nom, [t, u]]) => `<div class="item"><button class="ver" data-x="${x}" data-y="${y}" data-c="zonas-de-tension-maritima" aria-label="Ubicar en el mapa: ${nom}"><span class="zona"></span></button><div><div class="n">${nom}</div><div class="f"><a href="${u}">${t}</a></div></div></div>`).join("");
 document.querySelector("main").addEventListener("click", e => { const b = e.target.closest("button.ver"); if (b) ubicar(+b.dataset.x, +b.dataset.y, b.dataset.c); });
 }

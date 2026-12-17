@@ -3,9 +3,9 @@
   "id": "titulo-y-escudo",
   "nombre": "Título y escudo",
   "archivo": "capas/titulo-y-escudo.svg",
-  "bytes": 290354,
+  "bytes": 299160,
   "pdf": "pdf/titulo-y-escudo.pdf",
-  "pdf_bytes": 253103,
+  "pdf_bytes": 267049,
   "encendida": 1,
   "resumen": "Escudo de la Academia y título del mapa.",
   "que": "Escudo y nombre de la Academia; título del mapa.",
@@ -24,18 +24,18 @@
     }
    ],
    "archivo": "capas/en/titulo-y-escudo.svg",
-   "bytes": 311404,
+   "bytes": 320551,
    "pdf": "pdf/en/titulo-y-escudo.pdf",
-   "pdf_bytes": 222758
+   "pdf_bytes": 228860
   }
  },
  {
   "id": "leyenda",
   "nombre": "Leyenda",
   "archivo": "capas/leyenda.svg",
-  "bytes": 267916,
+  "bytes": 279521,
   "pdf": "pdf/leyenda.pdf",
-  "pdf_bytes": 216401,
+  "pdf_bytes": 231093,
   "encendida": 1,
   "resumen": "Qué significa cada símbolo del mapa base.",
   "que": "Convenciones del mapa base y de las capas agregadas en 2026.",
@@ -54,18 +54,18 @@
     }
    ],
    "archivo": "capas/en/leyenda.svg",
-   "bytes": 286365,
+   "bytes": 298066,
    "pdf": "pdf/en/leyenda.pdf",
-   "pdf_bytes": 187379
+   "pdf_bytes": 193550
   }
  },
  {
   "id": "creditos",
   "nombre": "Créditos",
   "archivo": "capas/creditos.svg",
-  "bytes": 438832,
+  "bytes": 449602,
   "pdf": "pdf/creditos.pdf",
-  "pdf_bytes": 218276,
+  "pdf_bytes": 232946,
   "encendida": 1,
   "resumen": "Autoría, licencia, aviso de responsabilidad y territorios en discusión.",
   "que": "Autoría, licencia, aviso de responsabilidad y nota sobre los territorios con estatus en discusión.",
@@ -118,18 +118,18 @@
     }
    ],
    "archivo": "capas/en/creditos.svg",
-   "bytes": 441248,
+   "bytes": 452226,
    "pdf": "pdf/en/creditos.pdf",
-   "pdf_bytes": 191950
+   "pdf_bytes": 198037
   }
  },
  {
   "id": "limites-maritimos",
   "nombre": "Límites marítimos",
   "archivo": "capas/limites-maritimos.svg",
-  "bytes": 428387,
+  "bytes": 445322,
   "pdf": "pdf/limites-maritimos.pdf",
-  "pdf_bytes": 289813,
+  "pdf_bytes": 306710,
   "encendida": 0,
   "resumen": "Límites marítimos de todos los países: acordados, sin tratado, en disputa y de 200 millas.",
   "que": "Los límites entre los espacios marítimos de los Estados en todo el mundo. Línea continua azul: acordados por tratado, trazados por un fallo internacional o con régimen conjunto. Línea azul a trazos: sin tratado; es la línea media que calcula Marine Regions, un límite declarado por un solo Estado o un tramo de enlace. Magenta: en disputa. Magenta y azul: trazados por un fallo que una de las partes no acepta o condiciona. Línea clara: límite exterior de 200 millas náuticas.",
@@ -160,18 +160,18 @@
     }
    ],
    "archivo": "capas/en/limites-maritimos.svg",
-   "bytes": 451729,
+   "bytes": 468935,
    "pdf": "pdf/en/limites-maritimos.pdf",
-   "pdf_bytes": 260389
+   "pdf_bytes": 268993
   }
  },
  {
   "id": "limites-maritimos-en-disputa",
   "nombre": "Límites marítimos en disputa",
   "archivo": "capas/limites-maritimos-en-disputa.svg",
-  "bytes": 713700,
+  "bytes": 732194,
   "pdf": "pdf/limites-maritimos-en-disputa.pdf",
-  "pdf_bytes": 262179,
+  "pdf_bytes": 277122,
   "encendida": 0,
   "resumen": "45 casos en el mundo, entre ellos Colombia y Nicaragua, el mar de la China Meridional y el Mediterráneo oriental.",
   "que": "Solo los límites en disputa: 45 casos en cinco regiones, con su número, sus partes y qué se discute. Número sobre magenta: la soberanía de islas o costas y, con ella, el mar que las rodea. Número sobre blanco: solo el límite en el mar. Número sobre azul: un fallo internacional que una de las partes no acepta o condiciona. Área magenta: reclamos superpuestos. Criterio de los números: por región, de izquierda a derecha del mapa, y dentro de cada una de norte a sur; no indican gravedad ni importancia. La lista con la situación de cada caso está debajo del mapa.",
@@ -370,18 +370,18 @@
     }
    ],
    "archivo": "capas/en/limites-maritimos-en-disputa.svg",
-   "bytes": 739783,
+   "bytes": 758842,
    "pdf": "pdf/en/limites-maritimos-en-disputa.pdf",
-   "pdf_bytes": 232877
+   "pdf_bytes": 239315
   }
  },
  {
   "id": "minerales-criticos",
   "nombre": "Minerales críticos",
   "archivo": "capas/minerales-criticos.svg",
-  "bytes": 511794,
+  "bytes": 528952,
   "pdf": "pdf/minerales-criticos.pdf",
-  "pdf_bytes": 224703,
+  "pdf_bytes": 239369,
   "encendida": 0,
   "resumen": "Quién produce los minerales clave para la energía y la tecnología (2025), y los 28 minerales estratégicos de Colombia.",
   "que": "Principales países productores de 12 minerales críticos: porcentaje de la producción minera mundial de 2025 (estimada). El punto marca la zona minera principal del país, en ubicación aproximada. En Colombia, una viñeta con los 28 minerales estratégicos de la lista oficial de la Agencia Nacional de Minería (ANM): los 22 que produce, con el volumen que pagó regalías en 2025, y los seis sin volumen registrado entre 2021 y 2025 pero con potencial (tierras raras, litio, uranio, molibdeno, wolframio y potasio), con la zona donde están los indicios, prospectos o recursos.",
@@ -460,18 +460,18 @@
     }
    ],
    "archivo": "capas/en/minerales-criticos.svg",
-   "bytes": 528107,
+   "bytes": 545402,
    "pdf": "pdf/en/minerales-criticos.pdf",
-   "pdf_bytes": 195740
+   "pdf_bytes": 201817
   }
  },
  {
   "id": "petroleo-y-gas",
   "nombre": "Petróleo y gas",
   "archivo": "capas/petroleo-y-gas.svg",
-  "bytes": 329659,
+  "bytes": 341696,
   "pdf": "pdf/petroleo-y-gas.pdf",
-  "pdf_bytes": 220228,
+  "pdf_bytes": 234793,
   "encendida": 0,
   "resumen": "Mayores productores de petróleo y gas, y crudo que pasa por los choke points (2025).",
   "que": "Producción de petróleo (8 mayores) y de gas natural (6 mayores), exportación de GNL (5 mayores), en porcentaje mundial de 2025; petróleo en tránsito por los choke points (primer semestre de 2025; Panamá, año fiscal 2025). Los círculos se ubican en la cuenca principal, en posición aproximada.",
@@ -510,18 +510,18 @@
     }
    ],
    "archivo": "capas/en/petroleo-y-gas.svg",
-   "bytes": 346617,
+   "bytes": 358838,
    "pdf": "pdf/en/petroleo-y-gas.pdf",
-   "pdf_bytes": 191155
+   "pdf_bytes": 197310
   }
  },
  {
   "id": "puertos-de-contenedores",
   "nombre": "Puertos de contenedores",
   "archivo": "capas/puertos-de-contenedores.svg",
-  "bytes": 337097,
+  "bytes": 351723,
   "pdf": "pdf/puertos-de-contenedores.pdf",
-  "pdf_bytes": 220388,
+  "pdf_bytes": 235092,
   "encendida": 0,
   "resumen": "Los 20 puertos que más contenedores mueven (2025).",
   "que": "Los 20 mayores puertos de contenedores del mundo por movimiento de 2025, en millones de TEU. Criterio de los números: puesto mundial por contenedores movidos en 2025.",
@@ -542,18 +542,18 @@
     }
    ],
    "archivo": "capas/en/puertos-de-contenedores.svg",
-   "bytes": 355449,
+   "bytes": 370121,
    "pdf": "pdf/en/puertos-de-contenedores.pdf",
-   "pdf_bytes": 191329
+   "pdf_bytes": 197643
   }
  },
  {
   "id": "pib-y-riqueza",
   "nombre": "PIB y riqueza",
   "archivo": "capas/pib-y-riqueza.svg",
-  "bytes": 317022,
+  "bytes": 329936,
   "pdf": "pdf/pib-y-riqueza.pdf",
-  "pdf_bytes": 217496,
+  "pdf_bytes": 232153,
   "encendida": 0,
   "resumen": "Las 15 mayores economías del mundo y dónde se concentra la riqueza.",
   "que": "Las 15 mayores economías por PIB nominal de 2026 (estimación del FMI) y su porcentaje del PIB mundial; concentración de la riqueza personal en 2025. Criterio de los números: puesto por PIB nominal de 2026.",
@@ -584,18 +584,18 @@
     }
    ],
    "archivo": "capas/en/pib-y-riqueza.svg",
-   "bytes": 336775,
+   "bytes": 349788,
    "pdf": "pdf/en/pib-y-riqueza.pdf",
-   "pdf_bytes": 188472
+   "pdf_bytes": 194654
   }
  },
  {
   "id": "gasto-militar",
   "nombre": "Gasto militar",
   "archivo": "capas/gasto-militar.svg",
-  "bytes": 278932,
+  "bytes": 290900,
   "pdf": "pdf/gasto-militar.pdf",
-  "pdf_bytes": 216875,
+  "pdf_bytes": 231556,
   "encendida": 0,
   "resumen": "Los 10 países que más gastan en defensa (2025).",
   "que": "Los 10 mayores gastos militares de 2025, en miles de millones de USD y porcentaje del gasto mundial. Área del círculo según el porcentaje.",
@@ -618,18 +618,18 @@
     }
    ],
    "archivo": "capas/en/gasto-militar.svg",
-   "bytes": 301817,
+   "bytes": 314016,
    "pdf": "pdf/en/gasto-militar.pdf",
-   "pdf_bytes": 187849
+   "pdf_bytes": 194019
   }
  },
  {
   "id": "armas-y-programas-nucleares",
   "nombre": "Armas y programas nucleares",
   "archivo": "capas/armas-y-programas-nucleares.svg",
-  "bytes": 489595,
+  "bytes": 506311,
   "pdf": "pdf/armas-y-programas-nucleares.pdf",
-  "pdf_bytes": 228103,
+  "pdf_bytes": 242763,
   "encendida": 0,
   "resumen": "Quién tiene armas nucleares, quién alberga las de otro país y quién enriquece uranio.",
   "que": "Cuatro categorías. (1) Los nueve Estados con armas nucleares y su inventario total de ojivas en enero de 2026 (12 187 en el mundo). (2) Estados que tienen en su territorio armas nucleares de otro país: Bélgica, Alemania, Italia, Países Bajos y Turquía, con unas 100 a 120 bombas B61 de Estados Unidos (y posiblemente el Reino Unido), y Bielorrusia, donde Rusia y Bielorrusia afirman haber desplegado armas rusas no estratégicas. (3) Irán: el OIEA considera motivo de «grave preocupación de proliferación» no tener información ni acceso para verificar su uranio enriquecido: 440,9 kg de uranio enriquecido hasta el 60 % (estimación al 13 de junio de 2025), sin verificación del OIEA desde los ataques de 2025 y 2026. (4) Estados sin armas nucleares que enriquecen uranio para uso civil con salvaguardias: Alemania (Gronau), Países Bajos (Almelo), Brasil (Resende), Japón (Rokkasho, en reinicio) y Argentina (Pilcaniyeu, sin operar).",
@@ -692,18 +692,18 @@
     }
    ],
    "archivo": "capas/en/armas-y-programas-nucleares.svg",
-   "bytes": 511753,
+   "bytes": 528838,
    "pdf": "pdf/en/armas-y-programas-nucleares.pdf",
-   "pdf_bytes": 198944
+   "pdf_bytes": 205041
   }
  },
  {
   "id": "bases-de-ee-uu-en-el-exterior",
   "nombre": "Bases de EE. UU. en el exterior",
   "archivo": "capas/bases-de-ee-uu-en-el-exterior.svg",
-  "bytes": 393214,
+  "bytes": 408622,
   "pdf": "pdf/bases-de-ee-uu-en-el-exterior.pdf",
-  "pdf_bytes": 227459,
+  "pdf_bytes": 242067,
   "encendida": 0,
   "resumen": "Dónde tiene EE. UU. bases militares fuera de su territorio (128, según el CRS, 2024).",
   "que": "Las 128 bases y sitios militares de Estados Unidos fuera de su territorio que lista el Servicio de Investigación del Congreso (CRS) en la tabla B-1 de su informe de julio de 2024: 68 con presencia militar permanente (uso continuo durante 15 años o más) y 60 bases o sitios que el Departamento de Defensa usa sin esa continuidad. Por región: Europa 50, Indo-Pacífico 44, Oriente Medio y Asia Central 19, África 9, América Latina y el Caribe 6.",
@@ -758,18 +758,18 @@
     }
    ],
    "archivo": "capas/en/bases-de-ee-uu-en-el-exterior.svg",
-   "bytes": 413771,
+   "bytes": 429403,
    "pdf": "pdf/en/bases-de-ee-uu-en-el-exterior.pdf",
-   "pdf_bytes": 198293
+   "pdf_bytes": 204348
   }
  },
  {
   "id": "bases-de-rusia-y-china-en-el-exterior",
   "nombre": "Bases de Rusia y China en el exterior",
   "archivo": "capas/bases-de-rusia-y-china-en-el-exterior.svg",
-  "bytes": 376638,
+  "bytes": 392721,
   "pdf": "pdf/bases-de-rusia-y-china-en-el-exterior.pdf",
-  "pdf_bytes": 217367,
+  "pdf_bytes": 232079,
   "encendida": 0,
   "resumen": "Bases y despliegues militares de Rusia y China fuera de su territorio (2021-2026).",
   "que": "Rusia (cuadrados rojos): seis bases con acuerdo del país anfitrión —Armenia (102.ª base en Gyumri y base aérea de Erebuni), Tayikistán (201.ª base en Dusambé), Kirguistán (base aérea de Kant) y Siria (base aérea de Hmeimim y base naval de Tartus)—; tres presencias sin consentimiento del país —Georgia (7.ª base en Gudauta, Abjasia, y 4.ª base en Tsjinvali, Osetia del Sur) y Moldavia (Transnistria)—, y despliegues en seis países de África, un punto por país: República Centroafricana, Libia y Malí, con miles de efectivos, y Burkina Faso, Níger y Guinea Ecuatorial, con contingentes menores. China (triángulos naranja): la base de apoyo del Ejército Popular de Liberación en Yibuti y el Centro Conjunto de Logística y Entrenamiento de la base naval de Ream (Camboya), inaugurado en abril de 2025; y, en blanco, los 21 países donde, según el Departamento de Defensa de EE. UU., China habría considerado instalar bases (un triángulo en la capital): Angola, Bangladés, Birmania, Cuba, Gabón, Guinea Ecuatorial, Indonesia, Kenia, Mozambique, Namibia, Nigeria, Pakistán, Papúa Nueva Guinea, Seychelles, Islas Salomón, Sri Lanka, Tayikistán, Tailandia, Tanzania, Emiratos Árabes Unidos y Vanuatu.",
@@ -848,18 +848,18 @@
     }
    ],
    "archivo": "capas/en/bases-de-rusia-y-china-en-el-exterior.svg",
-   "bytes": 410288,
+   "bytes": 426947,
    "pdf": "pdf/en/bases-de-rusia-y-china-en-el-exterior.pdf",
-   "pdf_bytes": 188385
+   "pdf_bytes": 194633
   }
  },
  {
   "id": "ciberpoder",
   "nombre": "Ciberpoder",
   "archivo": "capas/ciberpoder.svg",
-  "bytes": 315491,
+  "bytes": 330031,
   "pdf": "pdf/ciberpoder.pdf",
-  "pdf_bytes": 216933,
+  "pdf_bytes": 231675,
   "encendida": 0,
   "resumen": "Los diez Estados con mayor ciberpoder según el índice de Harvard (2022).",
   "que": "Los diez primeros puestos del National Cyber Power Index 2022, del Belfer Center (Universidad de Harvard): Estados Unidos, China, Rusia, Reino Unido, Australia, Países Bajos, Corea del Sur, Vietnam, Francia e Irán. El hexágono lleva el puesto. El índice evalúa 30 Estados y combina intención y capacidad en ocho objetivos: vigilar grupos internos, fortalecer la ciberdefensa, controlar la información, obtener inteligencia exterior, desarrollar la industria tecnológica, destruir o inutilizar capacidades del adversario, definir normas internacionales y obtener recursos económicos. Criterio de los números: puesto en la tabla 1 del índice de 2022.",
@@ -898,18 +898,18 @@
     }
    ],
    "archivo": "capas/en/ciberpoder.svg",
-   "bytes": 339752,
+   "bytes": 354593,
    "pdf": "pdf/en/ciberpoder.pdf",
-   "pdf_bytes": 187907
+   "pdf_bytes": 194151
   }
  },
  {
   "id": "amenazas-persistentes-avanzadas-apt",
   "nombre": "Amenazas persistentes avanzadas (APT)",
   "archivo": "capas/amenazas-persistentes-avanzadas-apt.svg",
-  "bytes": 446169,
+  "bytes": 463972,
   "pdf": "pdf/amenazas-persistentes-avanzadas-apt.pdf",
-  "pdf_bytes": 217565,
+  "pdf_bytes": 232228,
   "encendida": 0,
   "resumen": "Los grupos APT numerados y el país al que los atribuye MITRE ATT&CK (2026).",
   "que": "Los 34 grupos del catálogo MITRE ATT&CK que llevan número APT en su nombre o en un alias, según el país al que MITRE los atribuye. China (15): APT1, APT2 (Putter Panda), APT3, APT5, APT10 (menuPass), APT12, APT15 (Ke3chang), APT16, APT17, APT19, APT27 (Threat Group-3390), APT30, APT31 (ZIRCONIUM), APT40 (Leviathan) y APT41. Irán (5): APT33, APT34 (OilRig), APT35 (Magic Hound o Charming Kitten), APT39 y APT42. Rusia (3): APT28 (Fancy Bear), APT29 (Cozy Bear) y APT44 (Sandworm). Corea del Norte (3): APT37, APT38 y APT43 (Kimsuky). Vietnam: APT32. Pakistán: APT36 (Transparent Tribe). India: T-APT-04 (Sidewinder). Suramérica, sin país preciso: APT-C-36 (Blind Eagle), que ataca a entidades de Colombia. Sin país: APT18, APT-C-23, APT-C-43 (Machete) y T-APT-17 (BITTER). El punto va en la capital: señala el país, no el lugar desde donde operan. Los números son parte del nombre de cada grupo: no son un puesto ni miden su peligrosidad.",
@@ -948,18 +948,18 @@
     }
    ],
    "archivo": "capas/en/amenazas-persistentes-avanzadas-apt.svg",
-   "bytes": 470843,
+   "bytes": 489134,
    "pdf": "pdf/en/amenazas-persistentes-avanzadas-apt.pdf",
-   "pdf_bytes": 188531
+   "pdf_bytes": 194740
   }
  },
  {
   "id": "narcotrafico",
   "nombre": "Narcotráfico",
   "archivo": "capas/narcotrafico.svg",
-  "bytes": 356418,
+  "bytes": 370058,
   "pdf": "pdf/narcotrafico.pdf",
-  "pdf_bytes": 222879,
+  "pdf_bytes": 237423,
   "encendida": 0,
   "resumen": "Dónde se cultivan y producen las drogas y por dónde se trafican.",
   "que": "Zonas de cultivo de coca y adormidera y de producción de drogas sintéticas, y rutas principales de cocaína, opiáceos y drogas sintéticas. Grosor de las flechas según la escala de volumen de los mapas de flujos de UNODC. Trazados esquemáticos: la fuente respalda origen, destino y sentido, no el recorrido.",
@@ -1038,18 +1038,18 @@
     }
    ],
    "archivo": "capas/en/narcotrafico.svg",
-   "bytes": 378798,
+   "bytes": 392659,
    "pdf": "pdf/en/narcotrafico.pdf",
-   "pdf_bytes": 193739
+   "pdf_bytes": 199880
   }
  },
  {
   "id": "pesca-ilegal",
   "nombre": "Pesca ilegal",
   "archivo": "capas/pesca-ilegal.svg",
-  "bytes": 384286,
+  "bytes": 400121,
   "pdf": "pdf/pesca-ilegal.pdf",
-  "pdf_bytes": 218295,
+  "pdf_bytes": 232952,
   "encendida": 0,
   "resumen": "Zonas críticas de pesca ilegal (datos de 2017 a 2021) y países con mayor riesgo (2025).",
   "que": "Diez zonas críticas de pesca ilegal, no declarada y no reglamentada (INDNR) o de pesca industrial sin rastreo público (que no equivale siempre a pesca ilegal), y los países con mayor riesgo según el índice de pesca INDNR 2025. Criterio de los números: 1 a 3, por porcentaje de las horas mundiales de pesca sin AIS, de mayor a menor; 4 a 10, de norte a sur, porque sus datos no son comparables entre sí.",
@@ -1112,18 +1112,18 @@
     }
    ],
    "archivo": "capas/en/pesca-ilegal.svg",
-   "bytes": 403981,
+   "bytes": 419838,
    "pdf": "pdf/en/pesca-ilegal.pdf",
-   "pdf_bytes": 189230
+   "pdf_bytes": 195431
   }
  },
  {
   "id": "crimen-organizado-y-pirateria",
   "nombre": "Crimen organizado y piratería",
   "archivo": "capas/crimen-organizado-y-pirateria.svg",
-  "bytes": 362188,
+  "bytes": 378982,
   "pdf": "pdf/crimen-organizado-y-pirateria.pdf",
-  "pdf_bytes": 222069,
+  "pdf_bytes": 236997,
   "encendida": 0,
   "resumen": "Países con más crimen organizado y zonas de piratería contra buques.",
   "que": "Mapa de calor de los 20 países con mayor criminalidad según el Índice Global de Crimen Organizado 2025 (escala de 1 a 10), e incidentes de piratería y robo a mano armada contra buques en 2025 en las zonas más activas. Criterio de los números: puesto por puntaje de criminalidad en el índice de 2025; los empates van en orden alfabético. Las cifras en círculo negro no son un puesto: son incidentes de piratería de 2025 (en Somalia, buques secuestrados de enero a septiembre de 2026).",
@@ -1170,18 +1170,18 @@
     }
    ],
    "archivo": "capas/en/crimen-organizado-y-pirateria.svg",
-   "bytes": 383075,
+   "bytes": 400032,
    "pdf": "pdf/en/crimen-organizado-y-pirateria.pdf",
-   "pdf_bytes": 193021
+   "pdf_bytes": 199521
   }
  },
  {
   "id": "migracion-por-mar",
   "nombre": "Migración por mar",
   "archivo": "capas/migracion-por-mar.svg",
-  "bytes": 304691,
+  "bytes": 316615,
   "pdf": "pdf/migracion-por-mar.pdf",
-  "pdf_bytes": 217934,
+  "pdf_bytes": 232584,
   "encendida": 0,
   "resumen": "Rutas de migración irregular por mar y sus muertos y desaparecidos (2025).",
   "que": "Rutas marítimas de migración irregular con su número de muertos y desaparecidos en 2025.",
@@ -1212,18 +1212,18 @@
     }
    ],
    "archivo": "capas/en/migracion-por-mar.svg",
-   "bytes": 324089,
+   "bytes": 336111,
    "pdf": "pdf/en/migracion-por-mar.pdf",
-   "pdf_bytes": 188872
+   "pdf_bytes": 195070
   }
  },
  {
   "id": "conflictos-armados",
   "nombre": "Conflictos armados",
   "archivo": "capas/conflictos-armados.svg",
-  "bytes": 478376,
+  "bytes": 494251,
   "pdf": "pdf/conflictos-armados.pdf",
-  "pdf_bytes": 218236,
+  "pdf_bytes": 232843,
   "encendida": 1,
   "resumen": "Las 13 guerras de 2025 y otros conflictos activos en 2025 y 2026.",
   "que": "Dos grupos. (1) Las 13 guerras de 2025 según el Uppsala Conflict Data Program (UCDP): conflictos con 1000 o más muertes en combate en el año, mejor estimación. (2) Otros nueve conflictos con violencia armada en 2025 y 2026 que no llegan a ese umbral o que el UCDP clasifica como violencia entre grupos no estatales (México y Ecuador). «Desde» es el primer año del período activo en la tabla del UCDP, no el origen histórico del conflicto. Criterio de los números: orden por muertes en combate en 2025, de mayor a menor dentro de cada grupo (1 a 13, guerras; 14 a 20, conflictos con menos de 1000 muertes en los que participa un Estado; 21 y 22, violencia entre grupos no estatales). No indica importancia geoestratégica. Yemen y Níger reúnen dos conflictos cada uno y van por su suma.",
@@ -1286,18 +1286,18 @@
     }
    ],
    "archivo": "capas/en/conflictos-armados.svg",
-   "bytes": 502936,
+   "bytes": 519171,
    "pdf": "pdf/en/conflictos-armados.pdf",
-   "pdf_bytes": 189229
+   "pdf_bytes": 195434
   }
  },
  {
   "id": "zonas-de-tension-maritima",
   "nombre": "Zonas de tensión marítima",
   "archivo": "capas/zonas-de-tension-maritima.svg",
-  "bytes": 181980,
+  "bytes": 191104,
   "pdf": "pdf/zonas-de-tension-maritima.pdf",
-  "pdf_bytes": 215987,
+  "pdf_bytes": 230679,
   "encendida": 1,
   "resumen": "Mares con ataques, amenazas o acoso a la navegación en 2026.",
   "que": "Áreas con ataques, amenazas o acoso a la navegación en 2026, documentados en las fuentes citadas. El círculo señala el área; no es un límite.",
@@ -1381,9 +1381,9 @@
   "id": "nombres-de-choke-points",
   "nombre": "Nombres de choke points",
   "archivo": "capas/nombres-de-choke-points.svg",
-  "bytes": 352917,
+  "bytes": 362731,
   "pdf": "pdf/nombres-de-choke-points.pdf",
-  "pdf_bytes": 255973,
+  "pdf_bytes": 270310,
   "encendida": 1,
   "resumen": "Nombres de los estrechos y canales de paso obligado.",
   "que": "Nombre de los 14 choke points secundarios del mapa base y de los tres agregados (Drake, Bering, Mozambique).",
@@ -1402,18 +1402,18 @@
     }
    ],
    "archivo": "capas/en/nombres-de-choke-points.svg",
-   "bytes": 357020,
+   "bytes": 367035,
    "pdf": "pdf/en/nombres-de-choke-points.pdf",
-   "pdf_bytes": 221852
+   "pdf_bytes": 228135
   }
  },
  {
   "id": "rutas-articas",
   "nombre": "Rutas árticas",
   "archivo": "capas/rutas-articas.svg",
-  "bytes": 189612,
+  "bytes": 199050,
   "pdf": "pdf/rutas-articas.pdf",
-  "pdf_bytes": 215706,
+  "pdf_bytes": 230579,
   "encendida": 1,
   "resumen": "Rutas del Ártico, navegables solo en verano.",
   "que": "Trazado esquemático de la Ruta Marítima del Norte y del Paso del Noroeste, de uso estacional.",
@@ -1440,18 +1440,18 @@
     }
    ],
    "archivo": "capas/en/rutas-articas.svg",
-   "bytes": 216759,
+   "bytes": 226543,
    "pdf": "pdf/en/rutas-articas.pdf",
-   "pdf_bytes": 186677
+   "pdf_bytes": 193006
   }
  },
  {
   "id": "rutas-maritimas-y-choke-points",
   "nombre": "Rutas marítimas y choke points",
   "archivo": "capas/rutas-maritimas-y-choke-points.svg",
-  "bytes": 200032,
+  "bytes": 213964,
   "pdf": "pdf/rutas-maritimas-y-choke-points.pdf",
-  "pdf_bytes": 219234,
+  "pdf_bytes": 234759,
   "encendida": 1,
   "resumen": "Principales rutas del comercio marítimo y sus pasos obligados.",
   "que": "Líneas estratégicas de comunicación marítima, rutas secundarias y choke points primarios y secundarios.",
@@ -1493,9 +1493,9 @@
   "id": "cables-submarinos",
   "nombre": "Cables submarinos",
   "archivo": "capas/cables-submarinos.svg",
-  "bytes": 804090,
+  "bytes": 850407,
   "pdf": "pdf/cables-submarinos.pdf",
-  "pdf_bytes": 235064,
+  "pdf_bytes": 251464,
   "encendida": 1,
   "resumen": "Cables de comunicaciones bajo el mar y sus estaciones en tierra.",
   "que": "Cables submarinos de comunicaciones y estaciones de amarre, en trazado esquemático.",
@@ -1529,9 +1529,9 @@
   "id": "buques",
   "nombre": "Buques",
   "archivo": "capas/buques.svg",
-  "bytes": 336689,
+  "bytes": 345771,
   "pdf": "pdf/buques.pdf",
-  "pdf_bytes": 250386,
+  "pdf_bytes": 265119,
   "encendida": 1,
   "resumen": "Siluetas de buques, solo ilustrativas.",
   "que": "Siluetas ilustrativas de buques.",
@@ -1555,9 +1555,9 @@
   "id": "nombres-de-paises-y-capitales",
   "nombre": "Nombres de países y capitales",
   "archivo": "capas/nombres-de-paises-y-capitales.svg",
-  "bytes": 1489192,
+  "bytes": 1503285,
   "pdf": "pdf/nombres-de-paises-y-capitales.pdf",
-  "pdf_bytes": 511579,
+  "pdf_bytes": 527217,
   "encendida": 1,
   "resumen": "Nombres de países, ciudades y capitales.",
   "que": "Nombres de países, ciudades y capitales. La estrella marca capitales de Estado (selección); el punto, capitales de región o territorio.",
@@ -1576,18 +1576,18 @@
     }
    ],
    "archivo": "capas/en/nombres-de-paises-y-capitales.svg",
-   "bytes": 1803661,
+   "bytes": 1829756,
    "pdf": "pdf/en/nombres-de-paises-y-capitales.pdf",
-   "pdf_bytes": 724736
+   "pdf_bytes": 735782
   }
  },
  {
   "id": "oceanos-y-mares",
   "nombre": "Océanos y mares",
   "archivo": "capas/oceanos-y-mares.svg",
-  "bytes": 585318,
+  "bytes": 594608,
   "pdf": "pdf/oceanos-y-mares.pdf",
-  "pdf_bytes": 328859,
+  "pdf_bytes": 343423,
   "encendida": 1,
   "resumen": "Nombres de océanos y mares.",
   "que": "Nombres de océanos y mares, incluidos los 19 agregados en 2026 y los mares antárticos.",
@@ -1606,18 +1606,18 @@
     }
    ],
    "archivo": "capas/en/oceanos-y-mares.svg",
-   "bytes": 1018451,
+   "bytes": 1028921,
    "pdf": "pdf/en/oceanos-y-mares.pdf",
-   "pdf_bytes": 481980
+   "pdf_bytes": 488376
   }
  },
  {
   "id": "tratado-antartico-60-s",
   "nombre": "Tratado Antártico (60° S)",
   "archivo": "capas/tratado-antartico-60-s.svg",
-  "bytes": 194166,
+  "bytes": 203424,
   "pdf": "pdf/tratado-antartico-60-s.pdf",
-  "pdf_bytes": 215278,
+  "pdf_bytes": 230026,
   "encendida": 1,
   "resumen": "Paralelo 60° S, límite del Tratado Antártico.",
   "que": "Paralelo 60° S, límite del área de aplicación del Tratado Antártico (artículo VI).",
@@ -1648,18 +1648,18 @@
     }
    ],
    "archivo": "capas/en/tratado-antartico-60-s.svg",
-   "bytes": 220393,
+   "bytes": 229981,
    "pdf": "pdf/en/tratado-antartico-60-s.pdf",
-   "pdf_bytes": 186246
+   "pdf_bytes": 192432
   }
  },
  {
   "id": "antartida",
   "nombre": "Antártida",
   "archivo": "capas/antartida.svg",
-  "bytes": 730530,
+  "bytes": 1073459,
   "pdf": "pdf/antartida.pdf",
-  "pdf_bytes": 363722,
+  "pdf_bytes": 566755,
   "encendida": 1,
   "resumen": "Costa, islas y barreras de hielo de la Antártida.",
   "que": "Costa, islas y barreras de hielo de la Antártida.",
@@ -1680,18 +1680,18 @@
     }
    ],
    "archivo": "capas/en/antartida.svg",
-   "bytes": 757868,
+   "bytes": 1101106,
    "pdf": "pdf/en/antartida.pdf",
-   "pdf_bytes": 334452
+   "pdf_bytes": 529315
   }
  },
  {
   "id": "paises",
   "nombre": "Países",
   "archivo": "capas/paises.svg",
-  "bytes": 9761367,
+  "bytes": 9998505,
   "pdf": "pdf/paises.pdf",
-  "pdf_bytes": 29404342,
+  "pdf_bytes": 29521148,
   "encendida": 1,
   "resumen": "Países, fronteras y relieve de tierra firme.",
   "que": "Países y fronteras, con el relieve de tierra firme. Nombres, límites y ubicaciones son de referencia y no constituyen posición oficial sobre soberanía ni delimitación.",
@@ -1723,9 +1723,9 @@
   "id": "relieve-y-oceano",
   "nombre": "Relieve y océano",
   "archivo": "capas/relieve-y-oceano.svg",
-  "bytes": 697438,
+  "bytes": 1081418,
   "pdf": "pdf/relieve-y-oceano.pdf",
-  "pdf_bytes": 443108,
+  "pdf_bytes": 458846,
   "encendida": 1,
   "resumen": "Fondo oceánico y relieve de base.",
   "que": "Relieve continental y fondo oceánico.",

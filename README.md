@@ -1,4 +1,6 @@
-# Mapa geoestratégico ANEES
+# Mapa geoestratégico ANEES · ANEES Geostrategic Map
+
+[English below](#english)
 
 > **Sitio en construcción.** Versión preliminar: los contenidos y las capas se siguen revisando y pueden cambiar.
 
@@ -6,6 +8,9 @@ Visor interactivo del mapa mural de la Academia Naval de Estudios Estratégicos 
 rutas marítimas, choke points, cables submarinos, conflictos armados y zonas de tensión, y catorce capas temáticas
 (minerales críticos, con los estratégicos de Colombia, petróleo y gas, puertos de contenedores, PIB y riqueza, gasto militar, armas y programas nucleares, bases militares de EE. UU. en el exterior, bases de Rusia y China en el exterior, ciberpoder, amenazas persistentes avanzadas (APT), narcotráfico, pesca ilegal,
 crimen organizado y piratería, migración por mar), cada una con sus fuentes en la pestaña «Fuentes».
+
+El botón **ES | EN**, arriba a la izquierda del mapa, cambia todo a inglés o a español: rótulos, cuadros, fuentes, textos y PDF. Enlace directo en
+inglés: https://diegocabuya.github.io/mapa-geoestrategico-anees/?lang=en
 
 El botón «Descargar esta vista» arma en el navegador un PDF a tamaño real (165 × 100 cm) con las capas encendidas:
 vectorial, con el relieve a 300 ppp (150 ppp si se imprime al doble), apto para litografía; pesa de 30 a 45 MB. Si se
@@ -34,3 +39,36 @@ Uso académico bajo licencia
 [Creative Commons Atribución-NoComercial 4.0 Internacional (CC BY-NC 4.0)](https://creativecommons.org/licenses/by-nc/4.0/deed.es):
 puede copiarse y adaptarse citando la fuente, sin fines comerciales. Antártida y detalle del relieve:
 [Natural Earth](https://www.naturalearthdata.com/) (dominio público). Ubicación de las bases de EE. UU., Rusia y China: © colaboradores de [OpenStreetMap](https://www.openstreetmap.org/copyright) (ODbL).
+
+---
+
+## English
+
+> **Site under construction.** Preliminary version: contents and layers are still under review and may change.
+
+Interactive viewer of the wall map by the Naval Academy of Strategic Studies (Academia Naval de Estudios Estratégicos, ANEES), Colombian Navy:
+shipping routes, chokepoints, submarine cables, armed conflicts, and tension zones, plus fourteen thematic layers (critical minerals, including
+Colombia’s strategic minerals; oil and gas; container ports; GDP and wealth; military spending; nuclear weapons and programs; U.S. overseas bases;
+Russian and Chinese overseas bases; cyber power; advanced persistent threats (APT); drug trafficking; illegal fishing; organized crime and piracy;
+migration by sea), each with its sources in the “Sources” tab.
+
+The **ES | EN** button at the top left of the map switches everything between Spanish and English: labels, panels, sources, texts, and the PDF.
+Direct link in English: https://diegocabuya.github.io/mapa-geoestrategico-anees/?lang=en
+
+“Download this view” builds a full-size PDF (165 × 100 cm) in the browser with the layers that are on: vector, with relief at 300 ppi; 30 to 45 MB.
+On request, it adds a 5 mm bleed and crop marks for print shops.
+
+### Notice and disclaimer
+
+Academic and teaching material that supports instruction and strategic analysis. It is neither an official document nor a nautical chart: it is not
+fit for navigation, does not express the official position of the Colombian Navy or the Government of Colombia, and has not been peer reviewed.
+
+Names, boundaries, routes, and locations are for reference and imply no position on sovereignty or delimitation. Thematic data come from third-party
+sources, cited in the viewer and consulted in December 2026. Symbol locations are approximate; routes and cables are drawn schematically.
+
+Territories whose status is in dispute: the map takes no side; it notes the United Nations designation and Colombia’s position. The full note is in
+the viewer. ANEES is not responsible for any use third parties make of this material or for decisions based on it.
+
+Academic use under a [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/deed.en) license: it may be copied and adapted with attribution for
+non-commercial purposes. Antarctica and relief detail: [Natural Earth](https://www.naturalearthdata.com/) (public domain). Locations of U.S., Russian,
+and Chinese bases: © [OpenStreetMap](https://www.openstreetmap.org/copyright) contributors (ODbL).

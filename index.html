@@ -4,11 +4,20 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Mapa geoestratégico ANEES</title>
-<meta name="description" content="Visor interactivo del mapa mural geoestratégico de la ANEES: rutas marítimas, choke points, cables submarinos, conflictos armados y zonas de tensión, y capas temáticas que se encienden una a una (minerales críticos y minerales estratégicos de Colombia, petróleo y gas, puertos de contenedores, PIB y riqueza, gasto militar, armas y programas nucleares, enriquecimiento de uranio, bases militares de Estados Unidos, Rusia y China en el exterior, ciberpoder, grupos de amenazas persistentes avanzadas (APT), narcotráfico, pesca ilegal, crimen organizado y piratería, migración por mar), cada una con sus fuentes oficiales citadas en una pestaña de fuentes por capa.">
+<meta name="description" content="Visor interactivo del mapa mural geoestratégico de la ANEES: rutas marítimas, choke points, cables submarinos, conflictos armados y zonas de tensión, y capas temáticas que se encienden una a una (minerales críticos y minerales estratégicos de Colombia, petróleo y gas, puertos de contenedores, PIB y riqueza, gasto militar, armas y programas nucleares, enriquecimiento de uranio, bases militares de Estados Unidos, Rusia y China en el exterior, ciberpoder, grupos de amenazas persistentes avanzadas (APT), narcotráfico, pesca ilegal, crimen organizado y piratería, migración por mar), cada una con sus fuentes oficiales citadas en una pestaña de fuentes por capa. En español e inglés. Interactive geostrategic map by layers, in Spanish and English.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+<script>
+{ let l = null; try { l = new URLSearchParams(location.search).get("lang") || localStorage.getItem("mapa-lang"); } catch (e) {}
+  document.documentElement.lang = l === "en" ? "en" : "es"; }
+</script>
 <style>
+:root[lang=es] [lang=en],:root[lang=en] [lang=es]{display:none!important}
+.idioma{position:absolute;left:12px;top:12px;z-index:120;display:flex;border-radius:8px;overflow:hidden;box-shadow:0 1px 4px #0004}
+.idioma button{width:44px;height:44px;border:0;background:#fffffff0;color:#1d2b36;font-size:15px;font-weight:700}
+.idioma button[aria-pressed=true]{background:#1f3a48;color:#fff}
+.idioma button:focus-visible{outline-offset:-4px}
 :root{color-scheme:light dark;--bg:light-dark(#ffffff,#0d171e);--ink:light-dark(#1d2b36,#e4ecf1);--soft:light-dark(#4d6170,#a9bac6);--panel:light-dark(#eef3f5,#14222b);--line:light-dark(#d3dee4,#26394560);--mar:#6e99a9;--hondo:#1f3a48;--acento:#c8553d;--conf:#8e1b3a}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
@@ -87,72 +96,88 @@ section{margin-bottom:44px}
 </style>
 </head>
 <body>
-<div class="obra" role="note"><strong>Sitio en construcción</strong> Versión preliminar: los contenidos y las capas se siguen revisando y pueden cambiar.</div>
-<h1 class="oculto">Mapa geoestratégico ANEES</h1>
+<div class="obra" role="note"><span lang="es"><strong>Sitio en construcción</strong> Versión preliminar: los contenidos y las capas se siguen revisando y pueden cambiar.</span><span lang="en"><strong>Site under construction</strong> Preliminary version: contents and layers are still under review and may change.</span></div>
+<h1 class="oculto"><span lang="es">Mapa geoestratégico ANEES</span><span lang="en">ANEES Geostrategic Map</span></h1>
 <div class="app">
 <div id="vp" tabindex="0" aria-label="Mapa. Arrastre para moverlo; teclas más y menos para ampliar, flechas para desplazar, cero para ajustar.">
 <div id="st"><div id="pin" hidden></div></div>
+<div class="idioma" role="group" aria-label="Idioma / Language">
+<button data-l="es" aria-label="Español">ES</button><button data-l="en" aria-label="English">EN</button>
+</div>
 <div class="zoom">
 <button id="mas" aria-label="Ampliar">+</button>
 <button id="menos" aria-label="Reducir">−</button>
-<button id="ajustar" class="txt" aria-label="Ver el mapa completo">Todo</button>
+<button id="ajustar" class="txt" aria-label="Ver el mapa completo"><span lang="es">Todo</span><span lang="en">All</span></button>
 </div>
-<div id="carga" role="status">Cargando capas…</div>
+<div id="carga" role="status"><span lang="es">Cargando capas…</span><span lang="en">Loading layers…</span></div>
 </div>
 <aside>
 <div class="pestanas" role="tablist">
-<button role="tab" id="t-capas" aria-selected="true" aria-controls="p-capas">Capas</button>
-<button role="tab" id="t-fuentes" aria-selected="false" aria-controls="p-fuentes">Fuentes</button>
+<button role="tab" id="t-capas" aria-selected="true" aria-controls="p-capas"><span lang="es">Capas</span><span lang="en">Layers</span></button>
+<button role="tab" id="t-fuentes" aria-selected="false" aria-controls="p-fuentes"><span lang="es">Fuentes</span><span lang="en">Sources</span></button>
 </div>
 <div id="p-capas" role="tabpanel" aria-labelledby="t-capas">
-<p>El mapa abre como se imprime (mapa general). Las capas temáticas se encienden aparte.</p>
-<div class="botones"><button id="general">Mapa general</button><button id="limpiar">Solo el relieve</button></div>
+<p lang="es">El mapa abre como se imprime (mapa general). Las capas temáticas se encienden aparte.</p>
+<p lang="en">The map opens as it prints (general map). Thematic layers are turned on separately.</p>
+<div class="botones"><button id="general"><span lang="es">Mapa general</span><span lang="en">General map</span></button><button id="limpiar"><span lang="es">Solo el relieve</span><span lang="en">Relief only</span></button></div>
 <div class="descarga">
-<h3>Descargar en PDF</h3>
-<p>PDF a tamaño real (165 × 100 cm) con las capas encendidas: vectorial, con el relieve a 300 ppp. Pesa de 30 a 45 MB. Incluye siempre el aviso y descargo de responsabilidad.</p>
-<label class="op"><input type="checkbox" id="imprenta"> Para imprenta: sangrado de 5 mm y marcas de corte</label>
-<button id="descargar">Descargar esta vista</button>
+<h3><span lang="es">Descargar en PDF</span><span lang="en">Download as PDF</span></h3>
+<p lang="es">PDF a tamaño real (165 × 100 cm) con las capas encendidas: vectorial, con el relieve a 300 ppp. Pesa de 30 a 45 MB. Incluye siempre el aviso y descargo de responsabilidad.</p>
+<p lang="en">Full-size PDF (165 × 100 cm) with the layers that are on: vector, with relief at 300 ppi. It weighs 30 to 45 MB. It always includes the notice and disclaimer.</p>
+<label class="op"><input type="checkbox" id="imprenta"> <span><span lang="es">Para imprenta: sangrado de 5 mm y marcas de corte</span><span lang="en">For print shops: 5 mm bleed and crop marks</span></span></label>
+<button id="descargar"><span lang="es">Descargar esta vista</span><span lang="en">Download this view</span></button>
 <p id="estado-pdf" role="status"></p>
 </div>
-<h3>Capas temáticas</h3>
+<h3><span lang="es">Capas temáticas</span><span lang="en">Thematic layers</span></h3>
 <div id="lista"></div>
-<h3>Mapa base</h3>
+<h3><span lang="es">Mapa base</span><span lang="en">Base map</span></h3>
 <div id="listab"></div>
 </div>
 <div id="p-fuentes" role="tabpanel" aria-labelledby="t-fuentes" hidden>
-<p>Fuentes de cada capa. En los datos temáticos, la ubicación del símbolo es aproximada; las cifras son las de la fuente.</p>
+<p lang="es">Fuentes de cada capa. En los datos temáticos, la ubicación del símbolo es aproximada; las cifras son las de la fuente.</p>
+<p lang="en">Sources for each layer. In thematic data, symbol locations are approximate; figures are those of the source.</p>
 <div id="fuentes"></div>
 </div>
 </aside>
 </div>
 <main>
 <section>
-<h2>Conflictos armados (2025-2026)</h2>
-<p class="intro"><strong>El número es el orden por muertes en combate en 2025, de mayor a menor en cada grupo. No indica importancia geoestratégica.</strong> Yemen y Níger reúnen dos conflictos cada uno y van por su suma.</p>
-<p class="intro">Las 13 guerras de 2025 según el Uppsala Conflict Data Program (1000 o más muertes en combate en el año, mejor estimación; <a href="https://doi.org/10.1093/jopres/xjag046">Davies, Pettersson y Öberg, 2026</a>, apéndice A) y otros conflictos activos. «Desde» es el primer año del período activo en esa tabla. En 2026 se sumaron la guerra en Irán, desde el 28 de febrero (más de 7000 muertos, <a href="https://acleddata.com/series/acled-conflict-index">ACLED</a>), y la del Líbano, desde marzo. Toque el rombo para ubicarlo en el mapa.</p>
+<h2><span lang="es">Conflictos armados (2025-2026)</span><span lang="en">Armed conflicts (2025-2026)</span></h2>
+<p lang="es" class="intro"><strong>El número es el orden por muertes en combate en 2025, de mayor a menor en cada grupo. No indica importancia geoestratégica.</strong> Yemen y Níger reúnen dos conflictos cada uno y van por su suma.</p>
+<p lang="en" class="intro"><strong>The number is the rank by battle deaths in 2025, from highest to lowest in each group. It does not indicate geostrategic importance.</strong> Yemen and Niger each combine two conflicts and are ranked by their sum.</p>
+<p lang="es" class="intro">Las 13 guerras de 2025 según el Uppsala Conflict Data Program (1000 o más muertes en combate en el año, mejor estimación; <a href="https://doi.org/10.1093/jopres/xjag046">Davies, Pettersson y Öberg, 2026</a>, apéndice A) y otros conflictos activos. «Desde» es el primer año del período activo en esa tabla. En 2026 se sumaron la guerra en Irán, desde el 28 de febrero (más de 7000 muertos, <a href="https://acleddata.com/series/acled-conflict-index">ACLED</a>), y la del Líbano, desde marzo. Toque el rombo para ubicarlo en el mapa.</p>
+<p lang="en" class="intro">The 13 wars of 2025 according to the Uppsala Conflict Data Program (1,000 or more battle deaths in the year, best estimate; <a href="https://doi.org/10.1093/jopres/xjag046">Davies, Pettersson, &amp; Öberg, 2026</a>, appendix A) and other active conflicts. “Since” is the first year of the active period in that table. In 2026 the war in Iran, since February 28 (more than 7,000 killed, <a href="https://acleddata.com/series/acled-conflict-index">ACLED</a>), and the one in Lebanon, since March, were added. Tap a diamond to find it on the map.</p>
 <div class="cols">
-<div><h3>1 a 13. Guerras: 1000 o más muertes en combate</h3><div id="mayores"></div></div>
-<div><h3>14 a 20. Conflictos con menos de 1000 muertes</h3><div id="otras"></div><h3>21 y 22. Violencia entre grupos no estatales</h3><div id="noest"></div></div>
+<div><h3><span lang="es">1 a 13. Guerras: 1000 o más muertes en combate</span><span lang="en">1 to 13. Wars: 1,000 or more battle deaths</span></h3><div id="mayores"></div></div>
+<div><h3><span lang="es">14 a 20. Conflictos con menos de 1000 muertes</span><span lang="en">14 to 20. Conflicts with fewer than 1,000 deaths</span></h3><div id="otras"></div><h3><span lang="es">21 y 22. Violencia entre grupos no estatales</span><span lang="en">21 and 22. Violence between non-state groups</span></h3><div id="noest"></div></div>
 </div>
 </section>
 <section>
-<h2>Zonas de tensión marítima</h2>
-<p class="intro">Áreas con ataques, amenazas o acoso a la navegación en 2026. No son zonas de exclusión declaradas: marcan dónde el tráfico mercante corre un riesgo mayor.</p>
+<h2><span lang="es">Zonas de tensión marítima</span><span lang="en">Maritime tension zones</span></h2>
+<p lang="es" class="intro">Áreas con ataques, amenazas o acoso a la navegación en 2026. No son zonas de exclusión declaradas: marcan dónde el tráfico mercante corre un riesgo mayor.</p>
+<p lang="en" class="intro">Areas with attacks on, threats to, or harassment of shipping in 2026. They are not declared exclusion zones: they mark where merchant traffic runs a higher risk.</p>
 <div class="cols" id="zonas"></div>
 </section>
 <section>
-<h2>Fuentes por capa</h2>
-<p class="intro">Cada capa del mapa con lo que muestra y de dónde sale. Las capas temáticas usan las ediciones más recientes de cada fuente disponibles en diciembre de 2026.</p>
-<div class="tabla"><table><thead><tr><th>Capa</th><th>Qué muestra</th><th>Fuentes</th></tr></thead><tbody id="tabla"></tbody></table></div>
+<h2><span lang="es">Fuentes por capa</span><span lang="en">Sources by layer</span></h2>
+<p lang="es" class="intro">Cada capa del mapa con lo que muestra y de dónde sale. Las capas temáticas usan las ediciones más recientes de cada fuente disponibles en diciembre de 2026.</p>
+<p lang="en" class="intro">Each map layer, with what it shows and where it comes from. Thematic layers use the most recent edition of each source available in December 2026.</p>
+<div class="tabla"><table><thead><tr><th><span lang="es">Capa</span><span lang="en">Layer</span></th><th><span lang="es">Qué muestra</span><span lang="en">What it shows</span></th><th><span lang="es">Fuentes</span><span lang="en">Sources</span></th></tr></thead><tbody id="tabla"></tbody></table></div>
 </section>
 <section class="credito" id="aviso">
-<h2>Aviso y descargo de responsabilidad</h2>
-<p>Elaborado por la Academia Naval de Estudios Estratégicos (ANEES), Armada Nacional de Colombia, 2026.</p>
-<p>Material académico y didáctico, de apoyo a la docencia y al análisis estratégico. No es un documento oficial ni una carta náutica: no sirve para la navegación, no expresa la posición oficial de la Armada Nacional ni del Gobierno de Colombia y no ha sido sometido a revisión por pares.</p>
-<p>Nombres, límites, rutas y ubicaciones son de referencia y no constituyen posición sobre soberanía ni delimitación. Los datos temáticos son de fuentes de terceros, citadas en el cuadro de cada capa y en la tabla de fuentes, y consultadas en diciembre de 2026; el año del dato va en el título del cuadro. La ubicación de los símbolos es aproximada; las rutas y los cables son trazados esquemáticos.</p>
-<p>Territorios con estatus en discusión: el mapa no toma partido; se anotan la denominación de las Naciones Unidas y la posición de Colombia. Palestina: Estado observador de la ONU (2012), reconocido por Colombia en 2018. Sáhara Occidental: territorio no autónomo para la ONU; Colombia reconoce allí la soberanía de Marruecos desde agosto de 2026. Kosovo: resolución 1244 (1999) del Consejo de Seguridad; Colombia tiene relaciones diplomáticas con Kosovo desde 2019. Taiwán: para la ONU, provincia de China. Islas Malvinas (Falkland Islands): soberanía en disputa entre la Argentina y el Reino Unido.</p>
-<p>La ANEES no se hace responsable del uso que terceros den a este material ni de las decisiones que se tomen con base en él. Quien lo use lo hace bajo su propia responsabilidad.</p>
-<p>Uso académico bajo licencia <a href="https://creativecommons.org/licenses/by-nc/4.0/deed.es">Creative Commons Atribución-NoComercial 4.0 Internacional (CC BY-NC 4.0)</a>: puede copiarse y adaptarse citando la fuente, sin fines comerciales. Antártida y detalle del relieve: Natural Earth (dominio público). Ubicación de las bases de EE. UU., Rusia y China: © colaboradores de <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> (ODbL).</p>
+<h2><span lang="es">Aviso y descargo de responsabilidad</span><span lang="en">Notice and disclaimer</span></h2>
+<p lang="es">Elaborado por la Academia Naval de Estudios Estratégicos (ANEES), Armada Nacional de Colombia, 2026.</p>
+<p lang="en">Produced by the Naval Academy of Strategic Studies (Academia Naval de Estudios Estratégicos, ANEES), Colombian Navy, 2026.</p>
+<p lang="es">Material académico y didáctico, de apoyo a la docencia y al análisis estratégico. No es un documento oficial ni una carta náutica: no sirve para la navegación, no expresa la posición oficial de la Armada Nacional ni del Gobierno de Colombia y no ha sido sometido a revisión por pares.</p>
+<p lang="en">Academic and teaching material that supports instruction and strategic analysis. It is neither an official document nor a nautical chart: it is not fit for navigation, does not express the official position of the Colombian Navy or the Government of Colombia, and has not been peer reviewed.</p>
+<p lang="es">Nombres, límites, rutas y ubicaciones son de referencia y no constituyen posición sobre soberanía ni delimitación. Los datos temáticos son de fuentes de terceros, citadas en el cuadro de cada capa y en la tabla de fuentes, y consultadas en diciembre de 2026; el año del dato va en el título del cuadro. La ubicación de los símbolos es aproximada; las rutas y los cables son trazados esquemáticos.</p>
+<p lang="en">Names, boundaries, routes, and locations are for reference and imply no position on sovereignty or delimitation. Thematic data come from third-party sources, cited in each layer’s panel and in the table of sources, and consulted in December 2026; the year of the data is in the panel title. Symbol locations are approximate; routes and cables are drawn schematically.</p>
+<p lang="es">Territorios con estatus en discusión: el mapa no toma partido; se anotan la denominación de las Naciones Unidas y la posición de Colombia. Palestina: Estado observador de la ONU (2012), reconocido por Colombia en 2018. Sáhara Occidental: territorio no autónomo para la ONU; Colombia reconoce allí la soberanía de Marruecos desde agosto de 2026. Kosovo: resolución 1244 (1999) del Consejo de Seguridad; Colombia tiene relaciones diplomáticas con Kosovo desde 2019. Taiwán: para la ONU, provincia de China. Islas Malvinas (Falkland Islands): soberanía en disputa entre la Argentina y el Reino Unido.</p>
+<p lang="en">Territories whose status is in dispute: the map takes no side; it notes the United Nations designation and Colombia’s position. Palestine: UN observer state (2012), recognized by Colombia in 2018. Western Sahara: a non-self-governing territory for the UN; Colombia has recognized Moroccan sovereignty there since August 2026. Kosovo: Security Council resolution 1244 (1999); Colombia has had diplomatic relations with Kosovo since 2019. Taiwan: for the UN, a province of China. Falkland Islands (Malvinas): sovereignty in dispute between Argentina and the United Kingdom.</p>
+<p lang="es">La ANEES no se hace responsable del uso que terceros den a este material ni de las decisiones que se tomen con base en él. Quien lo use lo hace bajo su propia responsabilidad.</p>
+<p lang="en">ANEES is not responsible for any use third parties make of this material or for decisions based on it. Anyone who uses it does so at their own risk.</p>
+<p lang="es">Uso académico bajo licencia <a href="https://creativecommons.org/licenses/by-nc/4.0/deed.es">Creative Commons Atribución-NoComercial 4.0 Internacional (CC BY-NC 4.0)</a>: puede copiarse y adaptarse citando la fuente, sin fines comerciales. Antártida y detalle del relieve: Natural Earth (dominio público). Ubicación de las bases de EE. UU., Rusia y China: © colaboradores de <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> (ODbL).</p>
+<p lang="en">Academic use under a <a href="https://creativecommons.org/licenses/by-nc/4.0/deed.en">Creative Commons Attribution-NonCommercial 4.0 International license (CC BY-NC 4.0)</a>: it may be copied and adapted with attribution for non-commercial purposes. Antarctica and relief detail: Natural Earth (public domain). Locations of U.S., Russian, and Chinese bases: © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors (ODbL).</p>
 </section>
 </main>
 <script>
@@ -165,42 +190,54 @@ const MUESTRA = { // color de la muestra de cada capa
  "antartida":"#eaf0f3","paises":"#e9b872","relieve-y-oceano":"#6e99a9","minerales-criticos":"#7a4a1d","petroleo-y-gas":"#1b1b1b",
  "puertos-de-contenedores":"#00676b","pib-y-riqueza":"#9a6b00","gasto-militar":"#46561a","armas-y-programas-nucleares":"#ffd21f","bases-de-ee-uu-en-el-exterior":"#12355b","bases-de-rusia-y-china-en-el-exterior":"#c62828","ciberpoder":"#0b1f3f","amenazas-persistentes-avanzadas-apt":"#20262b","narcotrafico":"#c2185b","pesca-ilegal":"#0277bd",
  "crimen-organizado-y-pirateria":"#d84315","migracion-por-mar":"#6d4c41"};
-const CONF = [ // n.º, x, y (puntos del mapa), guerra en 2025, nombre, dato (UCDP)
- [1, 3835.3, 1019.6, 1, "Rusia–Ucrania", "desde 2022 · 94 741 muertes en combate en 2025"],
- [2, 3791.7, 1261.7, 1, "Israel–Palestina (Gaza)", "desde 2021 · 14 434 muertes en combate en 2025"],
- [3, 3716.8, 1491.9, 1, "Sudán", "desde 2020 · 12 269 muertes en combate en 2025"],
- [4, 3718.6, 1681.6, 1, "RD del Congo (este)", "desde 2016 · 4428 muertes en combate en 2025"],
- [5, 3839.5, 1523.0, 1, "Etiopía (Amhara)", "desde 2023 · 3835 muertes en combate en 2025"],
- [6, 3890.7, 1649.8, 1, "Somalia (Al-Shabab)", "desde 2006 · 2989 muertes en combate en 2025"],
- [7, 3383.4, 1515.8, 1, "Burkina Faso (JNIM)", "desde 2018 · 2939 muertes en combate en 2025"],
- [8, 4223.3, 1253.6, 1, "Pakistán (TTP)", "desde 2007 · 2511 muertes en combate en 2025"],
- [9, 3525.3, 1519.3, 1, "Nigeria (Estado Islámico)", "desde 2015 · 1662 muertes en combate en 2025"],
- [10, 4542.8, 1358.6, 1, "Birmania", "desde 2021 · 1353 muertes en combate en 2025"],
- [11, 4067.4, 1290.0, 1, "Irán–Israel", "desde 2018 · 1222 muertes en combate en 2025"],
- [12, 2316.8, 1426.5, 1, "Haití (bandas, Viv Ansanm)", "desde 2024 · 1211 muertes en combate en 2025"],
- [13, 3337.4, 1423.8, 1, "Malí (JNIM)", "desde 2012 · 1086 muertes en combate en 2025"],
- [14, 4008.6, 1472.4, 0, "Yemen y mar Rojo", "781 frente a EE. UU. y Reino Unido; 444 en la guerra interna"],
- [15, 3471.4, 1469.4, 0, "Níger (Estado Islámico y JNIM)", "535 y 167"],
- [16, 4158.1, 1333.9, 0, "Pakistán (Baluchistán)", "526"],
- [17, 3881.0, 1197.5, 0, "Siria", "500, frente a fuerzas contrarias al nuevo Gobierno"],
- [18, 2296.3, 1613.0, 0, "Colombia (ELN y disidencias de las FARC)", "298"],
- [19, 4176.7, 1213.1, 0, "Afganistán–Pakistán", "178; guerra abierta desde febrero de 2026"],
- [20, 3486.6, 1575.7, 0, "Camerún (Ambazonia)", "133"],
- [21, 1919.1, 1335.3, 0, "México", "casi 7800"],
- [22, 2247.5, 1698.7, 0, "Ecuador", "más de 3600 por violencia de bandas (ACLED)"]];
-const TENS = [ // x, y, nombre, fuente
- [4035.2, 1328.4, "Estrecho de Ormuz y golfo Pérsico", ["CRS, informe R45281, 7 ago. 2026", "https://www.everycrsreport.com/files/2026-08-07_R45281_f0a6d43cfd16b2461049a1c77774974a288dadbf.html"]],
- [3855.0, 1426.5, "Mar Rojo y Bab el-Mandeb", ["CRS, IF12581, 21 jul. 2026", "https://www.congress.gov/crs_external_products/IF/HTML/IF12581.html"]],
- [3994.5, 1576.1, "Costa de Somalia y golfo de Adén", ["ICC, Oficina Marítima Internacional (IMB), 15 oct. 2026", "https://iccwbo.org/news-publications/news/maritime-piracy-incidents-remain-at-historic-lows-despite-somali-piracy-concerns/"]],
- [3794.3, 1094.5, "Mar Negro", ["CNN, 3 nov. 2026", "https://www.cnn.com/2026/11/03/europe/ukraine-black-sea-drone-attacks-intl"]],
- [95.3, 1514.3, "Mar de la China Meridional", ["USNI News, 9 oct. 2026", "https://news.usni.org/2026/10/09/philippine-and-chinese-incidents-spike-in-south-china-sea-luzon-strait"]],
- [179.3, 1363.6, "Estrecho de Taiwán", ["Al Jazeera, 18 oct. 2026", "https://www.aljazeera.com/news/2026/10/18/taiwan-drives-away-16-chinese-ships-accused-of-maritime-harassment"]],
- [2339.8, 1481.9, "Caribe: ataques a embarcaciones", ["AP y PBS NewsHour, 24 ago. 2026", "https://www.pbs.org/newshour/nation/u-s-forces-strike-vessel-in-pacific-killing-2-accused-of-trafficking-drugs"]],
- [2023.1, 1578.6, "Pacífico oriental: ataques a embarcaciones", ["AP y PBS NewsHour, 24 ago. 2026", "https://www.pbs.org/newshour/nation/u-s-forces-strike-vessel-in-pacific-killing-2-accused-of-trafficking-drugs"]]];
+const CONF = [ // n.º, x, y (puntos del mapa), guerra en 2025, nombre, dato (UCDP), y los dos en inglés
+ [1, 3835.3, 1019.6, 1, "Rusia–Ucrania", "desde 2022 · 94 741 muertes en combate en 2025", "Russia–Ukraine", "since 2022 · 94,741 battle deaths in 2025"],
+ [2, 3791.7, 1261.7, 1, "Israel–Palestina (Gaza)", "desde 2021 · 14 434 muertes en combate en 2025", "Israel–Palestine (Gaza)", "since 2021 · 14,434 battle deaths in 2025"],
+ [3, 3716.8, 1491.9, 1, "Sudán", "desde 2020 · 12 269 muertes en combate en 2025", "Sudan", "since 2020 · 12,269 battle deaths in 2025"],
+ [4, 3718.6, 1681.6, 1, "RD del Congo (este)", "desde 2016 · 4428 muertes en combate en 2025", "DR Congo (east)", "since 2016 · 4,428 battle deaths in 2025"],
+ [5, 3839.5, 1523.0, 1, "Etiopía (Amhara)", "desde 2023 · 3835 muertes en combate en 2025", "Ethiopia (Amhara)", "since 2023 · 3,835 battle deaths in 2025"],
+ [6, 3890.7, 1649.8, 1, "Somalia (Al-Shabab)", "desde 2006 · 2989 muertes en combate en 2025", "Somalia (Al-Shabaab)", "since 2006 · 2,989 battle deaths in 2025"],
+ [7, 3383.4, 1515.8, 1, "Burkina Faso (JNIM)", "desde 2018 · 2939 muertes en combate en 2025", "Burkina Faso (JNIM)", "since 2018 · 2,939 battle deaths in 2025"],
+ [8, 4223.3, 1253.6, 1, "Pakistán (TTP)", "desde 2007 · 2511 muertes en combate en 2025", "Pakistan (TTP)", "since 2007 · 2,511 battle deaths in 2025"],
+ [9, 3525.3, 1519.3, 1, "Nigeria (Estado Islámico)", "desde 2015 · 1662 muertes en combate en 2025", "Nigeria (Islamic State)", "since 2015 · 1,662 battle deaths in 2025"],
+ [10, 4542.8, 1358.6, 1, "Birmania", "desde 2021 · 1353 muertes en combate en 2025", "Myanmar", "since 2021 · 1,353 battle deaths in 2025"],
+ [11, 4067.4, 1290.0, 1, "Irán–Israel", "desde 2018 · 1222 muertes en combate en 2025", "Iran–Israel", "since 2018 · 1,222 battle deaths in 2025"],
+ [12, 2316.8, 1426.5, 1, "Haití (bandas, Viv Ansanm)", "desde 2024 · 1211 muertes en combate en 2025", "Haiti (gangs, Viv Ansanm)", "since 2024 · 1,211 battle deaths in 2025"],
+ [13, 3337.4, 1423.8, 1, "Malí (JNIM)", "desde 2012 · 1086 muertes en combate en 2025", "Mali (JNIM)", "since 2012 · 1,086 battle deaths in 2025"],
+ [14, 4008.6, 1472.4, 0, "Yemen y mar Rojo", "781 frente a EE. UU. y Reino Unido; 444 en la guerra interna", "Yemen and the Red Sea", "781 against the U.S. and the U.K.; 444 in the civil war"],
+ [15, 3471.4, 1469.4, 0, "Níger (Estado Islámico y JNIM)", "535 y 167", "Niger (Islamic State and JNIM)", "535 and 167"],
+ [16, 4158.1, 1333.9, 0, "Pakistán (Baluchistán)", "526", "Pakistan (Balochistan)", "526"],
+ [17, 3881.0, 1197.5, 0, "Siria", "500, frente a fuerzas contrarias al nuevo Gobierno", "Syria", "500, against forces opposed to the new government"],
+ [18, 2296.3, 1613.0, 0, "Colombia (ELN y disidencias de las FARC)", "298", "Colombia (ELN and FARC dissidents)", "298"],
+ [19, 4176.7, 1213.1, 0, "Afganistán–Pakistán", "178; guerra abierta desde febrero de 2026", "Afghanistan–Pakistan", "178; open war since February 2026"],
+ [20, 3486.6, 1575.7, 0, "Camerún (Ambazonia)", "133", "Cameroon (Ambazonia)", "133"],
+ [21, 1919.1, 1335.3, 0, "México", "casi 7800", "Mexico", "almost 7,800"],
+ [22, 2247.5, 1698.7, 0, "Ecuador", "más de 3600 por violencia de bandas (ACLED)", "Ecuador", "more than 3,600 from gang violence (ACLED)"]];
+const TENS = [ // x, y, nombre, fuente, y nombre y fuente en inglés
+ [4035.2, 1328.4, "Estrecho de Ormuz y golfo Pérsico", ["CRS, informe R45281, 7 ago. 2026", "https://www.everycrsreport.com/files/2026-08-07_R45281_f0a6d43cfd16b2461049a1c77774974a288dadbf.html"], "Strait of Hormuz and Persian Gulf", "CRS, Report R45281, Aug. 7, 2026"],
+ [3855.0, 1426.5, "Mar Rojo y Bab el-Mandeb", ["CRS, IF12581, 21 jul. 2026", "https://www.congress.gov/crs_external_products/IF/HTML/IF12581.html"], "Red Sea and Bab el-Mandeb", "CRS, IF12581, Jul. 21, 2026"],
+ [3994.5, 1576.1, "Costa de Somalia y golfo de Adén", ["ICC, Oficina Marítima Internacional (IMB), 15 oct. 2026", "https://iccwbo.org/news-publications/news/maritime-piracy-incidents-remain-at-historic-lows-despite-somali-piracy-concerns/"], "Somali coast and Gulf of Aden", "ICC, International Maritime Bureau (IMB), Oct. 15, 2026"],
+ [3794.3, 1094.5, "Mar Negro", ["CNN, 3 nov. 2026", "https://www.cnn.com/2026/11/03/europe/ukraine-black-sea-drone-attacks-intl"], "Black Sea", "CNN, Nov. 3, 2026"],
+ [95.3, 1514.3, "Mar de la China Meridional", ["USNI News, 9 oct. 2026", "https://news.usni.org/2026/10/09/philippine-and-chinese-incidents-spike-in-south-china-sea-luzon-strait"], "South China Sea", "USNI News, Oct. 9, 2026"],
+ [179.3, 1363.6, "Estrecho de Taiwán", ["Al Jazeera, 18 oct. 2026", "https://www.aljazeera.com/news/2026/10/18/taiwan-drives-away-16-chinese-ships-accused-of-maritime-harassment"], "Taiwan Strait", "Al Jazeera, Oct. 18, 2026"],
+ [2339.8, 1481.9, "Caribe: ataques a embarcaciones", ["AP y PBS NewsHour, 24 ago. 2026", "https://www.pbs.org/newshour/nation/u-s-forces-strike-vessel-in-pacific-killing-2-accused-of-trafficking-drugs"], "Caribbean: strikes on vessels", "AP and PBS NewsHour, Aug. 24, 2026"],
+ [2023.1, 1578.6, "Pacífico oriental: ataques a embarcaciones", ["AP y PBS NewsHour, 24 ago. 2026", "https://www.pbs.org/newshour/nation/u-s-forces-strike-vessel-in-pacific-killing-2-accused-of-trafficking-drugs"], "Eastern Pacific: strikes on vessels", "AP and PBS NewsHour, Aug. 24, 2026"]];
 
 const $ = id => document.getElementById(id);
 const vp = $("vp"), st = $("st"), pin = $("pin"), carga = $("carga");
 const img = {}; let CAPAS = [];
+const raiz = document.documentElement, TX = {
+ es: { titulo: "Mapa geoestratégico ANEES", mapa: "Mapa. Arrastre para moverlo; teclas más y menos para ampliar, flechas para desplazar, cero para ajustar.", mas: "Ampliar", menos: "Reducir", todo: "Ver el mapa completo",
+  fuentes: "Fuentes", deLaCapa: "Fuentes de la capa ", tematica: "temática", ubicar: "Ubicar en el mapa: ", cargando: (a, b) => `Cargando capas: ${a} de ${b} MB`, falla: "No se pudieron cargar todas las capas. Recargue la página.",
+  prepara: "Preparando el PDF…", listo: (n, m) => `Listo: ${n} capas, ${m} MB.`, cancelada: "Descarga cancelada.", noDisp: "La descarga no está disponible en esta vista. Use el sitio https://diegocabuya.github.io/mapa-geoestrategico-anees/",
+  error: "No se pudo preparar el PDF. Recargue la página e intente de nuevo.", archivo: "Mapa geoestrategico ANEES", imprenta: " - imprenta", lengua: "es-CO", autor: "Academia Naval de Estudios Estratégicos (ANEES), Armada Nacional de Colombia",
+  asunto: "Material académico y didáctico; no es documento oficial ni carta náutica ni ha sido revisado por pares. Licencia CC BY-NC 4.0. Capas: ", claves: ["ANEES", "mapa geoestratégico", "geopolítica", "rutas marítimas"], creador: "Visor del mapa geoestratégico ANEES" },
+ en: { titulo: "ANEES Geostrategic Map", mapa: "Map. Drag to move it; plus and minus keys to zoom, arrow keys to pan, zero to fit.", mas: "Zoom in", menos: "Zoom out", todo: "See the whole map",
+  fuentes: "Sources", deLaCapa: "Sources for the layer ", tematica: "thematic", ubicar: "Find on the map: ", cargando: (a, b) => `Loading layers: ${a} of ${b} MB`, falla: "Some layers could not be loaded. Reload the page.",
+  prepara: "Preparing the PDF…", listo: (n, m) => `Done: ${n} layers, ${m} MB.`, cancelada: "Download canceled.", noDisp: "Downloads are not available in this view. Use the site https://diegocabuya.github.io/mapa-geoestrategico-anees/?lang=en",
+  error: "The PDF could not be prepared. Reload the page and try again.", archivo: "ANEES Geostrategic Map", imprenta: " - print", lengua: "en", autor: "Naval Academy of Strategic Studies (ANEES), Colombian Navy",
+  asunto: "Academic and teaching material; not an official document or a nautical chart, and not peer reviewed. CC BY-NC 4.0 license. Layers: ", claves: ["ANEES", "geostrategic map", "geopolitics", "shipping routes"], creador: "ANEES geostrategic map viewer" } };
+const t = () => TX[raiz.lang], T = c => raiz.lang === "en" ? { ...c, ...c.en } : c;   // T(c): la capa en el idioma activo
 const esc = t => String(t).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" })[c]);
 const citas = c => (c.fuentes || []).map(f => `<li>${f.url ? `<a href="${esc(f.url)}">${esc(f.cita)}</a>` : esc(f.cita)}</li>`).join("");
 
@@ -214,31 +251,44 @@ function verFuentes(id) {
   el.classList.add("destello"); setTimeout(() => el.classList.remove("destello"), 1400); el.querySelector("h4").focus({ preventScroll: true });
 }
 
+function listas() {   // paneles y tabla de fuentes en el idioma activo
+  const L = CAPAS.map(T);
+  const fila = c => `<div class="fila"><label><input type="checkbox" id="c-${c.id}"${img[c.id].hidden ? "" : " checked"}><i style="background:${MUESTRA[c.id] || "#999"}"></i><span>${esc(c.nombre)}${c.resumen ? `<small>${esc(c.resumen)}</small>` : ""}</span></label><button class="info" data-id="${c.id}" aria-label="${t().deLaCapa}${esc(c.nombre)}">${t().fuentes}</button></div>`;
+  $("lista").innerHTML = L.filter(c => !c.encendida).map(fila).join("");
+  $("listab").innerHTML = L.filter(c => c.encendida).map(fila).join("");
+  $("fuentes").innerHTML = L.map(c => `<div class="fuente" id="f-${c.id}"><h4 tabindex="-1">${esc(c.nombre)}</h4>${c.que ? `<p>${esc(c.que)}</p>` : ""}<ul>${citas(c)}</ul>${c.nota ? `<p class="nota">${esc(c.nota)}</p>` : ""}</div>`).join("");
+  $("tabla").innerHTML = L.map(c => `<tr><td><b>${esc(c.nombre)}</b>${c.encendida ? "" : `<br><small>${t().tematica}</small>`}</td><td>${esc(c.que || "")}${c.nota ? `<br><small><i>${esc(c.nota)}</i></small>` : ""}</td><td><ul>${citas(c)}</ul></td></tr>`).join("");
+}
 fetch("capas.json").then(r => r.json()).then(lista => {
   CAPAS = lista;
   CAPAS.forEach((c, i) => { const im = new Image(); im.alt = ""; im.draggable = false; im.style.zIndex = CAPAS.length - i; im.hidden = !c.encendida; st.appendChild(im); img[c.id] = im; });
-  const fila = c => `<div class="fila"><label><input type="checkbox" id="c-${c.id}"${c.encendida ? " checked" : ""}><i style="background:${MUESTRA[c.id] || "#999"}"></i><span>${esc(c.nombre)}${c.resumen ? `<small>${esc(c.resumen)}</small>` : ""}</span></label><button class="info" data-id="${c.id}" aria-label="Fuentes de la capa ${esc(c.nombre)}">Fuentes</button></div>`;
-  $("lista").innerHTML = CAPAS.filter(c => !c.encendida).map(fila).join("");
-  $("listab").innerHTML = CAPAS.filter(c => c.encendida).map(fila).join("");
-  $("fuentes").innerHTML = CAPAS.map(c => `<div class="fuente" id="f-${c.id}"><h4 tabindex="-1">${esc(c.nombre)}</h4>${c.que ? `<p>${esc(c.que)}</p>` : ""}<ul>${citas(c)}</ul>${c.nota ? `<p class="nota">${esc(c.nota)}</p>` : ""}</div>`).join("");
-  $("tabla").innerHTML = CAPAS.map(c => `<tr><td><b>${esc(c.nombre)}</b>${c.encendida ? "" : "<br><small>temática</small>"}</td><td>${esc(c.que || "")}${c.nota ? `<br><small><i>${esc(c.nota)}</i></small>` : ""}</td><td><ul>${citas(c)}</ul></td></tr>`).join("");
-  carga.hidden = false; return Promise.all([...CAPAS].reverse().map(bajar));
-}).then(() => { carga.hidden = true; }, () => { carga.hidden = false; carga.textContent = "No se pudieron cargar todas las capas. Recargue la página."; });
+  listas();
+  return poner();
+}).catch(() => { carga.hidden = false; carga.textContent = t().falla; });
 document.querySelector("aside").addEventListener("change", e => { const id = e.target.id.slice(2); if (img[id]) img[id].hidden = !e.target.checked; });
 document.querySelector("aside").addEventListener("click", e => { const b = e.target.closest("button.info"); if (b) verFuentes(b.dataset.id); });
 function encender(f) { CAPAS.forEach(c => { const cb = $("c-" + c.id); cb.checked = f(c); img[c.id].hidden = !cb.checked; }); }
 $("general").onclick = () => encender(c => c.encendida);
 $("limpiar").onclick = () => encender(c => c.id === "relieve-y-oceano");
 
-// carga con progreso real (bytes recibidos)
-let rec = 0;
-const mb = b => (b / 1e6).toFixed(1).replace(".", ",");
-const progreso = () => { carga.textContent = `Cargando capas: ${mb(rec)} de ${mb(CAPAS.reduce((a, c) => a + c.bytes, 0))} MB`; };
-async function bajar(c) {
-  const r = await fetch(c.archivo); if (!r.ok) throw new Error(c.id);
-  const lector = r.body.getReader(), partes = [];
-  for (;;) { const { done, value } = await lector.read(); if (done) break; partes.push(value); rec += value.length; progreso(); }
-  img[c.id].src = URL.createObjectURL(new Blob(partes, { type: "image/svg+xml" }));
+// carga con progreso real (bytes recibidos); cada idioma baja sus capas la primera vez que se pide
+const url = {};   // archivo de capa → dirección local; lo ya bajado no se vuelve a pedir
+const mb = b => { const n = (b / 1e6).toFixed(1); return raiz.lang === "en" ? n : n.replace(".", ","); };
+async function poner() {   // baja las capas del idioma activo que falten y las muestra
+  const l = raiz.lang, faltan = CAPAS.map(T).filter(c => !url[c.archivo]), total = faltan.reduce((a, c) => a + c.bytes, 0); let rec = 0;
+  const progreso = () => { if (l === raiz.lang) { carga.textContent = t().cargando(mb(rec), mb(total)); carga.hidden = false; } };
+  const ver = c => { if (l === raiz.lang && img[c.id].getAttribute("src") !== url[c.archivo]) img[c.id].src = url[c.archivo]; };
+  CAPAS.map(T).filter(c => url[c.archivo]).forEach(ver);
+  try {
+    if (faltan.length) progreso();
+    await Promise.all(faltan.reverse().map(async c => {
+      const r = await fetch(c.archivo); if (!r.ok) throw new Error(c.id);
+      const lector = r.body.getReader(), partes = [];
+      for (;;) { const { done, value } = await lector.read(); if (done) break; partes.push(value); rec += value.length; progreso(); }
+      url[c.archivo] ||= URL.createObjectURL(new Blob(partes, { type: "image/svg+xml" })); ver(c);
+    }));
+    if (l === raiz.lang) carga.hidden = true;
+  } catch (e) { if (l === raiz.lang) { carga.hidden = false; carga.textContent = t().falla; } }
 }
 
 // ampliar y desplazar: transformación durante el gesto, tamaño real al soltar (para que el SVG se vea nítido)
@@ -262,7 +312,7 @@ vp.addEventListener("wheel", e => {
   e.preventDefault(); const r = vp.getBoundingClientRect(), d = e.deltaY * (e.deltaMode === 1 ? 16 : 1);
   zoomEn(Math.exp(-d * (e.ctrlKey ? 0.01 : 0.0015)), e.clientX - r.left, e.clientY - r.top);
 }, { passive: false });
-vp.addEventListener("dblclick", e => { const r = vp.getBoundingClientRect(); zoomEn(2, e.clientX - r.left, e.clientY - r.top); });
+vp.addEventListener("dblclick", e => { if (e.target.closest("button")) return; const r = vp.getBoundingClientRect(); zoomEn(2, e.clientX - r.left, e.clientY - r.top); });
 const dedos = new Map(); let antes = null;
 vp.addEventListener("pointerdown", e => { if (e.target.closest("button")) return; vp.setPointerCapture(e.pointerId); dedos.set(e.pointerId, [e.clientX, e.clientY]); antes = null; });
 vp.addEventListener("pointermove", e => {
@@ -298,7 +348,7 @@ async function armarPDF(imprenta) {
   await cargarLib();
   const L = PDFLib, mm = 72 / 25.4;
   const capas = CAPAS.filter(c => c.id === "creditos" || $("c-" + c.id).checked).reverse();         // de abajo arriba
-  const datos = await Promise.all(capas.map(c => fetch(c.pdf).then(r => { if (!r.ok) throw new Error(c.id); return r.arrayBuffer(); })));
+  const datos = await Promise.all(capas.map(c => fetch(T(c).pdf).then(r => { if (!r.ok) throw new Error(c.id); return r.arrayBuffer(); })));
   const doc = await L.PDFDocument.create();
   const S = imprenta ? 5 * mm : 0, M = imprenta ? S + 10 * mm : 0;                                // sangrado y margen de marcas
   const pag = doc.addPage([W + 2 * M, H + 2 * M]);
@@ -321,18 +371,16 @@ async function armarPDF(imprenta) {
       pag.drawLine({ start: { x: cx, y: cy + sy * S }, end: { x: cx, y: cy + sy * (S + largo) }, thickness: .3, color: reg });
     }
   }
-  doc.setTitle("Mapa geoestratégico ANEES"); doc.setLanguage("es-CO");
-  doc.setAuthor("Academia Naval de Estudios Estratégicos (ANEES), Armada Nacional de Colombia");
-  doc.setSubject("Material académico y didáctico; no es documento oficial ni carta náutica ni ha sido revisado por pares. Licencia CC BY-NC 4.0. Capas: " + capas.map(c => c.nombre).reverse().join(", ") + ".");
-  doc.setKeywords(["ANEES", "mapa geoestratégico", "geopolítica", "rutas marítimas"]); doc.setCreator("Visor del mapa geoestratégico ANEES");
+  const x = t(); doc.setTitle(x.titulo); doc.setLanguage(x.lengua); doc.setAuthor(x.autor); doc.setKeywords(x.claves); doc.setCreator(x.creador);
+  doc.setSubject(x.asunto + capas.map(c => T(c).nombre).reverse().join(", ") + ".");
   return { bytes: await doc.save(), n: capas.length };
 }
 $("descargar").onclick = async () => {
   const b = $("descargar"), est = $("estado-pdf"), imprenta = $("imprenta").checked;
-  b.disabled = true; est.textContent = "Preparando el PDF…";
+  b.disabled = true; est.textContent = t().prepara;
   try {
     const { bytes, n } = await armarPDF(imprenta);
-    const nombre = "Mapa geoestrategico ANEES" + (imprenta ? " - imprenta" : "") + ".pdf", blob = new Blob([bytes], { type: "application/pdf" });
+    const nombre = t().archivo + (imprenta ? t().imprenta : "") + ".pdf", blob = new Blob([bytes], { type: "application/pdf" });
     if (window.claude?.use) {   // en claude.ai la página no descarga sola: pasa por la capacidad «downloads»
       const dl = await window.claude.use("downloads");
       if (!dl) throw { code: "unavailable" };
@@ -341,11 +389,9 @@ $("descargar").onclick = async () => {
       const a = document.createElement("a"); a.href = URL.createObjectURL(blob); a.download = nombre; a.click();
       setTimeout(() => URL.revokeObjectURL(a.href), 60000);
     }
-    est.textContent = `Listo: ${n} capas, ${mb(bytes.length)} MB.`;
+    est.textContent = t().listo(n, mb(bytes.length));
   } catch (e) {
-    est.textContent = e?.code === "declined" ? "Descarga cancelada."
-      : e?.code ? "La descarga no está disponible en esta vista. Use el sitio https://diegocabuya.github.io/mapa-geoestrategico-anees/"
-      : "No se pudo preparar el PDF. Recargue la página e intente de nuevo.";
+    est.textContent = e?.code === "declined" ? t().cancelada : e?.code ? t().noDisp : t().error;
   }
   b.disabled = false;
 };
@@ -359,12 +405,27 @@ function ubicar(x, y, capa) {
   pin.style.animation = "none"; void pin.offsetWidth; pin.style.animation = "";
   vp.scrollIntoView({ behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth", block: "center" });
 }
-const item = ([n, x, y, , nom, dato]) => `<div class="item"><button class="ver" data-x="${x}" data-y="${y}" data-c="conflictos-armados" aria-label="Ubicar en el mapa: ${nom}"><span class="rombo"><b>${n}</b></span></button><div><div class="n">${nom}</div><div class="d">${dato}</div></div></div>`;
-$("mayores").innerHTML = CONF.filter(c => c[3]).map(item).join("");
-$("otras").innerHTML = CONF.filter(c => !c[3] && c[0] < 21).map(item).join("");
-$("noest").innerHTML = CONF.filter(c => c[0] > 20).map(item).join("");
-$("zonas").innerHTML = TENS.map(([x, y, nom, [t, u]]) => `<div class="item"><button class="ver" data-x="${x}" data-y="${y}" data-c="zonas-de-tension-maritima" aria-label="Ubicar en el mapa: ${nom}"><span class="zona"></span></button><div><div class="n">${nom}</div><div class="f"><a href="${u}">${t}</a></div></div></div>`).join("");
+function tablas() {
+  const item = ([n, x, y, , ...d]) => { const [nom, dato] = raiz.lang === "en" ? d.slice(2) : d; return `<div class="item"><button class="ver" data-x="${x}" data-y="${y}" data-c="conflictos-armados" aria-label="${t().ubicar}${nom}"><span class="rombo"><b>${n}</b></span></button><div><div class="n">${nom}</div><div class="d">${dato}</div></div></div>`; };
+  $("mayores").innerHTML = CONF.filter(c => c[3]).map(item).join("");
+  $("otras").innerHTML = CONF.filter(c => !c[3] && c[0] < 21).map(item).join("");
+  $("noest").innerHTML = CONF.filter(c => c[0] > 20).map(item).join("");
+  $("zonas").innerHTML = TENS.map(([x, y, es, [f, u], en, fe]) => { const nom = raiz.lang === "en" ? en : es; return `<div class="item"><button class="ver" data-x="${x}" data-y="${y}" data-c="zonas-de-tension-maritima" aria-label="${t().ubicar}${nom}"><span class="zona"></span></button><div><div class="n">${nom}</div><div class="f"><a href="${u}">${raiz.lang === "en" ? fe : f}</a></div></div></div>`; }).join("");
+}
 document.querySelector("main").addEventListener("click", e => { const b = e.target.closest("button.ver"); if (b) ubicar(+b.dataset.x, +b.dataset.y, b.dataset.c); });
+
+// idioma: el botón cambia los textos y trae las capas rotuladas en ese idioma; las capas encendidas se conservan
+function rotular() {
+  const x = t(); document.title = x.titulo; vp.setAttribute("aria-label", x.mapa); $("mas").setAttribute("aria-label", x.mas); $("menos").setAttribute("aria-label", x.menos); $("ajustar").setAttribute("aria-label", x.todo);
+  document.querySelectorAll(".idioma button").forEach(b => b.setAttribute("aria-pressed", b.dataset.l === raiz.lang)); $("estado-pdf").textContent = ""; tablas();
+}
+document.querySelector(".idioma").addEventListener("click", e => {
+  const l = e.target.dataset.l; if (!l || l === raiz.lang) return;
+  raiz.lang = l; rotular(); if (CAPAS.length) { listas(); poner(); }
+  try { localStorage.setItem("mapa-lang", l); } catch (e) {}
+  try { const u = new URL(location.href); l === "en" ? u.searchParams.set("lang", "en") : u.searchParams.delete("lang"); history.replaceState(null, "", u); } catch (e) {}
+});
+rotular();
 }
 </script>
 </body>

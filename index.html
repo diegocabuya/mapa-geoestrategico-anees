@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Mapa geoestratégico ANEES</title>
-<meta name="description" content="Visor interactivo del mapa mural geoestratégico de la ANEES: rutas marítimas, choke points, cables submarinos, conflictos armados y zonas de tensión, y capas temáticas que se encienden una a una (minerales críticos y minerales estratégicos de Colombia, petróleo y gas, puertos de contenedores, PIB y riqueza, gasto militar, armas y programas nucleares, enriquecimiento de uranio, bases militares de Estados Unidos, Rusia y China en el exterior, ciberpoder, grupos de amenazas persistentes avanzadas (APT), narcotráfico, pesca ilegal, crimen organizado y piratería, migración por mar), cada una con sus fuentes oficiales citadas en una pestaña de fuentes por capa. En español e inglés. Interactive geostrategic map by layers, in Spanish and English.">
+<meta name="description" content="Visor interactivo del mapa mural geoestratégico de la ANEES: rutas marítimas, choke points, cables submarinos, conflictos armados y zonas de tensión, y capas temáticas que se encienden una a una (límites marítimos de todos los países y límites marítimos en disputa, minerales críticos y minerales estratégicos de Colombia, petróleo y gas, puertos de contenedores, PIB y riqueza, gasto militar, armas y programas nucleares, enriquecimiento de uranio, bases militares de Estados Unidos, Rusia y China en el exterior, ciberpoder, grupos de amenazas persistentes avanzadas (APT), narcotráfico, pesca ilegal, crimen organizado y piratería, migración por mar), cada una con sus fuentes oficiales citadas en una pestaña de fuentes por capa. En español e inglés. Interactive geostrategic map by layers, in Spanish and English.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
@@ -84,6 +84,22 @@ h3{font-size:18px;margin:22px 0 8px}
 .item .f{font-size:15px}
 .item .f a{margin-right:12px}
 section{margin-bottom:44px}
+.filtro{margin:0 0 12px;padding:2px 12px 12px;border:1px solid var(--line);border-radius:8px;background:var(--bg)}
+.filtro h3{margin:10px 0 6px}
+.seg{display:flex;border:1px solid var(--line);border-radius:8px;overflow:hidden}
+.seg button{flex:1 1 auto;min-height:44px;padding:0 6px;border:0;background:none;font-size:15px}
+.seg button+button{border-left:1px solid var(--line)}
+.seg button[aria-pressed=true]{background:var(--hondo);color:#fff;font-weight:600}
+.seg button:focus-visible{outline-offset:-4px}
+.filtro .nota{margin:8px 0 0;font-size:14px;line-height:1.4;color:var(--soft)}
+.filtro label{display:block;margin:10px 0 4px;font-size:14px;color:var(--soft)}
+.filtro select{width:100%;min-height:44px;padding:0 10px;border:1px solid var(--line);border-radius:8px;background:var(--bg);color:var(--ink);font:inherit;font-size:15px}
+.filtro .enlace{min-height:44px;padding:0;border:0;background:none;text-decoration:underline;text-decoration-color:var(--acento);text-underline-offset:3px;font-size:15px}
+.num{min-width:30px;height:28px;padding:0 5px;border-radius:7px;border:2px solid #e0007a;display:grid;place-items:center;font-size:14px}
+.num.t{background:#e0007a;color:#fff}.num.m{background:#fff;color:#c20069}.num.f{background:#0c2348;color:#fff}
+.item p{margin:4px 0;font-size:15px}
+.clave{display:flex;flex-wrap:wrap;gap:8px 22px;margin:10px 0 0;padding:0;list-style:none;font-size:15px}
+.clave li{display:flex;align-items:center;gap:8px}
 .credito p{max-width:80ch;margin:0 0 10px}
 .descarga{margin:4px 0 6px;padding:10px 12px;border:1px solid var(--line);border-radius:8px;background:var(--bg)}
 .descarga p{margin:0 0 6px}
@@ -120,6 +136,18 @@ section{margin-bottom:44px}
 <p lang="es">El mapa abre como se imprime (mapa general). Las capas temáticas se encienden aparte.</p>
 <p lang="en">The map opens as it prints (general map). Thematic layers are turned on separately.</p>
 <div class="botones"><button id="general"><span lang="es">Mapa general</span><span lang="en">General map</span></button><button id="limpiar"><span lang="es">Solo el relieve</span><span lang="en">Relief only</span></button></div>
+<div class="filtro">
+<h3 id="t-filtro"><span lang="es">Límites marítimos</span><span lang="en">Maritime boundaries</span></h3>
+<div class="seg" role="group" aria-labelledby="t-filtro">
+<button data-f="" aria-pressed="true"><span lang="es">Ocultos</span><span lang="en">Hidden</span></button>
+<button data-f="limites-maritimos" aria-pressed="false"><span lang="es">Todos</span><span lang="en">All</span></button>
+<button data-f="limites-maritimos-en-disputa" aria-pressed="false"><span lang="es">Solo en disputa</span><span lang="en">Disputed only</span></button>
+</div>
+<p class="nota"><span lang="es">Al usarlo se apagan las rutas, los cables, los conflictos y las convenciones, para que se lean los límites. Vuelven con «Ocultos».</span><span lang="en">Using it turns off routes, cables, conflicts, and the legend so that the boundaries can be read. “Hidden” brings them back.</span></p>
+<label for="region"><span lang="es">Ir a las disputas de una región</span><span lang="en">Go to the disputes in a region</span></label>
+<select id="region"></select>
+<button class="enlace" id="ver-disputas"><span lang="es">Ver la lista de disputas</span><span lang="en">See the list of disputes</span></button>
+</div>
 <div class="descarga">
 <h3><span lang="es">Descargar en PDF</span><span lang="en">Download as PDF</span></h3>
 <p lang="es">PDF a tamaño real (165 × 100 cm) con las capas encendidas: vectorial, con el relieve a 300 ppp. Pesa de 30 a 45 MB. Incluye siempre el aviso y descargo de responsabilidad.</p>
@@ -158,6 +186,15 @@ section{margin-bottom:44px}
 <p lang="en" class="intro">Areas with attacks on, threats to, or harassment of shipping in 2026. They are not declared exclusion zones: they mark where merchant traffic runs a higher risk.</p>
 <div class="cols" id="zonas"></div>
 </section>
+<section id="disputas">
+<h2><span lang="es">Límites marítimos en disputa</span><span lang="en">Disputed maritime boundaries</span></h2>
+<p lang="es" class="intro"><strong>El número va por región, de izquierda a derecha del mapa, y dentro de cada una de norte a sur. No indica gravedad ni importancia.</strong> Las partes van en orden alfabético. El mapa no toma partido.</p>
+<p lang="en" class="intro"><strong>Numbers run by region, from left to right on the map, and within each one from north to south. They do not indicate severity or importance.</strong> Parties are in alphabetical order. The map takes no side.</p>
+<p lang="es" class="intro">Reúne los límites que <a href="https://doi.org/10.14284/632">Marine Regions</a> marca como no resueltos o con reclamos superpuestos y seis casos que la ANEES agrega con otra fuente. No es una lista exhaustiva. Toque el número para ubicarlo en el mapa.</p>
+<p lang="en" class="intro">It brings together the boundaries that <a href="https://doi.org/10.14284/632">Marine Regions</a> marks as unsettled or with overlapping claims and six cases that ANEES adds from other sources. The list is not exhaustive. Tap a number to find it on the map.</p>
+<ul class="clave" id="clave"></ul>
+<div class="cols" id="casos"></div>
+</section>
 <section>
 <h2><span lang="es">Fuentes por capa</span><span lang="en">Sources by layer</span></h2>
 <p lang="es" class="intro">Cada capa del mapa con lo que muestra y de dónde sale. Las capas temáticas usan las ediciones más recientes de cada fuente disponibles en diciembre de 2026.</p>
@@ -176,8 +213,8 @@ section{margin-bottom:44px}
 <p lang="en">Territories whose status is in dispute: the map takes no side; it notes the United Nations designation and Colombia’s position. Palestine: UN observer state (2012), recognized by Colombia in 2018. Western Sahara: a non-self-governing territory for the UN; Colombia has recognized Moroccan sovereignty there since August 2026. Kosovo: Security Council resolution 1244 (1999); Colombia has had diplomatic relations with Kosovo since 2019. Taiwan: for the UN, a province of China. Falkland Islands (Malvinas): sovereignty in dispute between Argentina and the United Kingdom.</p>
 <p lang="es">La ANEES no se hace responsable del uso que terceros den a este material ni de las decisiones que se tomen con base en él. Quien lo use lo hace bajo su propia responsabilidad.</p>
 <p lang="en">ANEES is not responsible for any use third parties make of this material or for decisions based on it. Anyone who uses it does so at their own risk.</p>
-<p lang="es">Uso académico bajo licencia <a href="https://creativecommons.org/licenses/by-nc/4.0/deed.es">Creative Commons Atribución-NoComercial 4.0 Internacional (CC BY-NC 4.0)</a>: puede copiarse y adaptarse citando la fuente, sin fines comerciales. Antártida y detalle del relieve: Natural Earth (dominio público). Ubicación de las bases de EE. UU., Rusia y China: © colaboradores de <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> (ODbL).</p>
-<p lang="en">Academic use under a <a href="https://creativecommons.org/licenses/by-nc/4.0/deed.en">Creative Commons Attribution-NonCommercial 4.0 International license (CC BY-NC 4.0)</a>: it may be copied and adapted with attribution for non-commercial purposes. Antarctica and relief detail: Natural Earth (public domain). Locations of U.S., Russian, and Chinese bases: © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors (ODbL).</p>
+<p lang="es">Uso académico bajo licencia <a href="https://creativecommons.org/licenses/by-nc/4.0/deed.es">Creative Commons Atribución-NoComercial 4.0 Internacional (CC BY-NC 4.0)</a>: puede copiarse y adaptarse citando la fuente, sin fines comerciales. Antártida y detalle del relieve: Natural Earth (dominio público). Límites marítimos: Flanders Marine Institute (2023), <a href="https://doi.org/10.14284/632">Marine Regions</a> (CC BY 4.0), simplificados y puestos al día por la ANEES. Ubicación de las bases de EE. UU., Rusia y China: © colaboradores de <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> (ODbL).</p>
+<p lang="en">Academic use under a <a href="https://creativecommons.org/licenses/by-nc/4.0/deed.en">Creative Commons Attribution-NonCommercial 4.0 International license (CC BY-NC 4.0)</a>: it may be copied and adapted with attribution for non-commercial purposes. Antarctica and relief detail: Natural Earth (public domain). Maritime boundaries: Flanders Marine Institute (2023), <a href="https://doi.org/10.14284/632">Marine Regions</a> (CC BY 4.0), simplified and updated by ANEES. Locations of U.S., Russian, and Chinese bases: © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors (ODbL).</p>
 </section>
 </main>
 <script>
@@ -189,7 +226,7 @@ const MUESTRA = { // color de la muestra de cada capa
  "buques":"#8a959c","nombres-de-paises-y-capitales":"#3f6f8a","oceanos-y-mares":"#abc1cc","tratado-antartico-60-s":"#e4eef2",
  "antartida":"#eaf0f3","paises":"#e9b872","relieve-y-oceano":"#6e99a9","minerales-criticos":"#7a4a1d","petroleo-y-gas":"#1b1b1b",
  "puertos-de-contenedores":"#00676b","pib-y-riqueza":"#9a6b00","gasto-militar":"#46561a","armas-y-programas-nucleares":"#ffd21f","bases-de-ee-uu-en-el-exterior":"#12355b","bases-de-rusia-y-china-en-el-exterior":"#c62828","ciberpoder":"#0b1f3f","amenazas-persistentes-avanzadas-apt":"#20262b","narcotrafico":"#c2185b","pesca-ilegal":"#0277bd",
- "crimen-organizado-y-pirateria":"#d84315","migracion-por-mar":"#6d4c41"};
+ "limites-maritimos":"#0c2348","limites-maritimos-en-disputa":"#e0007a","crimen-organizado-y-pirateria":"#d84315","migracion-por-mar":"#6d4c41"};
 const CONF = [ // n.º, x, y (puntos del mapa), guerra en 2025, nombre, dato (UCDP), y los dos en inglés
  [1, 3835.3, 1019.6, 1, "Rusia–Ucrania", "desde 2022 · 94 741 muertes en combate en 2025", "Russia–Ukraine", "since 2022 · 94,741 battle deaths in 2025"],
  [2, 3791.7, 1261.7, 1, "Israel–Palestina (Gaza)", "desde 2021 · 14 434 muertes en combate en 2025", "Israel–Palestine (Gaza)", "since 2021 · 14,434 battle deaths in 2025"],
@@ -228,12 +265,12 @@ const vp = $("vp"), st = $("st"), pin = $("pin"), carga = $("carga");
 const img = {}; let CAPAS = [];
 const raiz = document.documentElement, TX = {
  es: { titulo: "Mapa geoestratégico ANEES", mapa: "Mapa. Arrastre para moverlo; teclas más y menos para ampliar, flechas para desplazar, cero para ajustar.", mas: "Ampliar", menos: "Reducir", todo: "Ver el mapa completo",
-  fuentes: "Fuentes", deLaCapa: "Fuentes de la capa ", tematica: "temática", ubicar: "Ubicar en el mapa: ", cargando: (a, b) => `Cargando capas: ${a} de ${b} MB`, falla: "No se pudieron cargar todas las capas. Recargue la página.",
+  fuentes: "Fuentes", deLaCapa: "Fuentes de la capa ", tematica: "temática", ubicar: "Ubicar en el mapa: ", mundo: "Todo el mundo", disputa: { t: "Islas o costas, y con ellas su mar", m: "Solo el límite en el mar", f: "Un fallo que una parte no acepta o condiciona" }, seDisputa: "En disputa: ", cargando: (a, b) => `Cargando capas: ${a} de ${b} MB`, falla: "No se pudieron cargar todas las capas. Recargue la página.",
   prepara: "Preparando el PDF…", listo: (n, m) => `Listo: ${n} capas, ${m} MB.`, cancelada: "Descarga cancelada.", noDisp: "La descarga no está disponible en esta vista. Use el sitio https://diegocabuya.github.io/mapa-geoestrategico-anees/",
   error: "No se pudo preparar el PDF. Recargue la página e intente de nuevo.", archivo: "Mapa geoestrategico ANEES", imprenta: " - imprenta", lengua: "es-CO", autor: "Academia Naval de Estudios Estratégicos (ANEES), Armada Nacional de Colombia",
   asunto: "Material académico y didáctico; no es documento oficial ni carta náutica ni ha sido revisado por pares. Licencia CC BY-NC 4.0. Capas: ", claves: ["ANEES", "mapa geoestratégico", "geopolítica", "rutas marítimas"], creador: "Visor del mapa geoestratégico ANEES" },
  en: { titulo: "ANEES Geostrategic Map", mapa: "Map. Drag to move it; plus and minus keys to zoom, arrow keys to pan, zero to fit.", mas: "Zoom in", menos: "Zoom out", todo: "See the whole map",
-  fuentes: "Sources", deLaCapa: "Sources for the layer ", tematica: "thematic", ubicar: "Find on the map: ", cargando: (a, b) => `Loading layers: ${a} of ${b} MB`, falla: "Some layers could not be loaded. Reload the page.",
+  fuentes: "Sources", deLaCapa: "Sources for the layer ", tematica: "thematic", ubicar: "Find on the map: ", mundo: "Whole world", disputa: { t: "Islands or coasts, and their sea", m: "Only the boundary at sea", f: "A judgment not fully accepted by a party" }, seDisputa: "At issue: ", cargando: (a, b) => `Loading layers: ${a} of ${b} MB`, falla: "Some layers could not be loaded. Reload the page.",
   prepara: "Preparing the PDF…", listo: (n, m) => `Done: ${n} layers, ${m} MB.`, cancelada: "Download canceled.", noDisp: "Downloads are not available in this view. Use the site https://diegocabuya.github.io/mapa-geoestrategico-anees/?lang=en",
   error: "The PDF could not be prepared. Reload the page and try again.", archivo: "ANEES Geostrategic Map", imprenta: " - print", lengua: "en", autor: "Naval Academy of Strategic Studies (ANEES), Colombian Navy",
   asunto: "Academic and teaching material; not an official document or a nautical chart, and not peer reviewed. CC BY-NC 4.0 license. Layers: ", claves: ["ANEES", "geostrategic map", "geopolitics", "shipping routes"], creador: "ANEES geostrategic map viewer" } };
@@ -262,12 +299,13 @@ function listas() {   // paneles y tabla de fuentes en el idioma activo
 fetch("capas.json").then(r => r.json()).then(lista => {
   CAPAS = lista;
   CAPAS.forEach((c, i) => { const im = new Image(); im.alt = ""; im.draggable = false; im.style.zIndex = CAPAS.length - i; im.hidden = !c.encendida; st.appendChild(im); img[c.id] = im; });
-  listas();
+  listas(); marcarFiltro();
   return poner();
 }).catch(() => { carga.hidden = false; carga.textContent = t().falla; });
-document.querySelector("aside").addEventListener("change", e => { const id = e.target.id.slice(2); if (img[id]) img[id].hidden = !e.target.checked; });
+document.querySelector("aside").addEventListener("change", e => { const id = e.target.id.slice(2); if (img[id]) { img[id].hidden = !e.target.checked; marcarFiltro(); } });
 document.querySelector("aside").addEventListener("click", e => { const b = e.target.closest("button.info"); if (b) verFuentes(b.dataset.id); });
-function encender(f) { CAPAS.forEach(c => { const cb = $("c-" + c.id); cb.checked = f(c); img[c.id].hidden = !cb.checked; }); }
+function encender(f) { CAPAS.forEach(c => { const cb = $("c-" + c.id); cb.checked = f(c); img[c.id].hidden = !cb.checked; }); quitadas = null; marcarFiltro(); }
+const prender = (id, si) => { $("c-" + id).checked = si; img[id].hidden = !si; };
 $("general").onclick = () => encender(c => c.encendida);
 $("limpiar").onclick = () => encender(c => c.id === "relieve-y-oceano");
 
@@ -397,9 +435,45 @@ $("descargar").onclick = async () => {
 };
 window.armarPDF = armarPDF;   // para probarlo sin descargar
 
-// ubicar un conflicto o una zona en el mapa
+// límites marítimos: ocultos, todos o solo los que están en disputa (disputas.json: regiones y casos, de limites_fichas.py)
+const LIM = "limites-maritimos", LIM_D = "limites-maritimos-en-disputa"; let DISP = [], quitadas = null;
+const TAPAN = ["leyenda", "conflictos-armados", "zonas-de-tension-maritima", "nombres-de-choke-points", "rutas-articas", "rutas-maritimas-y-choke-points", "cables-submarinos", "buques"];
+function filtrar(f) {   // con el filtro puesto se apagan las capas que tapan los límites; «Ocultos» las devuelve
+  if (f && !quitadas) { quitadas = TAPAN.filter(id => $("c-" + id).checked); quitadas.forEach(id => prender(id, false)); }
+  if (!f && quitadas) { quitadas.forEach(id => prender(id, true)); quitadas = null; }
+  prender(LIM, f === LIM); prender(LIM_D, f === LIM_D); marcarFiltro();
+}
+function marcarFiltro() {
+  const f = $("c-" + LIM).checked ? LIM : $("c-" + LIM_D).checked ? LIM_D : "";
+  document.querySelectorAll(".seg button").forEach(b => b.setAttribute("aria-pressed", b.dataset.f === f));
+  if (f !== LIM_D) $("region").value = "";
+}
+document.querySelector(".seg").addEventListener("click", e => {
+  const b = e.target.closest("button"); if (!b || !CAPAS.length) return;
+  filtrar(b.dataset.f);
+});
+$("region").onchange = e => {
+  const g = DISP[e.target.value]; if (!CAPAS.length) return;
+  filtrar(LIM_D);
+  if (!g) return ajustar();
+  let xs = g.casos.map(c => c.x); const ys = g.casos.map(c => c.y);
+  if (Math.max(...xs) - Math.min(...xs) > W / 2) xs = xs.filter(x => x < W / 2);   // Pedra Branca queda en el otro borde del planisferio
+  const [w, h] = tam(), a = Math.min(...xs) - 130, b = Math.max(...xs) + 130, c = Math.min(...ys) - 130, d = Math.max(...ys) + 130;
+  v.s = Math.min(MAX, Math.max(min, Math.min(w / (b - a), h / (d - c)))); v.x = w / 2 - (a + b) / 2 * v.s; v.y = h / 2 - (c + d) / 2 * v.s; pintar();
+};
+$("ver-disputas").onclick = () => $("disputas").scrollIntoView({ behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth" });
+function disputas() {
+  const l = raiz.lang, r = $("region").value;
+  $("region").innerHTML = `<option value="">${t().mundo}</option>` + DISP.map((g, i) => `<option value="${i}">${esc(g[l])} (${g.casos.length})</option>`).join(""); $("region").value = r;
+  $("clave").innerHTML = Object.entries(t().disputa).map(([k, x]) => `<li><span class="num ${k}"></span>${x}</li>`).join("");
+  $("casos").innerHTML = DISP.map(g => `<div><h3>${esc(g[l])}</h3>` + g.casos.map(c => { const [nom, partes, estado] = c[l];
+    return `<div class="item"><button class="ver" data-x="${c.x}" data-y="${c.y}" data-c="${LIM_D}" aria-label="${t().ubicar}${esc(nom)}"><span class="num ${c.tipo}"><b>${c.n}</b></span></button><div><div class="n">${esc(nom)}</div><div class="d">${esc(partes)}</div><div class="d">${t().seDisputa}${t().disputa[c.tipo].replace(/^./, x => x.toLowerCase())}</div>${estado ? `<p>${esc(estado)}</p>` : ""}<div class="f">${c.fuentes.map(([es, en, u]) => `<a href="${esc(u)}">${esc(l === "en" ? en : es)}</a>`).join(" ")}</div></div></div>`; }).join("") + "</div>").join("");
+}
+fetch("disputas.json").then(r => r.json()).then(d => { DISP = d; disputas(); });
+
+// ubicar un conflicto, una zona o una disputa en el mapa
 function ubicar(x, y, capa) {
-  const cb = $("c-" + capa); if (!cb.checked) { cb.checked = true; img[capa].hidden = false; }
+  const cb = $("c-" + capa); if (capa === LIM_D) { $("region").value = ""; filtrar(capa); } else if (!cb.checked) prender(capa, true);
   const [w, h] = tam(); v.s = Math.min(MAX, Math.max(v.s, 0.9)); v.x = w / 2 - x * v.s; v.y = h / 2 - y * v.s; pintar();
   pin.style.left = (x / W * 100) + "%"; pin.style.top = (y / H * 100) + "%"; pin.hidden = false;
   pin.style.animation = "none"; void pin.offsetWidth; pin.style.animation = "";
@@ -417,7 +491,7 @@ document.querySelector("main").addEventListener("click", e => { const b = e.targ
 // idioma: el botón cambia los textos y trae las capas rotuladas en ese idioma; las capas encendidas se conservan
 function rotular() {
   const x = t(); document.title = x.titulo; vp.setAttribute("aria-label", x.mapa); $("mas").setAttribute("aria-label", x.mas); $("menos").setAttribute("aria-label", x.menos); $("ajustar").setAttribute("aria-label", x.todo);
-  document.querySelectorAll(".idioma button").forEach(b => b.setAttribute("aria-pressed", b.dataset.l === raiz.lang)); $("estado-pdf").textContent = ""; tablas();
+  document.querySelectorAll(".idioma button").forEach(b => b.setAttribute("aria-pressed", b.dataset.l === raiz.lang)); $("estado-pdf").textContent = ""; tablas(); disputas();
 }
 document.querySelector(".idioma").addEventListener("click", e => {
   const l = e.target.dataset.l; if (!l || l === raiz.lang) return;

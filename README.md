@@ -5,12 +5,15 @@
 > **Sitio en construcción.** Versión preliminar: los contenidos y las capas se siguen revisando y pueden cambiar.
 
 Visor interactivo del mapa mural de la Academia Naval de Estudios Estratégicos (ANEES), Armada Nacional de Colombia:
-rutas marítimas, choke points, cables submarinos, conflictos armados y zonas de tensión, y catorce capas temáticas
-(minerales críticos, con los estratégicos de Colombia, petróleo y gas, puertos de contenedores, PIB y riqueza, gasto militar, armas y programas nucleares, bases militares de EE. UU. en el exterior, bases de Rusia y China en el exterior, ciberpoder, amenazas persistentes avanzadas (APT), narcotráfico, pesca ilegal,
+rutas marítimas, choke points, cables submarinos, conflictos armados y zonas de tensión, y dieciséis capas temáticas
+(límites marítimos de todos los países, límites marítimos en disputa, minerales críticos, con los estratégicos de Colombia, petróleo y gas, puertos de contenedores, PIB y riqueza, gasto militar, armas y programas nucleares, bases militares de EE. UU. en el exterior, bases de Rusia y China en el exterior, ciberpoder, amenazas persistentes avanzadas (APT), narcotráfico, pesca ilegal,
 crimen organizado y piratería, migración por mar), cada una con sus fuentes en la pestaña «Fuentes».
 
 El botón **ES | EN**, arriba a la izquierda del mapa, cambia todo a inglés o a español: rótulos, cuadros, fuentes, textos y PDF. Enlace directo en
 inglés: https://diegocabuya.github.io/mapa-geoestrategico-anees/?lang=en
+
+El filtro **Límites marítimos** (ocultos, todos o solo en disputa) va en el panel de capas. Las 45 disputas están numeradas por región, de izquierda a derecha
+del mapa, y dentro de cada una de norte a sur; el número no indica gravedad. La lista, con partes, situación y fuentes, está debajo del mapa.
 
 El botón «Descargar esta vista» arma en el navegador un PDF a tamaño real (165 × 100 cm) con las capas encendidas:
 vectorial, con el relieve a 300 ppp (150 ppp si se imprime al doble), apto para litografía; pesa de 30 a 45 MB. Si se
@@ -38,7 +41,8 @@ Quien lo use lo hace bajo su propia responsabilidad.
 Uso académico bajo licencia
 [Creative Commons Atribución-NoComercial 4.0 Internacional (CC BY-NC 4.0)](https://creativecommons.org/licenses/by-nc/4.0/deed.es):
 puede copiarse y adaptarse citando la fuente, sin fines comerciales. Antártida y detalle del relieve:
-[Natural Earth](https://www.naturalearthdata.com/) (dominio público). Ubicación de las bases de EE. UU., Rusia y China: © colaboradores de [OpenStreetMap](https://www.openstreetmap.org/copyright) (ODbL).
+[Natural Earth](https://www.naturalearthdata.com/) (dominio público). Límites marítimos: Flanders Marine Institute (2023), Maritime Boundaries Geodatabase, versión 12,
+[Marine Regions](https://doi.org/10.14284/632) (CC BY 4.0), simplificados y puestos al día por la ANEES; sin valor jurídico ni náutico. Ubicación de las bases de EE. UU., Rusia y China: © colaboradores de [OpenStreetMap](https://www.openstreetmap.org/copyright) (ODbL).
 
 ---
 
@@ -47,13 +51,16 @@ puede copiarse y adaptarse citando la fuente, sin fines comerciales. Antártida 
 > **Site under construction.** Preliminary version: contents and layers are still under review and may change.
 
 Interactive viewer of the wall map by the Naval Academy of Strategic Studies (Academia Naval de Estudios Estratégicos, ANEES), Colombian Navy:
-shipping routes, chokepoints, submarine cables, armed conflicts, and tension zones, plus fourteen thematic layers (critical minerals, including
+shipping routes, chokepoints, submarine cables, armed conflicts, and tension zones, plus sixteen thematic layers (maritime boundaries of every country; disputed maritime boundaries; critical minerals, including
 Colombia’s strategic minerals; oil and gas; container ports; GDP and wealth; military spending; nuclear weapons and programs; U.S. overseas bases;
 Russian and Chinese overseas bases; cyber power; advanced persistent threats (APT); drug trafficking; illegal fishing; organized crime and piracy;
 migration by sea), each with its sources in the “Sources” tab.
 
 The **ES | EN** button at the top left of the map switches everything between Spanish and English: labels, panels, sources, texts, and the PDF.
 Direct link in English: https://diegocabuya.github.io/mapa-geoestrategico-anees/?lang=en
+
+The **Maritime boundaries** filter (hidden, all, or disputed only) is in the layers panel. The 45 disputes are numbered by region, from left to right on the
+map, and within each one from north to south; numbers do not indicate severity. The list, with parties, status, and sources, is below the map.
 
 “Download this view” builds a full-size PDF (165 × 100 cm) in the browser with the layers that are on: vector, with relief at 300 ppi; 30 to 45 MB.
 On request, it adds a 5 mm bleed and crop marks for print shops.
@@ -70,5 +77,6 @@ Territories whose status is in dispute: the map takes no side; it notes the Unit
 the viewer. ANEES is not responsible for any use third parties make of this material or for decisions based on it.
 
 Academic use under a [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/deed.en) license: it may be copied and adapted with attribution for
-non-commercial purposes. Antarctica and relief detail: [Natural Earth](https://www.naturalearthdata.com/) (public domain). Locations of U.S., Russian,
+non-commercial purposes. Antarctica and relief detail: [Natural Earth](https://www.naturalearthdata.com/) (public domain). Maritime boundaries: Flanders Marine Institute (2023),
+Maritime Boundaries Geodatabase, version 12, [Marine Regions](https://doi.org/10.14284/632) (CC BY 4.0), simplified and updated by ANEES; no legal or nautical value. Locations of U.S., Russian,
 and Chinese bases: © [OpenStreetMap](https://www.openstreetmap.org/copyright) contributors (ODbL).
